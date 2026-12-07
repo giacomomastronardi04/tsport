@@ -1,0 +1,173 @@
+{
+"8d53e1e67239": {
+"relevant": false
+},
+"0e4453b9c299": {
+"relevant": false
+},
+"73c1725c4cdc": {
+"relevant": false
+},
+"50d612349a4d": {
+"relevant": false
+},
+"bd908baa46f6": {
+"relevant": false
+},
+"55dd4508d9f0": {
+"relevant": false
+},
+"4f4717de1cb3": {
+"relevant": false
+},
+"209c511d1547": {
+"relevant": false
+},
+"f5b5df89a430": {
+"relevant": false
+},
+"8e4718c89836": {
+"relevant": false
+},
+"6a6218bc985a": {
+"relevant": false
+},
+"181cf6815fe2": {
+"relevant": true,
+"severity": "bassa",
+"category": null,
+"ai": false
+},
+"109334e35089": {
+"relevant": true,
+"severity": "bassa",
+"category": null,
+"ai": false
+},
+"25c3c26821fe": {
+"relevant": true,
+"severity": "bassa",
+"category": null,
+"ai": false
+},
+"da6eb46acde1": {
+"relevant": true,
+"severity": "bassa",
+"category": null,
+"ai": false
+},
+"bc30505f392b": {
+"relevant": true,
+"severity": "bassa",
+"category": null,
+"ai": false
+},
+"5c5eeb5367e7": {
+"relevant": true,
+"severity": "bassa",
+"category": null,
+"ai": false
+},
+"7e979b3ff2b6": {
+"relevant": true,
+"severity": "bassa",
+"category": null,
+"ai": false
+},
+"7d2a63985200": {
+"relevant": true,
+"severity": "bassa",
+"category": null,
+"ai": false
+},
+"a776bcc9ae9b": {
+"relevant": true,
+"severity": "bassa",
+"category": null,
+"ai": false
+},
+"e05fb34cd848": {
+"relevant": true,
+"severity": "bassa",
+"category": null,
+"ai": false
+},
+"a539516d83aa": {
+"relevant": true,
+"severity": "bassa",
+"category": null,
+"ai": false
+},
+"304a11f8d5ec": {
+"relevant": true,
+"severity": "bassa",
+"category": null,
+"ai": false
+},
+"b01cbed0babd": {
+"relevant": true,
+"severity": "bassa",
+"category": null,
+"ai": false
+},
+"2195904ad95f": {
+"relevant": true,
+"severity": "bassa",
+"category": null,
+"ai": false
+},
+"6446bb4b4918": {
+"relevant": true,
+"severity": "bassa",
+"category": null,
+"ai": false
+},
+"4fbb2d711379": {
+"relevant": true,
+"severity": "bassa",
+"category": null,
+"ai": false
+},
+"a919dae4eabb": {
+"relevant": true,
+"severity": "bassa",
+"category": null,
+"ai": false
+},
+"6ea6cbe68cc4": {
+"relevant": true,
+"severity": "bassa",
+"category": null,
+"ai": false
+},
+"7e445e62924b": {
+"relevant": true,
+"severity": "bassa",
+"category": null,
+"ai": false
+},
+"774ec9b26885": {
+"relevant": true,
+"severity": "bassa",
+"category": null,
+"ai": false
+},
+"4acbf3877860": {
+"relevant": true,
+"severity": "bassa",
+"category": null,
+"ai": false
+},
+"9a2013bb7304": {
+"relevant": true,
+"severity": "bassa",
+"category": null,
+"ai": false
+},
+"d8ed41f9aecf": {
+"relevant": true,
+"severity": "bassa",
+"category": null,
+"ai": false
+}
+}
