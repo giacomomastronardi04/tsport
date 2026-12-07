@@ -1,0 +1,37 @@
+name: Aggiornamento orario
+
+on:
+  schedule:
+    - cron: "5 * * * *"   # ogni ora al minuto 5 (UTC); GitHub può ritardare di qualche minuto
+  workflow_dispatch:        # pulsante "Run workflow" per lanciarlo a mano
+
+permissions:
+  contents: write
+
+concurrency:
+  group: hourly
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Raccolta, filtro AI e generazione pagina
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          TOMTOM_KEY: ${{ secrets.TOMTOM_KEY }}
+        run: python -m pipeline.run
+      - name: Pubblica
+        run: |
+          git config user.name "tsport"
+          git config user.email "actions@users.noreply.github.com"
+          git add docs data
+          git commit -m "Aggiornamento $(date -u +'%Y-%m-%d %H:%M') UTC" || echo "Nessuna modifica"
+          git push
