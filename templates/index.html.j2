@@ -1,0 +1,680 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TSPort</title>
+<meta name="description" content="Bollettino orario delle criticità per il Porto di Trieste e l'interporto di Fernetti, con le navi in porto da AIS.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=IBM+Plex+Serif:ital@1&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: bollettino operativo per chi pianifica al porto, sobrio come una carta nautica
+   IDEA la carta del porto è la pagina; il faro (il logo) accende i comandi della carta
+   PICTURE carta OpenStreetMap del Golfo a tutto schermo: strade, quartieri, verde, moli, navi AIS in scala, camion a Fernetti
+   COLOUR fondo grigio-verde chiaro, terra avorio, acqua azzurro polvere, inchiostro blu notte; luce del faro ambra
+   TYPE Manrope + IBM Plex Serif corsivo per i nomi d'acqua
+   LAYOUT carta a tutta pagina sotto la barra; sotto, la sintesi di oggi in una fascia, poi bollettino e stato del porto */
+:root{color-scheme:light dark;
+--bg:light-dark(#f3f5f4,#0c151c);--surface:light-dark(#fff,#13202a);--surface-2:light-dark(#e4eef1,#1a2b37);--ink:light-dark(#0f2231,#e5edf2);--ink-2:light-dark(#4b5e6d,#9db0bf);--rule:light-dark(#d6dee2,#25384a);--shadow:light-dark(rgba(15,34,49,.14),rgba(0,0,0,.5));
+--water-label:light-dark(#35627d,#86b0cc);--land-label:light-dark(#23384a,#c8d6e1);--halo:light-dark(rgba(255,255,255,.92),rgba(12,21,28,.9));
+--c1:light-dark(#00917c,#1fb39b);--c2:light-dark(#1f5fae,#4f8fdc);--c3:light-dark(#c0612b,#e0814a);--c4:light-dark(#9b3f8a,#c76bb5);
+--accent:light-dark(#0f6e8c,#5fb3d1);--high:#c8321e;--high-ink:light-dark(#ad2a17,#ff8b78);--medium:#eaa419;--medium-ink:light-dark(#875800,#f3c35a);--low:light-dark(#5d7186,#8da2b6);--ok:light-dark(#1b7a4c,#5fd39a);--red:#c8102e;--beam:255,214,120;
+--radius:14px}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 Manrope,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
+h1,h2,h3{margin:0;line-height:1.1;letter-spacing:-.01em;text-wrap:balance}
+a{color:inherit}button{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.eyebrow{font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-2)}
+.num{font-variant-numeric:tabular-nums;white-space:nowrap}
+.mute{color:var(--ink-2)}.small{font-size:13.5px}
+.sev{display:inline-block;font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;border-radius:4px;padding:1px 6px;color:#fff;background:var(--low)}
+.sev.medium{background:var(--medium);color:#231800}.sev.high{background:var(--high)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{position:sticky;top:0;z-index:40;height:3.5rem;display:flex;align-items:center;gap:12px;padding:0 max(1.5vw,16px);background:var(--surface);border-bottom:1px solid var(--rule)}
+.logo{display:flex;align-items:center;gap:10px;border:0;background:none;padding:4px 8px 4px 2px;border-radius:10px;cursor:pointer;font-weight:800;font-size:17px}
+.logo:hover{background:var(--surface-2)}
+.logo .lamp{transition:fill .3s}
+.logo[aria-expanded=true] .lamp{fill:rgb(var(--beam));filter:drop-shadow(0 0 4px rgb(var(--beam)))}
+.logo .cue{font-size:12px;font-weight:600;color:var(--ink-2);border:1px solid var(--rule);border-radius:99px;padding:1px 8px}
+.top .date{font-size:13px;color:var(--ink-2)}
+.top nav{margin-left:auto;display:flex;gap:2px}
+.top nav a{padding:8px 10px;font-size:14px;font-weight:600;text-decoration:none;color:var(--ink-2);border-bottom:2px solid transparent}
+.top nav a[aria-current]{color:var(--ink);border-color:var(--accent)}
+@media(max-width:640px){.top .date,.logo .cue{display:none}.top nav a{padding:8px 6px;font-size:13px}}
+</style>
+<header class="top">
+ <button class="logo" id="logo" aria-expanded="false" aria-controls="faro" title="Comandi della carta">
+  <svg width="20" height="30" viewBox="0 0 20 30" aria-hidden="true"><path d="M7.5 9h5l1.6 18h-8.2z" fill="var(--surface)" stroke="var(--ink)" stroke-width="1.2"/><path d="M7.1 13.5h5.8l.4 4H6.7zM6.3 21.5h7.4l.4 4H5.9z" fill="var(--red)"/><rect x="6.5" y="7" width="7" height="2" rx=".5" fill="var(--ink)"/><rect class="lamp" x="7.8" y="3" width="4.4" height="4" rx="1" fill="var(--ink-2)"/><path d="M7 3l3-2.5L13 3z" fill="var(--ink)"/><rect x="4" y="27" width="12" height="2" rx="1" fill="var(--ink)"/></svg>
+  TSPort <span class="cue">Comandi</span>
+ </button>
+ <span class="date num">{{ short }} · N. {{ num }} · ore {{ gen.strftime('%H:%M') }}</span>
+ <nav aria-label="Principale"><a href="#oggi" aria-current="page">Oggi</a><a href="#bollettino">Bollettino</a><a href="#metodo">Come funziona</a></nav>
+</header>
+
+<style>
+.beam{position:fixed;z-index:35;left:0;top:0;width:0;height:0;pointer-events:none}
+.beam i{position:absolute;left:-150vmax;top:-150vmax;width:300vmax;height:300vmax;border-radius:50%;opacity:0;
+ background:conic-gradient(from -14deg,rgba(var(--beam),0) 0deg,rgba(var(--beam),.35) 6deg,rgba(var(--beam),.8) 14deg,rgba(var(--beam),.35) 22deg,rgba(var(--beam),0) 28deg,rgba(var(--beam),0) 360deg)}
+.beam.on i{animation:sweep 1.7s cubic-bezier(.45,.05,.35,1) forwards}
+.beam.on::before{content:"";position:absolute;left:-26px;top:-26px;width:52px;height:52px;border-radius:50%;background:radial-gradient(rgba(var(--beam),.95),rgba(var(--beam),0) 70%);animation:glow 1.7s ease-out forwards}
+@keyframes sweep{0%{transform:rotate(60deg);opacity:0}10%{opacity:1}80%{opacity:1}100%{transform:rotate(215deg);opacity:0}}
+@keyframes glow{0%{opacity:0;transform:scale(.4)}15%{opacity:1;transform:scale(1.3)}100%{opacity:0;transform:scale(1)}}
+.faro{position:fixed;z-index:38;left:max(1.5vw,16px);top:calc(3.5rem + 10px);width:min(340px,calc(100vw - 32px));max-height:calc(100svh - 3.5rem - 24px);overflow:auto;background:var(--surface);border-radius:var(--radius);box-shadow:0 10px 40px var(--shadow),0 0 0 1px var(--rule);padding:16px 18px 18px;
+ transform-origin:24px -10px;opacity:0;transform:scale(.92) translateY(-6px);pointer-events:none;transition:opacity .3s,transform .3s}
+.faro.open{transition-delay:1.05s}
+.faro.open{opacity:1;transform:none;pointer-events:auto}
+.faro h2{font-size:18px;font-weight:800;display:flex;align-items:center;gap:8px}
+.faro h3{font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-2);margin:16px 0 6px}
+.faro .x{position:absolute;right:8px;top:8px;width:36px;height:36px;border:0;background:none;font-size:22px;cursor:pointer;color:var(--ink-2)}
+.tg{display:flex;align-items:center;gap:10px;width:100%;padding:7px 4px;border:0;background:none;cursor:pointer;text-align:left;font-size:14px;border-radius:8px}
+.tg:hover{background:var(--surface-2)}
+.tg .sw{width:30px;height:18px;border-radius:9px;background:var(--rule);position:relative;flex:none;transition:background .2s}
+.tg .sw::after{content:"";position:absolute;left:2px;top:2px;width:14px;height:14px;border-radius:50%;background:#fff;box-shadow:0 1px 2px rgba(0,0,0,.3);transition:transform .2s}
+.tg:disabled{opacity:.45;cursor:default}
+.tg[aria-pressed=true] .sw{background:var(--accent)}.tg[aria-pressed=true] .sw::after{transform:translateX(12px)}
+.tg .k{width:16px;height:6px;border-radius:2px;flex:none}
+.tg .n{margin-left:auto;color:var(--ink-2);font-variant-numeric:tabular-nums}
+.go{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.go button{border:1px solid var(--rule);background:var(--surface);border-radius:8px;padding:8px 10px;font-size:13.5px;font-weight:600;cursor:pointer;text-align:left}
+.go button:hover{background:var(--surface-2)}
+</style>
+<div class="beam" id="beam" aria-hidden="true"><i></i></div>
+<aside class="faro" id="faro" aria-label="Comandi della carta" aria-hidden="true">
+ <button class="x" id="faroX" aria-label="Chiudi i comandi">×</button>
+ <h2>Comandi della carta</h2>
+ <h3>Navi</h3>
+ {% for c, n in cats.items() %}<button class="tg" aria-pressed="{{ 'true' if n else 'false' }}" data-cat="{{ c }}"><span class="sw"></span><span class="k" style="background:var(--c{{ loop.index }})"></span>{{ c }}<span class="n">{{ n }}</span></button>{% endfor %}
+ <h3>Stato delle navi</h3>
+ <button class="tg" aria-pressed="true" data-st="ormeggio"><span class="sw"></span>In banchina<span class="n">{{ states.ormeggio or 0 }}</span></button>
+ <button class="tg" aria-pressed="true" data-st="ancora"><span class="sw"></span>All'ancora<span class="n">{{ states.ancora or 0 }}</span></button>
+ <button class="tg" aria-pressed="true" data-st="moto"><span class="sw"></span>In moto<span class="n">{{ states.moto or 0 }}</span></button>
+ <h3>Livelli</h3>
+ <button class="tg" aria-pressed="true" data-layer="arr"><span class="sw"></span>Navi in arrivo<span class="n">{{ arr|length }}</span></button>
+   <button class="tg" aria-pressed="true" data-layer="flows"><span class="sw"></span>Flussi dei camion e semafori<span class="n">{{ fern.total or 0 }}</span></button>
+   <button class="tg" aria-pressed="true" data-layer="traffic"{% if not traffic.segments %} disabled title="Si attiva con la chiave TomTom"{% endif %}><span class="sw"></span>Traffico sulle strade del porto<span class="n">{{ traffic.segments|length if traffic.segments else '—' }}</span></button>
+   <button class="tg" aria-pressed="true" data-layer="trucks"><span class="sw"></span>Camion fermi a Fernetti<span class="n">{{ fern.total or 0 }}</span></button>
+ <button class="tg" aria-pressed="true" data-layer="streets"><span class="sw"></span>Strade</button>
+ <button class="tg" aria-pressed="true" data-layer="rail"><span class="sw"></span>Ferrovie e stato delle linee</button>
+ <button class="tg" aria-pressed="true" data-layer="green"><span class="sw"></span>Verde e boschi</button>
+ <button class="tg" aria-pressed="true" data-layer="water"><span class="sw"></span>Linee d'acqua</button>
+ <button class="tg" aria-pressed="true" data-layer="labels"><span class="sw"></span>Nomi dei luoghi</button>
+ <h3>Vai a</h3>
+ <div class="go">
+  <button data-go="port">Tutto il porto</button><button data-go="moli">Moli V–VII e PLT</button>
+  <button data-go="siot">SIOT e Muggia</button><button data-go="rada">Rada</button>
+  <button data-go="adriatico">Adriatico</button><button data-go="flussi">Fernetti → porto</button><button data-go="fern">Fernetti</button><button data-go="city">Porto Vecchio</button>
+ </div>
+ <h3>Carta</h3>
+ <div class="go"><button id="fs">Schermo intero</button><button id="reset">Reimposta</button></div>
+</aside>
+
+<style>
+.map{position:relative;height:calc(100svh - 3.5rem);min-height:520px;background:var(--water);overflow:hidden;touch-action:none;user-select:none;cursor:grab;
+ --water:light-dark(#d6e5ee,#0f1e29)}
+.map.drag{cursor:grabbing}
+.map canvas,.map>svg{position:absolute;inset:0;width:100%;height:100%;display:block}
+#mapsvg path,#mapsvg rect,#mapsvg circle{vector-effect:non-scaling-stroke}
+.tk{fill:var(--high)}.tk.g{fill:var(--ok)}
+.sh{cursor:pointer}.sh path{stroke:#0f2231;stroke-width:.8;stroke-opacity:.6}
+.sh.ancora path.hl{fill:#fff!important;stroke:var(--hc);stroke-width:1.8;stroke-opacity:1}
+.sh.sel path.hl{stroke:#0f2231;stroke-width:2.4;stroke-opacity:1}
+.sh .wake{stroke:#fff;stroke-width:1.4;fill:none;stroke-opacity:.9}
+.sh .ring{fill:none;stroke:var(--hc);stroke-width:1.6;opacity:.35}
+.lab{font:700 11px Manrope,sans-serif;letter-spacing:.14em;text-transform:uppercase;fill:var(--land-label);paint-order:stroke;stroke:var(--halo);stroke-width:3.5px;stroke-linejoin:round;pointer-events:none}
+.lab.city{font-size:15px;letter-spacing:.24em;font-weight:800}
+.lab.term{font-size:10.5px;letter-spacing:.1em;fill:#5a4a2c}
+.lab.sea{font:italic 400 15px "IBM Plex Serif",Georgia,serif;letter-spacing:.03em;text-transform:none;fill:var(--water-label)}
+.lab.fern{fill:var(--high-ink);font-size:11.5px}
+#mapsvg .traf{fill:none;stroke-width:5;stroke-linecap:round;stroke-linejoin:round;opacity:.9}
+#mapsvg .traf.tg{stroke:#2e9d5b}#mapsvg .traf.ty{stroke:#e8a317}#mapsvg .traf.tr{stroke:#d1382f}#mapsvg .traf.tc{stroke:#7a1010;stroke-dasharray:3 4}#mapsvg .traf.tn{stroke:#8a96a0}
+#mapsvg .flow polyline{fill:none;stroke-linecap:round;stroke-linejoin:round}
+#mapsvg .flow .fc{stroke:var(--surface);opacity:.9}#mapsvg .flow .fi{stroke:var(--ink);opacity:.82}
+#mapsvg .flow .fd{stroke:#ffd27a;stroke-dasharray:1 11;animation:flowm 1.1s linear infinite}
+#mapsvg .flow{cursor:pointer}
+@keyframes flowm{to{stroke-dashoffset:-12}}
+@media(prefers-reduced-motion:reduce){ #mapsvg .flow .fd{animation:none;stroke-dasharray:none;opacity:.5}}
+#mapsvg .lt{cursor:pointer}#mapsvg .lt rect{fill:#1b2630;stroke:#fff;stroke-width:1.5}#mapsvg .lt circle{fill:#45525c}
+#mapsvg .lt.on circle:last-child{fill:#36d17c}#mapsvg .lt.off circle:first-child{fill:#ff4d3d}
+#mapsvg .rl{cursor:pointer}#mapsvg .rl rect{stroke:#fff;stroke-width:2}#mapsvg .rl path{stroke:#fff;stroke-width:1.6;fill:none}
+#mapsvg .rl.ok rect{fill:var(--ok)}#mapsvg .rl.watch rect{fill:var(--medium)}#mapsvg .rl.alert rect{fill:var(--high)}
+.lab.flowl{font-weight:800;fill:var(--ink)}.lab.raill{font-weight:800}.lab.raill.alert{fill:var(--high-ink)}.lab.raill.watch{fill:var(--medium-ink)}
+#mapsvg .route{fill:none;stroke:var(--ink);stroke-opacity:.55;stroke-width:1.4;stroke-dasharray:5 5}
+.lab.arrl{font-weight:800;paint-order:stroke}
+.lab.ship{font:700 11px Manrope,sans-serif;letter-spacing:0;text-transform:none;fill:var(--ink)}
+.zoom{position:absolute;z-index:5;right:16px;bottom:34px;display:flex;flex-direction:column;border-radius:8px;overflow:hidden;box-shadow:0 1px 4px var(--shadow)}
+.zoom button{width:2.4rem;height:2.4rem;border:0;border-bottom:1px solid var(--rule);background:var(--surface);font-size:19px;font-weight:600;cursor:pointer}
+.zoom button:last-child{border-bottom:0}
+.keybox{position:absolute;z-index:5;left:16px;bottom:30px;display:flex;flex-wrap:wrap;align-items:center;gap:4px 14px;max-width:calc(100% - 120px);padding:7px 12px;border-radius:10px;background:var(--surface);box-shadow:0 1px 4px var(--shadow);font-size:12.5px;color:var(--ink-2)}
+.keybox i{display:inline-block;width:14px;height:5px;border-radius:2px;margin-right:6px;vertical-align:2px}
+.keybox i.anc{background:#fff;border:1.5px solid var(--ink-2);height:7px}
+.keybox button{border:0;background:none;padding:0;font-weight:700;color:var(--accent);cursor:pointer;font-size:12.5px}
+.attr{position:absolute;z-index:5;right:0;bottom:0;background:var(--halo);font-size:11px;padding:2px 8px;color:var(--ink-2);border-top-left-radius:6px}.attr a{color:inherit}
+.scale{position:absolute;z-index:5;right:72px;bottom:36px;font-size:11px;color:var(--ink-2);text-align:center}.scale div{height:5px;border:1.5px solid var(--ink-2);border-top:0;margin-top:1px}
+.pop{position:absolute;z-index:8;width:min(290px,calc(100% - 24px));background:var(--surface);border-radius:12px;box-shadow:0 6px 24px var(--shadow);padding:14px 16px;font-size:13.5px;display:none}
+.pop h3{font-size:17px;font-weight:800;padding-right:24px}
+.pop dl{display:grid;grid-template-columns:auto 1fr;gap:3px 12px;margin:10px 0 0}.pop dt{color:var(--ink-2)}.pop dd{margin:0}
+.pop .x{position:absolute;right:6px;top:6px;width:32px;height:32px;border:0;background:none;font-size:20px;cursor:pointer;color:var(--ink-2)}
+.dot{display:inline-block;width:12px;height:5px;border-radius:2px;margin-right:6px;vertical-align:2px}
+.hint{position:absolute;z-index:6;left:50%;top:50%;transform:translate(-50%,-50%);background:rgba(15,34,49,.85);color:#fff;padding:8px 14px;border-radius:8px;font-size:13.5px;font-weight:600;opacity:0;transition:opacity .2s;pointer-events:none}
+.hint.on{opacity:1}
+.loading{position:absolute;inset:0;display:grid;place-items:center;color:var(--ink-2);font-weight:600}
+@media(max-width:640px){.map{height:78svh}.keybox .h{display:none}.scale{right:64px}}
+</style>
+<main id="oggi">
+ <div class="map" id="map" role="region" aria-label="Carta del porto di Trieste con {{ fleet|length }} navi. Tutto ciò che è sulla carta è anche elencato in questa pagina.">
+  <div class="loading" id="loading">Carico la carta…</div>
+  <canvas id="base" aria-hidden="true"></canvas>
+  <svg id="mapsvg" aria-hidden="true"></svg>
+  <div class="keybox" aria-hidden="false">
+   {% for c, n in cats.items() %}{% if n %}<span><i style="background:var(--c{{ loop.index }})"></i>{{ c }} {{ n }}</span>{% endif %}{% endfor %}
+   <span><i class="anc"></i>All'ancora</span><span><i style="background:var(--high);width:8px;height:4px"></i>Camion a Fernetti</span>
+   <span class="h">Trascina · ⌘/Ctrl + rotella per lo zoom ·</span><button type="button" id="keyFaro">Comandi dal faro</button>
+  </div>
+  <div class="zoom"><button id="zin" aria-label="Ingrandisci">+</button><button id="zout" aria-label="Riduci">−</button></div>
+  <div class="scale" id="scale" aria-hidden="true"></div>
+  <div class="attr">Carta © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> · Navi: <a href="https://openwaters.io/ais/">Open Waters AIS</a></div>
+  <div class="pop" id="pop" role="dialog" aria-live="polite"><button class="x" id="popx" aria-label="Chiudi">×</button><div id="popc"></div></div>
+  <div class="hint" id="hint">Usa ⌘/Ctrl + rotella per lo zoom della carta</div>
+ </div>
+
+<style>
+.today{background:var(--surface);border-bottom:1px solid var(--rule)}
+.today .in{max-width:96rem;margin:0 auto;padding:22px max(1.5vw,16px);display:grid;grid-template-columns:minmax(0,15rem) minmax(0,1.4fr) minmax(0,1.6fr);gap:28px;align-items:start}
+.today h1{font-size:15px;font-weight:600;margin-top:6px}.today h1 .wd{display:block;font-size:40px;font-weight:800;letter-spacing:-.03em;line-height:1}
+.today .pub{font-size:13px;color:var(--ink-2);margin:6px 0 0}
+.its{list-style:none;margin:0;padding:0}
+.its a{display:grid;grid-template-columns:24px minmax(0,1fr);gap:12px;padding:7px 8px;border-radius:8px;text-decoration:none}
+.its a:hover{background:var(--surface-2)}
+.its .n{display:grid;place-items:center;width:24px;height:24px;border-radius:5px;background:var(--ink);color:var(--surface);font-weight:800;font-size:13px}
+.its .t{display:block;font-weight:700;font-size:14.5px;line-height:1.3;margin-top:3px}
+.st{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;border:1px solid var(--rule);border-radius:12px;overflow:hidden}
+.st li{padding:11px 14px;display:flex;flex-direction:column;gap:3px;border-bottom:1px solid var(--rule)}
+.st li:nth-child(odd){border-right:1px solid var(--rule)}.st li:nth-last-child(-n+2){border-bottom:0}
+.st .lb{display:flex;align-items:center;gap:6px;font-size:12.5px;color:var(--ink-2)}
+.st .v{display:flex;align-items:center;gap:6px;font-weight:800;font-size:16px}
+.st .v.ok{color:var(--ok)}.st .v.watch{color:var(--medium-ink)}.st .v.alert{color:var(--high-ink)}
+.st .nt{font-size:12.5px;color:var(--ink-2);line-height:1.35}
+@media(max-width:1000px){.today .in{grid-template-columns:1fr 1fr}.today .head{grid-column:1/-1}}
+@media(max-width:640px){.today .in{grid-template-columns:1fr}}
+</style>
+ <section class="today" aria-label="Oggi in breve"><div class="in">
+  <div class="head">
+   <div class="eyebrow">Bollettino orario · N. {{ num }}</div>
+   <h1><span class="wd">{{ weekday }}</span>{{ datestr }}</h1>
+   <p class="pub">Pubblicato alle {{ gen.strftime('%H:%M') }} · prossimo alle {{ '%02d'|format((gen.hour + 1) % 24) }}:05</p>
+  </div>
+  <ol class="its" aria-label="Le voci principali">
+  {% for i in items[:3] %}<li><a href="#item-{{ loop.index }}"><span class="n" aria-hidden="true">{{ loop.index }}</span><span><span class="sev {{ i.sev }}">{{ i.sev_label }}</span><span class="t">{{ i.title }}</span></span></a></li>{% endfor %}
+  </ol>
+  {% macro mark(cls) %}{% if cls == 'ok' %}<svg width="15" height="15" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="7" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M5 8.2l2 2 4-4.4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>{% else %}<svg width="15" height="15" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.5l7 13H1z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M8 6v4M8 11.6v.4" stroke="currentColor" stroke-width="1.8"/></svg>{% endif %}{% endmacro %}
+  <ul class="st" aria-label="Stato del porto">
+   <li><span class="lb">Avvisi meteo e bora</span><span class="v {{ status.meteo.cls }}">{{ mark(status.meteo.cls) }}{{ status.meteo.value }}</span><span class="nt">MeteoAlarm, Friuli Venezia Giulia</span></li>
+   <li><span class="lb">Camion fermi a Fernetti</span><span class="v {{ status.fernetti.cls }}">{{ mark(status.fernetti.cls) }}<span class="num">{{ fern.total or 0 }}</span></span><span class="nt">{{ fern.red or 0 }} con semaforo rosso</span></li>
+   <li><span class="lb">Scioperi</span><span class="v {{ status.scioperi.cls }}">{{ mark(status.scioperi.cls) }}{{ status.scioperi.value }}</span><span class="nt">ferrovie, merci e porti</span></li>
+   <li><span class="lb">Navi nel porto</span><span class="v num">{{ fleet|length }}</span><span class="nt">{{ states.ormeggio or 0 }} in banchina · {{ states.ancora or 0 }} in rada · {{ states.moto or 0 }} in moto · {{ arr|length }} in arrivo</span></li>
+  </ul>
+ </div></section>
+</main>
+
+<style>
+.page{max-width:96rem;margin:0 auto;padding:40px max(1.5vw,16px) 24px;display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:40px}
+.page h2{font-size:28px;font-weight:800;letter-spacing:-.02em}
+.lede{color:var(--ink-2);margin:6px 0 18px}
+.brief{list-style:none;margin:0;padding:0}
+.art{background:var(--surface);border-radius:var(--radius);padding:20px 22px;margin-bottom:14px;border:1px solid var(--rule)}
+.art .meta{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;font-size:13px;color:var(--ink-2)}
+.art .meta .n{display:grid;place-items:center;width:24px;height:24px;border-radius:5px;background:var(--ink);color:var(--surface);font-weight:800}
+.art h3{font-size:20px;font-weight:800;margin:10px 0 4px}
+.art h3 a{text-decoration:none}.art h3 a:hover{text-decoration:underline}
+.art p{margin:8px 0 0;max-width:66ch}
+.art .fine{font-size:12.5px;color:var(--ink-2)}
+.impact{margin-top:14px;background:var(--surface-2);border-radius:10px;padding:12px 14px}
+.impact .k{font-weight:800;font-size:13.5px}.impact .k em{font-weight:500;color:var(--ink-2);margin-left:6px}
+.impact p{margin:6px 0 0}
+.links{display:flex;gap:16px;margin-top:12px;font-weight:700;font-size:13.5px}
+@media(max-width:1000px){.page{grid-template-columns:1fr}}
+</style>
+<div class="page">
+ <section id="bollettino" aria-labelledby="h-boll">
+  <h2 id="h-boll">Il bollettino</h2>
+  <p class="lede">{{ items|length }} voci, dalla più grave. Riassunti scritti dall'AI: verificate sempre la fonte.</p>
+  <ol class="brief">
+  {% for i in items %}
+   <li><article class="art" id="item-{{ loop.index }}">
+    <div class="meta"><span class="n" aria-hidden="true">{{ loop.index }}</span><span class="sev {{ i.sev }}">{{ i.sev_label }}</span><span>{{ i.source }}</span>{% if i.date %}<span class="num">{{ i.date }}</span>{% endif %}{% if i.cat_label %}<span>{{ i.cat_label }}</span>{% endif %}</div>
+    <h3><a href="{{ i.link }}" rel="noopener">{{ i.title }}</a></h3>
+    {% if i.summary %}<p>{{ i.summary }}</p><p class="fine">Riassunto AI. TSPort è indipendente; {{ i.source }} non ne è responsabile.</p>{% endif %}
+    {% if i.impact %}<div class="impact"><div class="k">Impatto per chi pianifica<em>interpretazione di TSPort, non di {{ i.source }}</em></div><p>{{ i.impact }}</p>{% if i.affects %}<p class="small"><strong>Interessa</strong> {{ i.affects|join(' · ') }}</p>{% endif %}</div>{% endif %}
+    <div class="links"><a href="{{ i.link }}" rel="noopener">Leggi l'originale</a></div>
+   </article></li>
+  {% else %}<li class="art">Nessuna voce rilevante per il porto in quest'ora.</li>{% endfor %}
+  </ol>
+ </section>
+
+<style>
+.stats{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+.sc{background:var(--surface);border-radius:var(--radius);padding:18px 20px;border:1px solid var(--rule)}
+.sc .lb{font-size:13px;font-weight:700;color:var(--ink-2)}
+.sc .big{display:flex;align-items:baseline;gap:10px;margin-top:6px}
+.sc .big b{font-size:34px;font-weight:800;letter-spacing:-.02em;line-height:1}
+.sc .big span{color:var(--ink-2);font-size:13.5px}
+.lvl{display:inline-flex;align-items:center;gap:6px;font-weight:700;font-size:13.5px;margin-top:10px}
+.lvl.ok{color:var(--ok)}.lvl.watch{color:var(--medium-ink)}.lvl.alert{color:var(--high-ink)}
+.src{font-size:12.5px;color:var(--ink-2);margin:10px 0 0}
+.gauge{position:relative;margin:16px 0 24px;height:10px;border-radius:5px;background:linear-gradient(90deg,var(--surface-2) 0 37.5%,color-mix(in srgb,var(--medium) 35%,var(--surface-2)) 37.5% 75%,color-mix(in srgb,var(--high) 30%,var(--surface-2)) 75%)}
+.gauge .mk{position:absolute;top:-5px;width:4px;height:20px;border-radius:2px;background:var(--ink);transform:translateX(-2px)}
+.gauge .tk{position:absolute;top:14px;font-size:11px;color:var(--ink-2);transform:translateX(-50%)}
+.fig{position:relative;height:150px;margin-top:8px}.fig svg{position:absolute;inset:0;width:100%;height:100%}
+.fig text{font:11px Manrope,sans-serif;fill:var(--ink-2)}
+#htip{position:absolute;pointer-events:none;background:var(--surface);border:1px solid var(--rule);border-radius:6px;padding:3px 8px;font-size:12px;display:none;white-space:nowrap}
+.rows{display:grid;gap:6px;margin-top:10px}
+.row{display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr) 2.5em;gap:10px;align-items:center;font-size:13px}
+.row .t{height:8px;background:var(--surface-2);border-radius:0 3px 3px 0}.row .t i{display:block;height:100%;background:var(--accent);border-radius:0 3px 3px 0}
+.row .n{text-align:right}
+.pills{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+.pills button{border:1px solid var(--rule);background:var(--surface);border-radius:99px;padding:5px 12px;font-size:13px;font-weight:600;cursor:pointer}
+.pills button:hover,.pills button[aria-pressed=true]{background:var(--surface-2)}
+.mapbtn{border:1px solid var(--accent);color:var(--accent);background:var(--surface);border-radius:8px;padding:6px 12px;font-weight:700;font-size:13px;cursor:pointer}
+.tleg{list-style:none;display:flex;gap:14px;margin:8px 0 0;padding:0;font-size:12.5px;color:var(--ink-2)}.tleg i{display:inline-block;width:18px;height:4px;border-radius:2px;margin-right:6px;vertical-align:3px}
+.tleg .tg{background:#2e9d5b}.tleg .ty{background:#e8a317}.tleg .tr{background:#d1382f}
+.rlist{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:6px}
+.rlist button{width:100%;display:grid;grid-template-columns:auto 1fr;gap:2px 8px;align-items:center;text-align:left;border:1px solid var(--rule);background:var(--surface);border-radius:8px;padding:8px 10px;font-size:13.5px;cursor:pointer}
+.rlist button:disabled{cursor:default;opacity:1}.rlist button span:last-child{grid-column:2;color:var(--ink-2);font-size:12.5px}
+.arrl{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:6px}
+.arrl button{width:100%;display:grid;grid-template-columns:auto 1fr;gap:2px 8px;align-items:center;text-align:left;border:1px solid var(--rule);background:var(--surface);border-radius:8px;padding:8px 10px;font-size:13.5px;cursor:pointer}
+.arrl button span:last-child{grid-column:2;color:var(--ink-2);font-size:12.5px;font-variant-numeric:tabular-nums}
+.arrl .dot{margin:0}
+.plist{list-style:none;margin:6px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+.plist button{display:flex;gap:8px;align-items:center;border:1px solid var(--rule);background:var(--surface);border-radius:8px;padding:5px 10px;font-size:13px;cursor:pointer}
+.plist button b{font-variant-numeric:tabular-nums}
+.sc h4{margin:14px 0 0;font-size:12.5px;color:var(--ink-2);font-weight:700}
+.evs{list-style:none;margin:10px 0 0;padding:0;font-size:13.5px}.evs li{padding:6px 0;border-top:1px solid var(--rule)}
+</style>
+ <section aria-labelledby="h-stato">
+  <h2 id="h-stato">Stato del porto</h2>
+  <p class="lede">Ogni voce dice da dove viene il dato e a che ora è stato letto.</p>
+  <ul class="stats">
+   <li class="sc">
+    <div class="lb">Camion fermi a Fernetti</div>
+    <div class="big"><b class="num">{{ fern.total or 0 }}</b><span>mezzi pesanti in attesa di entrare in porto</span></div>
+    <div class="gauge" role="img" aria-label="{{ fern.total or 0 }} camion su una scala da 0 a 400: attenzione da {{ thresholds[0] }}, allerta da {{ thresholds[1] }}"><span class="mk" style="left:{{ [100, 100 * (fern.total or 0) / 400]|min }}%"></span><span class="tk" style="left:{{ 100 * thresholds[0] / 400 }}%">{{ thresholds[0] }}</span><span class="tk" style="left:{{ 100 * thresholds[1] / 400 }}%">{{ thresholds[1] }}</span></div>
+    <span class="lvl {{ status.fernetti.cls }}">{{ status.fernetti.word }}: {{ fern.red or 0 }} con semaforo rosso, {{ fern.green or 0 }} verde</span>
+    <div class="fig" id="hist"><svg aria-label="Camion fermi a Fernetti, ultime 48 ore"></svg><div id="htip"></div></div>
+    <h4>Diretti a</h4>
+    <div class="rows">{% set fm = (fern.by_terminal or {'x':1}).values()|max %}{% for k, v in (fern.by_terminal or {}).items() %}<div class="row"><span>{{ tname.get(k, k) }}</span><span class="t"><i style="width:{{ (100 * v / fm)|round(1) }}%"></i></span><span class="n num">{{ v }}</span></div>{% endfor %}</div>
+    <p style="margin:12px 0 0"><button class="mapbtn" data-show="flussi">Vedi i flussi Fernetti → porto sulla carta</button></p>
+    <h4>Semafori di accesso al porto</h4>
+    <p class="small" style="margin:4px 0 0">{% for k, v in lights.items() %}{{ k }}: <strong>{{ 'verde' if v == 'green' else 'rosso' if v == 'red' else v }}</strong>{% if not loop.last %} · {% endif %}{% endfor %}</p>
+    <h4>Preavvisi doganali aperti: <span class="num">{{ pre.total or 0 }}</span></h4>
+    <p class="small" style="margin:4px 0 0">{% for k, v in (pre.states or {}).items() %}{{ k|capitalize }} <strong class="num">{{ v }}</strong>{% if not loop.last %} · {% endif %}{% endfor %}</p>
+    <p class="src">Letto alle {{ gen.strftime('%H:%M') }} · <a href="https://sinfomar.porto.trieste.it/index.jsp">Sinfomar</a> · dati aggregati, senza targhe</p>
+   </li>
+   <li class="sc">
+    <div class="lb">Avvisi meteo e bora</div>
+    <div class="big"><b>{{ status.meteo.value }}</b><span>Friuli Venezia Giulia</span></div>
+    <span class="lvl {{ status.meteo.cls }}">{{ status.meteo.word }}</span>
+    <ul class="evs">{% for i in news.meteo %}<li>{{ i.title }}</li>{% endfor %}</ul>
+    <p class="src">Letto alle {{ gen.strftime('%H:%M') }} · <a href="https://www.meteoalarm.org">MeteoAlarm</a> · fotografia oraria, non in tempo reale</p>
+   </li>
+   <li class="sc">
+    <div class="lb">Scioperi</div>
+    <div class="big"><b>{{ status.scioperi.value }}</b><span>ferrovie, merci e porti</span></div>
+    <span class="lvl {{ status.scioperi.cls }}">{{ status.scioperi.word }}</span>
+    <ul class="evs">{% for i in news.sciopero %}<li><span class="sev {{ i.sev }}">{{ i.sev_label }}</span> {{ i.title }}</li>{% endfor %}</ul>
+    <p class="src">Letto alle {{ gen.strftime('%H:%M') }} · <a href="https://scioperi.mit.gov.it/mit2/public/scioperi">Osservatorio scioperi MIT</a></p>
+   </li>
+   <li class="sc" id="strade">
+    <div class="lb">Strade dei camion</div>
+    {% if traffic.segments %}{% set slow = traffic.segments|selectattr('r')|selectattr('r', 'lt', 0.5)|list %}{% set mid = traffic.segments|selectattr('r')|selectattr('r', 'ge', 0.5)|selectattr('r', 'lt', 0.8)|list %}
+    <div class="big"><b>{{ 'Code' if slow else 'Rallentamenti' if mid else 'Scorrevole' }}</b><span>{{ traffic.segments|length }} tratti tra Fernetti e i varchi</span></div>
+    <ul class="tleg"><li><i class="tg"></i>scorrevole</li><li><i class="ty"></i>rallentato</li><li><i class="tr"></i>coda</li></ul>
+    {% else %}<div class="big"><b>{{ status.strade.value }}</b><span>comunicati A4 e A23</span></div>
+    <p class="small" style="margin:8px 0 0">Il traffico tratto per tratto (velocità attuale rispetto a quella libera, come le linee colorate di Google Maps) si accende con la chiave gratuita TomTom nel sito automatico.</p>{% endif %}
+    <ul class="evs">{% for i in news.strada %}<li><a href="{{ i.link }}" rel="noopener">{{ i.title }}</a></li>{% else %}<li>Nessun comunicato per le vie di accesso al porto.</li>{% endfor %}</ul>
+    <p style="margin:10px 0 0"><button class="mapbtn" data-show="flussi">Vedi i percorsi sulla carta</button></p>
+    <p class="src">Letto alle {{ gen.strftime('%H:%M') }} · Autostrade per l'Italia, Autostrade Alto Adriatico{% if traffic.segments %} · {{ traffic.attribution }}{% endif %}</p>
+   </li>
+   <li class="sc" id="ferrovia">
+    <div class="lb">Ferrovia</div>
+    {% set ra = rails|selectattr('lvl', 'eq', 'alert')|list %}
+    <div class="big"><b>{{ 'Criticità' if ra else 'Sciopero in calendario' if rstrikes else 'Regolare' }}</b><span>linee che servono il porto</span></div>
+    <ul class="rlist">{% for l in rails %}<li><button {% if l.at %}data-rail="{{ loop.index0 }}"{% else %}disabled{% endif %}><span class="lvl {{ l.lvl }}" style="margin:0">●</span><b>{{ l.n }}</b><span>{{ l.word }}{% if l.iss %}: {{ l.iss[0].t }}{% endif %}</span></button></li>{% endfor %}</ul>
+    {% if rstrikes %}<p class="small" style="margin:8px 0 0"><b>Scioperi:</b> {% for s in rstrikes %}{{ s.t }}{% if not loop.last %} · {% endif %}{% endfor %}</p>{% endif %}
+    <p class="small" style="margin:8px 0 0">Le posizioni dei treni merci non sono pubbliche (né RFI né Adriafer le pubblicano): lo stato delle linee viene dai comunicati RFI Infomobilità e dal calendario scioperi. Per contesto: nel 2024 il porto ha effettuato 7.647 treni merci, contro i 9.269 del 2021 (Shipping Italy).</p>
+    <p class="src">Letto alle {{ gen.strftime('%H:%M') }} · <a href="https://www.rfi.it/it/news-e-media/infomobilita.html">RFI Infomobilità</a> · Osservatorio scioperi MIT</p>
+   </li>
+   <li class="sc" id="navi">
+    <div class="lb">Navi nel porto</div>
+    <div class="big"><b class="num">{{ fleet|length }}</b><span>navi mercantili, da posizioni AIS</span></div>
+    <div class="pills" role="group" aria-label="Mostra sulla carta">
+     <button data-st="ormeggio">{{ states.ormeggio or 0 }} in banchina</button><button data-st="ancora">{{ states.ancora or 0 }} in rada</button><button data-st="moto">{{ states.moto or 0 }} in moto</button>
+    </div>
+    {% for g, lst in groups.items() %}{% if lst %}<h4>{{ g }}</h4><ul class="plist">{% for pl, n in lst %}<li><button data-place="{{ pl }}">{{ pl }} <b>{{ n }}</b></button></li>{% endfor %}</ul>{% endif %}{% endfor %}
+    <p class="src">Fotografia AIS delle {{ gen.strftime('%H:%M') }} · <a href="https://openwaters.io/ais/">Open Waters AIS</a>{% if d.ais.skipped_sources %} · {{ d.ais.skipped_sources }} posizioni escluse per le condizioni d'uso della fonte{% endif %}</p>
+   </li>
+   <li class="sc" id="arrivi">
+    <div class="lb">Navi in arrivo</div>
+    <div class="big"><b class="num">{{ arr|length }}</b><span>con destinazione finale Trieste, fuori dal porto</span></div>
+    <ul class="arrl">{% for a in arr %}<li><button data-arr="{{ loop.index0 }}"><span class="dot" style="background:var(--c{{ (cats.keys()|list).index(a.c) + 1 }})"></span><b>{{ a.n }}</b><span>{{ a.eta }}{% if a.how == 'stima' %} stimato{% endif %} · {{ a.nm }} mn · {{ a.sog }} nodi</span></button></li>{% else %}<li>Nessuna nave in rotta per Trieste nella fotografia AIS.</li>{% endfor %}</ul>
+    <p class="src">Destinazione e ETA dichiarate dalle navi via AIS; arrivo stimato da distanza e velocità per chi è in navigazione{% if preview %} · <b>{{ preview }}</b>{% endif %}</p>
+   </li>
+  </ul>
+ </section>
+</div>
+
+<style>
+.wide{max-width:96rem;margin:0 auto;padding:16px max(1.5vw,16px)}
+.box{background:var(--surface);border-radius:var(--radius);border:1px solid var(--rule);padding:20px 22px;margin-bottom:14px}
+.box h2{font-size:22px;font-weight:800}
+.box summary{cursor:pointer;list-style:none}.box summary::-webkit-details-marker{display:none}
+.box summary h2{display:inline}.box summary span{display:block;color:var(--ink-2);font-size:13.5px;margin-top:4px}
+.tw{overflow-x:auto;margin-top:14px}
+table{width:100%;border-collapse:collapse;font-size:13.5px}
+th{text-align:left;font-weight:700;color:var(--ink-2);font-size:12.5px;padding:8px 12px 8px 0;border-bottom:1.5px solid var(--ink)}
+td{padding:8px 12px 8px 0;border-bottom:1px solid var(--rule);vertical-align:top}
+td button{border:0;background:none;padding:0;font-weight:800;text-decoration:underline;text-underline-offset:3px;cursor:pointer;text-align:left}
+.dot{display:inline-block;width:12px;height:5px;border-radius:2px;margin-right:6px;vertical-align:2px}
+dl.made{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:12px;margin:14px 0 0}
+dl.made div{background:var(--surface-2);border-radius:10px;padding:10px 12px}dl.made dt{font-size:12.5px;color:var(--ink-2)}dl.made dd{margin:2px 0 0;font-weight:800;font-size:18px}
+footer{border-top:1px solid var(--rule);margin-top:24px}
+footer .wide{font-size:13px;color:var(--ink-2)}footer p{max-width:90ch}
+@media(max-width:640px){.stack thead{display:none}.stack tr{display:grid;padding:8px 0;border-bottom:1px solid var(--rule)}.stack td{display:flex;justify-content:space-between;gap:12px;border:0;padding:2px 0;text-align:right}.stack td::before{content:attr(data-l);color:var(--ink-2);text-align:left}}
+</style>
+<div class="wide">
+ <section class="box" id="progetto">
+  <h2>Il progetto</h2>
+  <p>TSPort è un progetto personale e indipendente. Ogni ora un programma legge fonti pubbliche, usa l'AI per tenere solo ciò che conta per chi pianifica al porto di Trieste e all'interporto di Fernetti, e pubblica questo bollettino. Non è collegato all'Autorità di Sistema Portuale del Mare Adriatico Orientale né alle aziende citate.</p>
+  <p class="mute small">Ispirato a Haven Daily (Rotterdam). Le categorie di rischio seguono Mansouri et al. (2010) e Mohsendokht et al. (2025).</p>
+ </section>
+ <details class="box" id="elenco">
+  <summary><h2>Tutte le {{ fleet|length }} navi della fotografia</h2><span>Come trasmesse via AIS, con i dati di Sinfomar dove il nome coincide. Seleziona un nome per trovarla sulla carta.</span></summary>
+  <div class="tw"><table class="stack">
+   <thead><tr><th>Nave</th><th>Tipo</th><th>Dove</th><th>Stato</th><th>Lunghezza</th><th>Bandiera</th><th>Da / per</th><th>Agenzia</th></tr></thead>
+   <tbody>{% for v in fleet %}<tr><td data-l="Nave"><button data-ship="{{ loop.index0 }}">{{ v.n }}</button></td><td data-l="Tipo"><span class="dot" style="background:var(--c{{ ['Container','Cisterna','Carico','Passeggeri'].index(v.c) + 1 }})"></span>{{ v.tsin or v.c }}</td><td data-l="Dove">{{ v.p }}</td><td data-l="Stato">{{ {'ormeggio':'in banchina','ancora':'all\'ancora','moto':'in moto'}[v.st] }}</td><td data-l="Lunghezza" class="num">{{ v.L }} m</td><td data-l="Bandiera">{{ v.flag }}</td><td data-l="Da / per">{{ v.fr }}{% if v.fr and v.to %} → {% endif %}{{ v.to }}</td><td data-l="Agenzia">{{ v.ag }}</td></tr>{% endfor %}</tbody>
+  </table></div>
+ </details>
+ <section class="box" id="metodo">
+  <h2>Come è stato fatto questo bollettino</h2>
+  <dl class="made">
+   <div><dt>Fonti controllate</dt><dd>{{ d.stats.sources }}</dd></div>
+   <div><dt>Elementi raccolti</dt><dd>{{ d.stats.checked }}</dd></div>
+   <div><dt>Tenuti come rilevanti</dt><dd>{{ d.stats.kept }}</dd></div>
+   <div><dt>Navi dall'AIS</dt><dd>{{ fleet|length }}</dd></div>
+  </dl>
+  <p class="small">Fonti: <a href="https://sinfomar.porto.trieste.it/index.jsp">Sinfomar</a>, <a href="https://openwaters.io/ais/">Open Waters AIS</a>, <a href="https://www.adriaports.com/">AdriaPorts</a>, <a href="https://www.shippingitaly.it/">Shipping Italy</a>, <a href="https://www.autostrade.it/">Autostrade per l'Italia</a>, <a href="https://www.autostradealtoadriatico.it/">Autostrade Alto Adriatico</a>, <a href="https://www.rfi.it/it/news-e-media/infomobilita.html">RFI</a>, <a href="https://scioperi.mit.gov.it/mit2/public/scioperi">Osservatorio scioperi MIT</a>, <a href="https://meteoalarm.org">MeteoAlarm</a>.</p>
+  {% if d.note %}<p class="small"><strong>{{ d.note }}</strong></p>{% endif %}
+  {% if d.errors %}<p class="small mute">Non raggiungibili in questo giro: {{ d.errors|join('; ') }}</p>{% else %}<p class="small mute">Tutte le fonti hanno risposto.</p>{% endif %}
+ </section>
+</div>
+<footer><div class="wide">
+ <p>Progetto personale e non ufficiale. Non collegato all'Autorità di Sistema Portuale del Mare Adriatico Orientale. Riassunti generati dall'AI: controllate sempre la fonte originale.</p>
+ <p>Privacy: nessun cookie e nessun tracciamento. Dati carta © OpenStreetMap contributors (ODbL). Posizioni navi: Open Waters AIS.</p>
+</div></footer>
+
+<script type="application/json" id="mapdata">{{ map_json|tojson }}</script>
+<script type="application/json" id="histdata">{{ hist_json|tojson }}</script>
+<script>
+{
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const M = JSON.parse($('#mapdata').textContent), H = JSON.parse($('#histdata').textContent);
+const col = c => `var(--c${M.cats.indexOf(c) + 1})`;
+const STATE = {ormeggio:'in banchina', ancora:"all'ancora", moto:'in moto'};
+const box = $('#map'), cv = $('#base'), ctx = cv.getContext('2d'), svg = $('#mapsvg'), pop = $('#pop');
+let G = null, PATHS = null, view = null, sel = null;
+const show = {cats: new Set(M.cats), st: new Set(['ormeggio','ancora','moto']), layers: new Set(['trucks','streets','rail','green','water','labels','arr','flows','traffic'])};
+const fernC = (M.trucks && M.trucks.c) || [4200, 5400];
+
+/* colori della carta: chiaro e scuro */
+const dark = () => { const m = getComputedStyle(document.documentElement).colorScheme; const t = document.documentElement.dataset.theme;
+  return t ? t === 'dark' : (m.includes('dark') && !m.includes('light')) || (m.includes('light dark') && matchMedia('(prefers-color-scheme: dark)').matches); };
+const PAL = d => d ? {water:'#0f1e29', wl:'111,151,173', land:'#1a242c', urban:'#202b34', ind:'#232d35', green:'#1d2b25', wood:'#1c2c22', area:'#26303a', coast:'#3c5566', rail:'#56636e', h3:'#2b3741', h3c:'#151e25', h2:'#34414c', h2c:'#151e25', h1:'#6b5a33', h1c:'#2a2418'}
+                    : {water:'#d6e5ee', wl:'111,151,173', land:'#f4f1ea', urban:'#ebe6de', ind:'#e6e1d7', green:'#e0e9d4', wood:'#d3e2c5', area:'#e9e0cc', coast:'#9db3c0', rail:'#b4ab9b', h3:'#ffffff', h3c:'#ddd6ca', h2:'#ffffff', h2c:'#d2c8b6', h1:'#f6dfa8', h1c:'#d6ba7e'};
+
+/* decodifica: [x0,y0,dx,dy,...] in metri, y verso nord -> Path2D con y verso il basso */
+const addLine = (p, a, close) => { let x = a[0], y = a[1]; p.moveTo(x, -y); for (let i = 2; i < a.length; i += 2) { x += a[i]; y += a[i+1]; p.lineTo(x, -y); } if (close) p.closePath(); };
+const build = list => { const p = new Path2D(); for (const a of list) addLine(p, a, false); return p; };
+const buildPoly = list => { const p = new Path2D(); for (const a of list) addLine(p, a, true); return p; };
+
+const fit = (x0, x1, y0, y1) => { const W = box.clientWidth, Hh = box.clientHeight - 90; const s = Math.min(W/(x1-x0), Hh/(y1-y0)); return {cx:(x0+x1)/2, cy:(y0+y1)/2 - 25/s, s}; };
+const VIEWS = { port: () => fit(-5600, 1600, -5000, 1800), moli: () => fit(-2400, 1100, -2900, -600), siot: () => fit(-400, 3300, -5100, -3700),
+  rada: () => fit(-8300, -2600, -1600, 2700), flussi: () => fit(-2200, 7600, -4500, 6000), adriatico: () => { const xs = M.arr.map(a => a.x).concat([-3000, 3000]), ys = M.arr.map(a => a.y).concat([-3000, 3000]);
+    return {...fit(Math.min(...xs) - 25000, Math.max(...xs) + 25000, Math.min(...ys) - 15000, Math.max(...ys) + 15000), far: true}; }, fern: () => fit(fernC[0]-1000, fernC[0]+1000, fernC[1]-650, fernC[1]+450), city: () => fit(-1300, 400, 300, 2300) };
+let hintT = null;
+const cover = () => { const F = G.frame; return Math.max(box.clientWidth/(F[2]-F[0]), box.clientHeight/(F[3]-F[1])); };
+// due modi: la carta dettagliata (non si esce dai suoi bordi) e l'Adriatico per le navi in arrivo
+const clampS = v => view && view.far ? Math.max(0.0025, v) : Math.min(6, Math.max(G ? cover() : 0.0025, v));
+
+const hull = (L, B) => { const h = B/2;
+  return `M${-L/2},${-h*.82} Q${-L/2},${-h} ${-L/2+B*.25},${-h} L${L*.28},${-h} Q${L/2},${-h*.7} ${L/2},0 Q${L/2},${h*.7} ${L*.28},${h} L${-L/2+B*.25},${h} Q${-L/2},${h} ${-L/2},${h*.82}Z`; };
+
+const drawBase = () => {
+  const W = box.clientWidth, Hh = box.clientHeight, dpr = Math.min(2, devicePixelRatio || 1);
+  if (cv.width !== Math.round(W*dpr) || cv.height !== Math.round(Hh*dpr)) { cv.width = Math.round(W*dpr); cv.height = Math.round(Hh*dpr); }
+  const P = PAL(dark()), {cx, cy, s} = view, k = Math.min(2.6, Math.max(.55, s / 0.15));
+  ctx.setTransform(dpr, 0, 0, dpr, 0, 0); ctx.fillStyle = P.water; ctx.fillRect(0, 0, W, Hh);
+  ctx.setTransform(dpr*s, 0, 0, dpr*s, dpr*(W/2 - cx*s), dpr*(Hh/2 + cy*s));
+  const lw = px => px / s; ctx.lineJoin = 'round'; ctx.lineCap = 'round';
+  const wf = Math.min(1, 0.3 / s);                        // da vicino le linee d'acqua si attenuano
+  if (show.layers.has('water') && !view.far) PATHS.water.forEach((p, i) => { ctx.strokeStyle = `rgba(${P.wl},${((0.5 - i*0.07) * wf).toFixed(3)})`; ctx.lineWidth = lw(0.9); ctx.stroke(p); });
+  const far = !!view.far;                                   // vista dell'Adriatico: niente dettagli urbani
+  if (PATHS.adriatic) { ctx.fillStyle = P.land; ctx.fill(PATHS.adriatic); const w = G.world; ctx.fillRect(w[0] - 4e5, w[1] - 4e5, 4e5, w[3] - w[1] + 8e5); }
+  ctx.fillStyle = P.land; ctx.fill(PATHS.land, 'evenodd');
+  if (far) return;
+  ctx.fillStyle = P.urban; ctx.fill(PATHS.urban);
+  ctx.fillStyle = P.ind; ctx.fill(PATHS.ind);
+  if (show.layers.has('green')) { ctx.fillStyle = P.green; ctx.fill(PATHS.green); ctx.fillStyle = P.wood; ctx.fill(PATHS.wood); }
+  ctx.fillStyle = P.water; ctx.fill(PATHS.lake);
+  ctx.fillStyle = P.area; ctx.fill(PATHS.areas);
+  if (show.layers.has('rail')) { ctx.strokeStyle = P.rail; ctx.lineWidth = lw(1); ctx.setLineDash(s > 0.25 ? [lw(5), lw(3)] : []); ctx.stroke(PATHS.rail); ctx.setLineDash([]); }
+  if (show.layers.has('streets')) {
+    if (s > 0.06) { ctx.strokeStyle = P.h3c; ctx.lineWidth = lw(1.6*k); ctx.stroke(PATHS.h3); ctx.strokeStyle = P.h3; ctx.lineWidth = lw(0.9*k); ctx.stroke(PATHS.h3); }
+    ctx.strokeStyle = P.h2c; ctx.lineWidth = lw(3*k); ctx.stroke(PATHS.h2); ctx.strokeStyle = P.h2; ctx.lineWidth = lw(1.9*k); ctx.stroke(PATHS.h2);
+    ctx.strokeStyle = P.h1c; ctx.lineWidth = lw(4.2*k); ctx.stroke(PATHS.h1); ctx.strokeStyle = P.h1; ctx.lineWidth = lw(2.8*k); ctx.stroke(PATHS.h1);
+  }
+  ctx.strokeStyle = P.coast; ctx.lineWidth = lw(1.1); ctx.stroke(PATHS.land);
+};
+
+const drawOver = () => {
+  const W = box.clientWidth, Hh = box.clientHeight, {cx, cy, s} = view;
+  let g = `<g transform="translate(${W/2 - cx*s},${Hh/2 + cy*s}) scale(${s})">`;
+  if (show.layers.has('trucks') && M.trucks && M.trucks.t.length) g += TRUCKS;
+  M.ships.forEach((v, i) => {
+    if (!show.cats.has(v.c) || !show.st.has(v.st)) return;
+    const f = Math.max(1, 20 / (s * v.L));
+    const wake = v.st === 'moto' ? `<path class="wake" d="M${-v.L/2},${-v.B*.35} l${-v.L*.7},${-v.B*1.1} M${-v.L/2},${v.B*.35} l${-v.L*.7},${v.B*1.1}"/>` : '';
+    const deck = v.st !== 'ancora' && s*v.L*f > 40 ? `<rect x="${-v.L*.44}" y="${-v.B*.36}" width="${v.L*.11}" height="${v.B*.72}" rx="${v.B*.08}" fill="#fff" opacity=".9"/>` : '';
+    const ring = sel === i ? `<circle class="ring" r="${v.L*.75}"/>` : '';
+    g += `<g class="sh ${v.st}${sel===i?' sel':''}" data-i="${i}" style="--hc:${col(v.c)}" transform="translate(${v.x},${-v.y}) rotate(${-v.h}) scale(${f})">${ring}${wake}<path class="hl" d="${hull(v.L, v.B)}" fill="${col(v.c)}"/>${deck}</g>`;
+  });
+  const showArr = show.layers.has('arr');
+  if (showArr) M.arr.forEach((v, i) => { if (!show.cats.has(v.c)) return;
+    const f = Math.max(1, 22 / (s * v.L)), wake = v.st === 'moto' ? `<path class="wake" d="M${-v.L/2},${-v.B*.35} l${-v.L*.7},${-v.B*1.1} M${-v.L/2},${v.B*.35} l${-v.L*.7},${v.B*1.1}"/>` : '';
+    g += `<g class="sh arr${sel === 'a'+i ? ' sel' : ''}" data-a="${i}" transform="translate(${v.x},${-v.y}) rotate(${-v.h}) scale(${f})">${sel === 'a'+i ? `<circle class="ring" r="${v.L*.75}"/>` : ''}${wake}<path class="hl" d="${hull(v.L, v.B)}" fill="${col(v.c)}"/></g>`; });
+  g += '</g>';
+  const Px = (x, y) => [W/2 + (x-cx)*s, Hh/2 - (y-cy)*s];
+  if (showArr) { let r = ''; M.arr.forEach(v => { if (!show.cats.has(v.c)) return; r += `<polyline class="route" points="${v.route.map(([x, y]) => Px(x, y).map(n => n.toFixed(1)).join(',')).join(' ')}"/>`; });
+    g = r + g; }
+  const PX = pts => pts.map(([x, y]) => Px(x, y).map(n => n.toFixed(1)).join(',')).join(' ');
+  let pre = '', post = '';
+  if (show.layers.has('traffic') && !view.far) for (const sg of M.traffic) {
+    const c = sg.closed ? 'tc' : sg.r == null ? 'tn' : sg.r >= .8 ? 'tg' : sg.r >= .5 ? 'ty' : 'tr';
+    pre += `<polyline class="traf ${c}" points="${PX(sg.pts)}"/>`; }
+  const fmax = Math.max(1, ...M.flows.map(o => o.f));
+  if ((show.layers.has('flows') && !view.far)) M.flows.forEach((o, i) => { if (!o.f && !o.p) return; const w = 3 + 11 * Math.sqrt((o.f || 0) / fmax), pp = PX(o.pts);
+    pre += `<g class="flow" data-fl="${i}"><polyline class="fc" points="${pp}" style="stroke-width:${w + 3}"/><polyline class="fi" points="${pp}" style="stroke-width:${w}"/><polyline class="fd" points="${pp}" style="stroke-width:${Math.max(1.5, w * .35)}"/></g>`; });
+  if ((show.layers.has('flows') && !view.far)) M.lights.forEach((l, i) => { const [x, y] = Px(l.at[0], l.at[1]);
+    post += `<g class="lt ${l.c === 'green' ? 'on' : l.c === 'red' ? 'off' : ''}" data-lt="${i}" transform="translate(${x.toFixed(1)},${y.toFixed(1)})"><rect x="-7" y="-13" width="14" height="26" rx="5"/><circle cy="-5.5" r="4"/><circle cy="5.5" r="4"/></g>`; });
+  if (show.layers.has('rail') && !view.far) M.rails.forEach((l, i) => { if (!l.at) return; const [x, y] = Px(l.at[0], l.at[1]);
+    post += `<g class="rl ${l.lvl}" data-rl="${i}" transform="translate(${x.toFixed(1)},${y.toFixed(1)})"><rect x="-11" y="-11" width="22" height="22" rx="6"/><path d="M-5 4h10M-5 -1h10M-3.5 -6v12M3.5 -6v12"/></g>`; });
+  g = pre + g + post;
+  // etichette in pixel, senza sovrapposizioni
+  const Pp = (x, y) => [W/2 + (x-cx)*s, Hh/2 - (y-cy)*s], boxes = [[W-70, Hh-150, W, Hh], [0, Hh-70, Math.min(W, 760), Hh]];
+  const L = [];
+  if (show.layers.has('labels')) {
+    for (const n of G.names) if (s > 0.03 || n.k === 'city') L.push({x:n.x, y:n.y, t:n.n, c: n.k === 'sea' ? 'lab sea' : n.k === 'city' ? 'lab city' : 'lab'});
+    if (s > 0.09) for (const a of G.areas) if (!/Interporto/.test(a.n)) L.push({x:a.x, y:a.y, t:a.n, c:'lab term'});
+  }
+  if (show.layers.has('trucks') && !view.far) L.unshift({x:fernC[0], y:fernC[1] + 260, t:`Fernetti · ${M.fern} camion fermi`, c:'lab fern'});
+  if (show.layers.has('rail') && !view.far) M.rails.forEach(l => { if (l.at) L.unshift({x:l.at[0], y:l.at[1], dy:-18, t:`${l.n} · ${l.word}`, c:`lab raill ${l.lvl}`}); });
+  if ((show.layers.has('flows') && !view.far)) M.flows.forEach(o => { if (o.f) { const e = o.pts[o.pts.length - 1]; L.unshift({x:e[0], y:e[1], dy:-14, t:`${o.g} · ${o.f} camion`, c:'lab flowl'}); } });
+  if (showArr) M.arr.forEach(v => { if (show.cats.has(v.c)) L.unshift({x:v.x, y:v.y, dy:-16, t:`${v.n} · arrivo ${v.eta}`, c:'lab ship arrl'}); });
+  if (s > 0.45) M.ships.forEach(v => { if (show.cats.has(v.c) && show.st.has(v.st)) L.unshift({x:v.x, y:v.y - v.B*1.5 - 14/s, t:v.n, c:'lab ship'}); });
+  for (const l of L) {
+    const [x, y0] = Pp(l.x, l.y), y = y0 + (l.dy || 0), w = l.t.length * (l.c.includes('sea') ? 7.6 : l.c.includes('city') ? 13 : 8.4) + 8;
+    if (x < w/2 || x > W - w/2 || y < 16 || y > Hh - 8) continue;
+    const b = [x - w/2, y - 14, x + w/2, y + 4];
+    if (boxes.some(o => b[0] < o[2] && b[2] > o[0] && b[1] < o[3] && b[3] > o[1])) continue;
+    boxes.push(b); g += `<text class="${l.c}" x="${x}" y="${y}" text-anchor="middle">${esc(l.t)}</text>`;
+  }
+  svg.innerHTML = g;
+  const m = [100, 250, 500, 1000, 2000, 5000, 10000, 20000, 50000, 100000].reduce((a, b) => Math.abs(b*s - 90) < Math.abs(a*s - 90) ? b : a);
+  $('#scale').innerHTML = `${m >= 1000 ? m/1000 + ' km' : m + ' m'}<div style="width:${Math.round(m*s)}px"></div>`;
+};
+let TRUCKS = '';
+let raf = 0;
+const draw = () => { if (!G) return; cancelAnimationFrame(raf); raf = requestAnimationFrame(() => {
+  const W = box.clientWidth, Hh = box.clientHeight; if (!W) return;
+  if (!view) view = VIEWS.port();
+  const c0 = cover();
+  if (view.far == null) view.far = false;
+  if (view.far && view.s > 0.03) { view.far = false; view.s = c0; }          // dall'Adriatico si rientra nella carta dettagliata
+  view.s = view.far ? Math.max(0.0025, view.s) : Math.min(6, Math.max(c0, view.s));
+  const F = view.far ? G.world : G.frame, hw = W/2/view.s, hh = Hh/2/view.s;
+  view.cx = (F[2]-F[0]) > 2*hw ? Math.min(F[2]-hw, Math.max(F[0]+hw, view.cx)) : (F[0]+F[2])/2;
+  view.cy = (F[3]-F[1]) > 2*hh ? Math.min(F[3]-hh, Math.max(F[1]+hh, view.cy)) : (F[1]+F[3])/2;
+  drawBase(); drawOver(); }); };
+
+fetch('geo.json').then(r => r.json()).then(g => {
+  G = g; const Lr = g.layers;
+  PATHS = { land: buildPoly(g.land), water: g.water.map(build), urban: buildPoly(Lr.urban), ind: buildPoly(Lr.ind), green: buildPoly(Lr.green),
+    wood: buildPoly(Lr.wood), lake: buildPoly(Lr.lake), areas: buildPoly(g.areas.flatMap(a => a.r)), rail: build(g.rail), adriatic: g.adriatic ? buildPoly(g.adriatic) : null, h1: build(Lr.h1), h2: build(Lr.h2), h3: build(Lr.h3) };
+  if (M.trucks && M.trucks.t.length) TRUCKS = M.trucks.t.map(([x,y,r]) => `<rect class="tk${r?'':' g'}" x="-8.25" y="-1.3" width="16.5" height="2.6" rx=".6" transform="translate(${x},${-y}) rotate(${-M.trucks.a})"/>`).join('');
+  $('#loading').remove(); draw();
+}).catch(() => { $('#loading').textContent = 'Carta non disponibile in questo momento.'; });
+const mapRO = new ResizeObserver(() => draw()); mapRO.observe(box);
+matchMedia('(prefers-color-scheme: dark)').addEventListener('change', draw);
+new MutationObserver(draw).observe(document.documentElement, {attributes:true, attributeFilter:['data-theme']});
+
+/* schede */
+const showPop = (html, x, y) => { $('#popc').innerHTML = html; pop.style.display = 'block';
+  const W = box.clientWidth, Hh = box.clientHeight; pop.style.left = Math.max(12, Math.min(x + 16, W - pop.offsetWidth - 12)) + 'px'; pop.style.top = Math.max(12, Math.min(y + 16, Hh - pop.offsetHeight - 60)) + 'px'; };
+const hidePop = () => { pop.style.display = 'none'; sel = null; draw(); };
+$('#popx').addEventListener('click', hidePop);
+const shipHtml = v => `<h3>${esc(v.n)}</h3><div class="small mute"><span class="dot" style="background:${col(v.c)}"></span>${esc(v.tsin || v.c)} · ${STATE[v.st]}</div><dl>
+  <dt>Dove</dt><dd>${esc(v.p)}</dd>${v.term ? `<dt>Terminal</dt><dd>${esc(v.term)}</dd>` : ''}${v.fr ? `<dt>Da</dt><dd>${esc(v.fr)}</dd>` : ''}${v.to ? `<dt>Per</dt><dd>${esc(v.to)}</dd>` : ''}
+  ${v.ag ? `<dt>Agenzia</dt><dd>${esc(v.ag)}</dd>` : ''}<dt>Lunghezza</dt><dd>${esc(v.L)} m</dd>${v.flag ? `<dt>Bandiera</dt><dd>${esc(v.flag)}</dd>` : ''}${v.st === 'moto' ? `<dt>Velocità</dt><dd>${esc(v.sog)} nodi</dd>` : ''}</dl>
+  <p class="small mute" style="margin:8px 0 0">Posizione AIS delle ${esc((v.seen || '').slice(11, 16))} UTC · MMSI ${esc(v.mmsi)}</p>`;
+const arrHtml = v => `<h3>${esc(v.n)}</h3><div class="small mute"><span class="dot" style="background:${col(v.c)}"></span>${esc(v.c)} · in arrivo a Trieste</div><dl>
+  <dt>Arrivo</dt><dd>${esc(v.eta)}${v.how === 'stima' ? ' (stima da distanza e velocità)' : v.how ? ' (dichiarato dalla nave)' : ''}</dd>${v.eta_ais && v.how === 'stima' ? `<dt>ETA AIS</dt><dd>${esc(v.eta_ais)}</dd>` : ''}
+  <dt>Distanza</dt><dd>${esc(v.nm)} miglia</dd><dt>Velocità</dt><dd>${esc(v.sog)} nodi${v.st === 'fermo' ? ', ferma' : ''}</dd><dt>Destinazione AIS</dt><dd>${esc(v.to)}</dd>
+  <dt>Lunghezza</dt><dd>${esc(v.L)} m</dd>${v.flag ? `<dt>Bandiera</dt><dd>${esc(v.flag)}</dd>` : ''}</dl><p class="small mute" style="margin:8px 0 0">MMSI ${esc(v.mmsi)} · fonte ${esc(v.src)}</p>`;
+const focusArr = i => { const v = M.arr[i]; sel = 'a' + i; view = {...fit(v.x - 30000, v.x + 30000, v.y - 20000, v.y + 20000), far: true}; draw(); showPop(arrHtml(v), box.clientWidth/2, box.clientHeight/2); };
+const flowHtml = o => `<h3>Fernetti → ${esc(o.g)}</h3><div class="small mute">Flusso dei camion fermi all'interporto</div><dl>
+  <dt>Camion fermi</dt><dd>${esc(o.f)} diretti a questo varco</dd>${o.p ? `<dt>Preavvisi</dt><dd>${esc(o.p)}</dd>` : ''}
+  ${o.terms.map(([n, v]) => `<dt>${esc(n)}</dt><dd>${esc(v)}</dd>`).join('')}<dt>Percorso</dt><dd>${esc(o.km)} km sulle strade principali</dd></dl>
+  <p class="small mute" style="margin:8px 0 0">Tracciato indicativo, calcolato sulla rete stradale OpenStreetMap. I camion non sono tracciati uno per uno: il numero viene da Sinfomar.</p>`;
+const lightHtml = l => `<h3>Semaforo ${esc(l.n)}</h3><p style="margin:6px 0 0">${l.c === 'green' ? 'Verde: accesso aperto' : l.c === 'red' ? 'Rosso: accesso fermo' : 'Stato non letto'}.</p><p class="small mute" style="margin:8px 0 0">Semafori pubblicati da Sinfomar per i camion diretti in porto.</p>`;
+const railHtml = l => `<h3>${esc(l.n)}</h3><div class="small"><span class="lvl ${l.lvl}" style="margin:0">${esc(l.word)}</span></div>
+  ${l.iss.length ? `<ul class="small" style="margin:8px 0 0;padding-left:18px">${l.iss.map(i => `<li>${i.l ? `<a href="${esc(i.l)}" rel="noopener">${esc(i.t)}</a>` : esc(i.t)}</li>`).join('')}</ul>` : '<p class="small" style="margin:8px 0 0">Nessun comunicato RFI per questa linea.</p>'}
+  ${M.rstrikes.length ? `<p class="small" style="margin:8px 0 0"><b>Scioperi:</b> ${M.rstrikes.map(s => esc(s.t)).join(' · ')}</p>` : ''}
+  <p class="small mute" style="margin:8px 0 0">Le posizioni dei treni merci non sono pubbliche: lo stato viene dai comunicati RFI e dal calendario scioperi.</p>`;
+const fernHtml = () => `<h3>Fernetti</h3><p style="margin:6px 0 0">${M.fern} camion fermi sul piazzale dell'interporto, in attesa di entrare in porto: ${M.fernRed} con semaforo rosso.</p><p class="small" style="margin:8px 0 0"><a href="#navi">Dettagli</a></p>`;
+const focusShip = i => { const v = M.ships[i]; sel = i; view = {cx: v.x, cy: v.y, s: 1.1}; draw(); showPop(shipHtml(v), box.clientWidth/2, box.clientHeight/2); };
+
+/* movimento: trascina, Ctrl/⌘ + rotella, pizzico */
+const pts = new Map(); let moved = 0, pinch0 = null, downT = null;
+box.addEventListener('pointerdown', e => { if (e.target.closest('button,.pop,.keybox,.zoom,a')) return; downT = e.target; box.setPointerCapture(e.pointerId); pts.set(e.pointerId, {x:e.clientX, y:e.clientY}); moved = 0;
+  if (pts.size === 2) { const [a, b] = [...pts.values()]; pinch0 = {d: Math.hypot(a.x-b.x, a.y-b.y), s: view.s}; } });
+box.addEventListener('pointermove', e => { const p0 = pts.get(e.pointerId); if (!p0 || !view) return;
+  if (pts.size === 1) { const dx = e.clientX - p0.x, dy = e.clientY - p0.y; moved += Math.abs(dx) + Math.abs(dy); if (moved > 4) box.classList.add('drag'); view.cx -= dx/view.s; view.cy += dy/view.s; }
+  pts.set(e.pointerId, {x:e.clientX, y:e.clientY});
+  if (pts.size === 2 && pinch0) { const [a, b] = [...pts.values()]; view.s = clampS(pinch0.s * Math.hypot(a.x-b.x, a.y-b.y) / pinch0.d); moved = 99; }
+  draw(); });
+const end = e => { const was = pts.has(e.pointerId); pts.delete(e.pointerId); if (pts.size < 2) pinch0 = null; box.classList.remove('drag');
+  if (!was || moved > 6 || e.type === 'pointercancel') return;
+  const t = downT; downT = null; const r = box.getBoundingClientRect(), mx = e.clientX - r.left, my = e.clientY - r.top;
+  const sh = t && t.closest && t.closest('[data-i]'), ar = t && t.closest && t.closest('[data-a]');
+  const fl = t && t.closest && t.closest('[data-fl]'), lt = t && t.closest && t.closest('[data-lt]'), rl = t && t.closest && t.closest('[data-rl]');
+  if (rl) showPop(railHtml(M.rails[+rl.dataset.rl]), mx, my);
+  else if (lt) showPop(lightHtml(M.lights[+lt.dataset.lt]), mx, my);
+  else if (fl) showPop(flowHtml(M.flows[+fl.dataset.fl]), mx, my);
+  else if (ar) { sel = 'a' + ar.dataset.a; draw(); showPop(arrHtml(M.arr[+ar.dataset.a]), mx, my); }
+  else if (sh) { sel = +sh.dataset.i; draw(); showPop(shipHtml(M.ships[sel]), mx, my); }
+  else if (t && t.closest && t.closest('.tk')) showPop(fernHtml(), mx, my);
+  else if (pop.style.display === 'block') hidePop(); };
+box.addEventListener('pointerup', end); box.addEventListener('pointercancel', end);
+const flashHint = msg => { const h = $('#hint'), old = h.dataset.t || (h.dataset.t = h.innerHTML); h.innerHTML = msg; h.classList.add('on'); clearTimeout(hintT);
+  hintT = setTimeout(() => { h.classList.remove('on'); setTimeout(() => { h.innerHTML = old; }, 300); }, 1800); };
+const zoomAt = (f, mx, my) => { const W = box.clientWidth, Hh = box.clientHeight;
+  if (f < 1 && !view.far && view.s <= cover() * 1.001) { flashHint('Questa è tutta la carta del porto. Per le navi in arrivo: Comandi → Adriatico'); return; }
+  const wx = view.cx + (mx - W/2)/view.s, wy = view.cy - (my - Hh/2)/view.s; view.s = clampS(view.s * f);
+  view.cx = wx - (mx - W/2)/view.s; view.cy = wy + (my - Hh/2)/view.s; draw(); };
+box.addEventListener('wheel', e => { if (!view) return; if (!(e.ctrlKey || e.metaKey)) { $('#hint').classList.add('on'); clearTimeout(hintT); hintT = setTimeout(() => $('#hint').classList.remove('on'), 1200); return; }
+  e.preventDefault(); const r = box.getBoundingClientRect(); zoomAt(Math.exp(-e.deltaY * 0.0025), e.clientX - r.left, e.clientY - r.top); }, {passive:false});
+$('#zin').addEventListener('click', () => zoomAt(1.5, box.clientWidth/2, box.clientHeight/2));
+$('#zout').addEventListener('click', () => zoomAt(1/1.5, box.clientWidth/2, box.clientHeight/2));
+
+/* il faro: il logo accende i comandi della carta */
+const logo = $('#logo'), faro = $('#faro'), beam = $('#beam');
+const openFaro = open => {
+  logo.setAttribute('aria-expanded', String(open)); faro.setAttribute('aria-hidden', String(!open)); faro.classList.toggle('open', open);
+  if (open) { const r = logo.querySelector('svg').getBoundingClientRect(); beam.style.left = (r.left + r.width/2) + 'px'; beam.style.top = (r.top + 6) + 'px';
+    beam.classList.remove('on'); void beam.offsetWidth; beam.classList.add('on'); setTimeout(() => faro.querySelector('button.tg')?.focus({preventScroll:true}), 450); }
+};
+logo.addEventListener('click', () => openFaro(logo.getAttribute('aria-expanded') !== 'true'));
+$('#keyFaro').addEventListener('click', () => { scrollTo({top:0, behavior:'smooth'}); openFaro(true); });
+$('#faroX').addEventListener('click', () => { openFaro(false); logo.focus(); });
+document.addEventListener('keydown', e => { if (e.key === 'Escape' && faro.classList.contains('open')) { openFaro(false); logo.focus(); } });
+document.addEventListener('pointerdown', e => { if (faro.classList.contains('open') && !e.target.closest('#faro,#logo,#keyFaro')) openFaro(false); });
+const toggle = (set, key, b) => { set.has(key) ? set.delete(key) : set.add(key); b.setAttribute('aria-pressed', String(set.has(key))); draw(); };
+for (const b of faro.querySelectorAll('[data-cat]')) b.addEventListener('click', () => toggle(show.cats, b.dataset.cat, b));
+for (const b of faro.querySelectorAll('[data-st]')) b.addEventListener('click', () => toggle(show.st, b.dataset.st, b));
+for (const b of faro.querySelectorAll('[data-layer]')) b.addEventListener('click', () => toggle(show.layers, b.dataset.layer, b));
+for (const b of faro.querySelectorAll('[data-go]')) b.addEventListener('click', () => { view = VIEWS[b.dataset.go](); draw(); box.scrollIntoView({behavior:'smooth', block:'end'}); });
+$('#fs').addEventListener('click', () => { try { document.fullscreenElement ? document.exitFullscreen() : box.requestFullscreen().catch(() => {}); } catch (err) {} });
+$('#reset').addEventListener('click', () => { show.cats = new Set(M.cats); show.st = new Set(['ormeggio','ancora','moto']); show.layers = new Set(['trucks','streets','rail','green','water','labels','arr','flows','traffic']);
+  for (const b of faro.querySelectorAll('.tg')) b.setAttribute('aria-pressed', 'true'); view = VIEWS.port(); hidePop(); });
+
+/* pulsanti nella pagina che portano sulla carta */
+const toMap = () => box.scrollIntoView({behavior:'smooth', block:'end'});
+for (const b of document.querySelectorAll('.pills [data-st]')) b.addEventListener('click', () => { show.st = new Set([b.dataset.st]); for (const o of faro.querySelectorAll('[data-st]')) o.setAttribute('aria-pressed', String(o.dataset.st === b.dataset.st)); toMap(); draw(); });
+for (const b of document.querySelectorAll('[data-place]')) b.addEventListener('click', () => { const vs = M.ships.filter(v => v.p === b.dataset.place); if (!vs.length) return;
+  const xs = vs.map(v => v.x), ys = vs.map(v => v.y), pad = 700; view = fit(Math.min(...xs) - pad, Math.max(...xs) + pad, Math.min(...ys) - pad, Math.max(...ys) + pad); toMap(); draw(); });
+for (const b of document.querySelectorAll('[data-show]')) b.addEventListener('click', () => { show.layers.add('flows'); show.layers.add('traffic'); view = VIEWS[b.dataset.show](); toMap(); draw(); });
+for (const b of document.querySelectorAll('[data-rail]')) b.addEventListener('click', () => { const l = M.rails[+b.dataset.rail]; show.layers.add('rail');
+  view = fit(l.at[0] - 2500, l.at[0] + 2500, l.at[1] - 2000, l.at[1] + 1500); toMap(); draw(); setTimeout(() => showPop(railHtml(l), box.clientWidth/2, box.clientHeight/2), 400); });
+for (const b of document.querySelectorAll('[data-arr]')) b.addEventListener('click', () => { toMap(); focusArr(+b.dataset.arr); });
+for (const b of document.querySelectorAll('[data-ship]')) b.addEventListener('click', () => { toMap(); focusShip(+b.dataset.ship); });
+
+/* storico Fernetti, 48 ore */
+const hb = $('#hist'), hs = hb.querySelector('svg'), ht = $('#htip'); let hp = [];
+const drawHist = () => { const W = hb.clientWidth, Hh = hb.clientHeight, m = {l:32, r:8, t:8, b:20}, cut = Date.now() - 48*3600e3;
+  hp = H.map(h => ({t: Date.parse(h.ts), v: h.v})).filter(p => p.t >= cut);
+  const vmax = Math.max(400, ...hp.map(p => p.v));
+  const X = t => m.l + (t - cut)/(48*3600e3)*(W - m.l - m.r), Y = v => m.t + (1 - v/vmax)*(Hh - m.t - m.b);
+  let g = '';
+  for (const v of [0, 200, 400]) g += `<line x1="${m.l}" x2="${W-m.r}" y1="${Y(v)}" y2="${Y(v)}" stroke="var(--rule)"/><text x="${m.l-6}" y="${Y(v)+4}" text-anchor="end">${v}</text>`;
+  g += `<text x="${m.l}" y="${Hh-4}">−48 h</text><text x="${W-m.r}" y="${Hh-4}" text-anchor="end">ora</text>`;
+  if (hp.length > 1) g += `<polyline points="${hp.map(p => X(p.t) + ',' + Y(p.v)).join(' ')}" fill="none" stroke="var(--accent)" stroke-width="2"/>`;
+  for (const p of hp) { p.x = X(p.t); p.y = Y(p.v); g += `<circle cx="${p.x}" cy="${p.y}" r="3.5" fill="var(--accent)"/>`; }
+  if (hp.length < 3) g += `<text x="${W/2}" y="${m.t+16}" text-anchor="middle">Storico in costruzione: un punto ogni ora</text>`;
+  hs.innerHTML = g; };
+const histRO = new ResizeObserver(drawHist); histRO.observe(hb);
+hb.addEventListener('pointermove', e => { if (!hp.length) return; const r = hb.getBoundingClientRect(), mx = e.clientX - r.left;
+  const p = hp.reduce((a, b) => Math.abs(b.x - mx) < Math.abs(a.x - mx) ? b : a);
+  ht.textContent = `${new Date(p.t).toLocaleString('it-IT', {weekday:'short', hour:'2-digit', minute:'2-digit'})}: ${p.v} camion`;
+  ht.style.display = 'block'; ht.style.left = Math.min(p.x + 8, hb.clientWidth - ht.offsetWidth) + 'px'; ht.style.top = Math.max(0, p.y - 30) + 'px'; });
+hb.addEventListener('pointerleave', () => { ht.style.display = 'none'; });
+}
+</script>
+</body>
+</html>

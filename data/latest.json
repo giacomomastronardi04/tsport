@@ -1,0 +1,429 @@
+{
+ "generated": "2026-12-05T17:06:00+00:00",
+ "dials": {
+  "accesso": {
+   "level": "good",
+   "value": "Aperto",
+   "note": "Semafori Sinfomar: Porto (AdSP) verde, Punto Franco Nuovo verde, PLT verde"
+  },
+  "fernetti": {
+   "level": "warning",
+   "value": "274 mezzi fermi",
+   "note": "259 con semaforo rosso; diretti a PLT 208, Samer (Molo VI) 65, TIMT (Molo VI) 1"
+  },
+  "meteo": {
+   "level": "good",
+   "value": "Nessun avviso",
+   "note": "MeteoAlarm, area Friuli Venezia Giulia"
+  },
+  "scioperi": {
+   "level": "warning",
+   "value": "2 in calendario",
+   "note": "Ferrovie, merci e porti, nazionali o FVG, prossimi 21 giorni"
+  },
+  "ferrovia": {
+   "level": "good",
+   "value": "Regolare",
+   "note": "RFI Infomobilità, linee di Trieste, Udine, Tarvisio, Gorizia"
+  },
+  "strade": {
+   "level": "good",
+   "value": "Nessuna criticità",
+   "note": "Comunicati viabilità A4 e A23"
+  },
+  "navi": {
+   "level": "info",
+   "value": "14 navi",
+   "note": "In porto o in arrivo (Sinfomar)"
+  }
+ },
+ "items": [
+  {
+   "id": "sc1",
+   "kind": "sciopero",
+   "source": "MIT – Osservatorio scioperi",
+   "link": "https://scioperi.mit.gov.it/mit2/public/scioperi",
+   "date": "2026-12-16",
+   "title": "Sciopero ferroviario nazionale di 23 ore, dalle 3:00 del 16/12 alle 2:00 del 17/12 (UILT-UIL)",
+   "severity": "media",
+   "category": "organizzativo",
+   "affects": [
+    "Ferrovia",
+    "Container",
+    "Ro-Ro"
+   ],
+   "summary": "La UILT-UIL ha proclamato uno sciopero nazionale del personale operativo ferroviario per quasi un'intera giornata.",
+   "impact": "I treni merci da e per il porto possono saltare o slittare: conviene anticipare le partenze del 15/12 o prevedere sosta in banchina.",
+   "cat_label": "Organizzativo / lavoro",
+   "ai": true
+  },
+  {
+   "id": "sc2",
+   "kind": "sciopero",
+   "source": "MIT – Osservatorio scioperi",
+   "link": "https://scioperi.mit.gov.it/mit2/public/scioperi",
+   "date": "2026-12-18",
+   "title": "Sciopero nazionale del trasporto merci, 24 ore il 18/12 (USB Lavoro Privato)",
+   "severity": "media",
+   "category": "organizzativo",
+   "affects": [
+    "Autotrasporto/Fernetti"
+   ],
+   "summary": "USB ha proclamato 24 ore di sciopero per il personale dipendente delle imprese del trasporto merci.",
+   "impact": "Possibili meno camion in ingresso e uscita il 18/12; l'adesione a Trieste è da verificare con gli autotrasportatori.",
+   "cat_label": "Organizzativo / lavoro",
+   "ai": true
+  },
+  {
+   "id": "sua",
+   "kind": "news",
+   "source": "AdriaPorts",
+   "link": "https://www.adriaports.com/it/news/canale-di-suez-a-novembre-336-di-transiti/",
+   "date": "05/12/2026",
+   "title": "Canale di Suez, a novembre + 33,6% di transiti",
+   "severity": "media",
+   "category": "geopolitico",
+   "affects": [
+    "Container",
+    "Tutto il porto"
+   ],
+   "summary": "A novembre i transiti nel Canale sono cresciuti di un terzo rispetto a un anno prima e i ricavi dell'autorità del Canale sono più che raddoppiati; l'associazione degli armatori spinge per il ritorno delle grandi compagnie.",
+   "impact": "Un ritorno stabile su Suez accorcerebbe di 7-10 giorni la rotta Asia-Adriatico: possibili cambi di rotazione e arrivi a ondate ai terminal container.",
+   "cat_label": "Geopolitico",
+   "ai": true
+  },
+  {
+   "id": "nol",
+   "kind": "news",
+   "source": "Shipping Italy",
+   "link": "https://www.shippingitaly.it/2026/12/03/impennata-16-dei-noli-container-shanghai-genova/",
+   "date": "03/12/2026",
+   "title": "Impennata (+16%) dei noli container Shanghai – Genova",
+   "severity": "bassa",
+   "category": "economico",
+   "affects": [
+    "Container"
+   ],
+   "summary": "I noli spot dalla Cina al Mediterraneo occidentale sono saliti del 16% in una settimana, mentre alcune portacontainer tornano a passare da Suez.",
+   "impact": "Segnale da seguire per il costo dei servizi Far East verso l'Adriatico e per eventuali concentrazioni di arrivi.",
+   "cat_label": "Economico / mercato",
+   "ai": true
+  },
+  {
+   "id": "a4",
+   "kind": "news",
+   "source": "AdriaPorts",
+   "link": "https://www.adriaports.com/it/logistica/a4-quattro-morti-in-un-tamponamento/",
+   "date": "03/12/2026",
+   "title": "A4, quattro morti in un tamponamento",
+   "severity": "bassa",
+   "category": "umano",
+   "affects": [
+    "Autotrasporto/Fernetti"
+   ],
+   "summary": "Il 3 dicembre un'auto ha tamponato un mezzo pesante fermo in coda sulla A4 Venezia-Trieste; l'autostrada è stata chiusa verso Trieste.",
+   "impact": "Evento concluso, ma ricorda che una chiusura della A4 verso Trieste ferma l'afflusso di camion a Fernetti e ai terminal per ore.",
+   "cat_label": "Errore umano / incidente",
+   "ai": true
+  },
+  {
+   "id": "a23",
+   "kind": "strada",
+   "source": "Autostrade per l'Italia",
+   "link": "https://www.autostrade.it/it/comunicazione-e-media/comunicati-stampa-viabilita",
+   "date": "",
+   "title": "A23 Udine-Tarvisio: riaperto il tratto tra Udine Nord e Gemona in entrambe le direzioni",
+   "severity": "bassa",
+   "category": "accessibilita",
+   "affects": [
+    "Autotrasporto/Fernetti"
+   ],
+   "summary": "Autostrade per l'Italia comunica la riapertura del tratto tra Udine Nord e Gemona.",
+   "impact": "Il collegamento stradale verso l'Austria è di nuovo percorribile in entrambe le direzioni.",
+   "cat_label": "Accessibilità (mare, strada, ferro)",
+   "ai": true
+  },
+  {
+   "id": "dig",
+   "kind": "news",
+   "source": "AdriaPorts",
+   "link": "https://www.adriaports.com/it/logistica/trieste-e-monfalcone-in-prima-linea-su-digitalizzazione-logistica/",
+   "date": "04/12/2026",
+   "title": "Trieste e Monfalcone in prima linea su digitalizzazione logistica",
+   "severity": "bassa",
+   "category": "tecnologico",
+   "affects": [
+    "Ferrovia"
+   ],
+   "summary": "Adriafer e CIRCLE lavorano per integrare i dati che accompagnano le merci tra porto, ferrovia e operatori.",
+   "impact": "Nessun impatto immediato; nel medio periodo meno tempi morti tra nave e treno.",
+   "cat_label": "Tecnologico / cyber",
+   "ai": true
+  },
+  {
+   "id": "fmc",
+   "kind": "news",
+   "source": "Shipping Italy",
+   "link": "https://www.shippingitaly.it/2026/12/04/la-fmc-mette-sotto-la-lente-msc-e-zim-intese-piu-ampie-di-quanto-dichiarato/",
+   "date": "04/12/2026",
+   "title": "La Fmc mette sotto la lente Msc e Zim: “Intese più ampie di quanto dichiarato”",
+   "severity": "bassa",
+   "category": "economico",
+   "affects": [
+    "Container"
+   ],
+   "summary": "L'autorità marittima statunitense indaga su accordi tra MSC e Zim per razionalizzare la capacità e gestire le emergenze di Suez e Panama.",
+   "impact": "Da seguire: MSC controlla la maggioranza del Trieste Marine Terminal e le sue scelte di rete pesano sui volumi del Molo VII.",
+   "cat_label": "Economico / mercato",
+   "ai": true
+  }
+ ],
+ "sinfomar": {
+  "ships": [
+   {
+    "name": "CMA CGM CARMEN",
+    "type": "FULL CONTAINER",
+    "agent": "ISS TOSITTI",
+    "terminal": "T.M.T.-MOLO VII",
+    "berth": "",
+    "from": "Koper",
+    "to": "El Iskandariya (= Alexandria)"
+   },
+   {
+    "name": "ULUSOY-16",
+    "type": "RORO",
+    "agent": "SAMER & CO SHIPPING",
+    "terminal": "SCALO LEGNAMI - PLT",
+    "berth": "43",
+    "from": "Cesme",
+    "to": "Cesme"
+   },
+   {
+    "name": "LADY BERNA",
+    "type": "GENERAL CARGO",
+    "agent": "A.M.R.",
+    "terminal": "TERMINAL CEREALI - PROMOLOG",
+    "berth": "45",
+    "from": "Barletta",
+    "to": "Izmir"
+   },
+   {
+    "name": "SEADANCER",
+    "type": "TANKER",
+    "agent": "ISS TOSITTI",
+    "terminal": "SIOT",
+    "berth": "",
+    "from": "Ceyhan",
+    "to": "Piraeus"
+   },
+   {
+    "name": "MORAGA",
+    "type": "FULL CONTAINER",
+    "agent": "MARTINOLI",
+    "terminal": "SCALO LEGNAMI - PLT",
+    "berth": "P.L.T.",
+    "from": "Rijeka",
+    "to": "Ravenna"
+   },
+   {
+    "name": "ECO MALTA",
+    "type": "RORO",
+    "agent": "A.M.R.",
+    "terminal": "SCALO LEGNAMI - PLT",
+    "berth": "SL",
+    "from": "Gemlik",
+    "to": "AMBARLI"
+   },
+   {
+    "name": "MINERVA CORALIA",
+    "type": "TANKER",
+    "agent": "MARTINOLI",
+    "terminal": "SIOT",
+    "berth": "SIOT",
+    "from": "Corpus Christi",
+    "to": "Piraeus"
+   },
+   {
+    "name": "BC INTEGRITY",
+    "type": "BULK CARRIER",
+    "agent": "SAMER & CO SHIPPING",
+    "terminal": "ADRIATERMINAL",
+    "berth": "13",
+    "from": "Diliskelesi",
+    "to": "Villagarcia (de Arousa)"
+   },
+   {
+    "name": "SVR MERCURY",
+    "type": "GENERAL CARGO",
+    "agent": "SAMER & CO SHIPPING",
+    "terminal": "P.I.-CANALE NAVIGABILE",
+    "berth": "SAFA",
+    "from": "Tasucu",
+    "to": "Ravenna"
+   },
+   {
+    "name": "ULUSOY-15",
+    "type": "RORO",
+    "agent": "SAMER & CO SHIPPING",
+    "terminal": "SCALO LEGNAMI - PLT",
+    "berth": "43",
+    "from": "Cesme",
+    "to": "Cesme"
+   },
+   {
+    "name": "COBRA",
+    "type": "OTHER",
+    "agent": "GFC SHIPPING",
+    "terminal": "PUNTO FRANCO NUOVO",
+    "berth": "",
+    "from": "Chioggia",
+    "to": "Chioggia"
+   },
+   {
+    "name": "MARU C",
+    "type": "TUG",
+    "agent": "MARTINOLI",
+    "terminal": "PORTO INDUSTRIALE",
+    "berth": "ARS. BAC4",
+    "from": "Venezia",
+    "to": "Venezia"
+   },
+   {
+    "name": "NEPTUNIA",
+    "type": "BULK CARRIER",
+    "agent": "DE PALO",
+    "terminal": "PORTO INDUSTRIALE",
+    "berth": "FINCANTIERI BACINO",
+    "from": "Koper",
+    "to": "Istanbul"
+   },
+   {
+    "name": "AGIA MARINA",
+    "type": "GENERAL CARGO",
+    "agent": "GASTALDI",
+    "terminal": "ADRIATERMINAL",
+    "berth": "RADA",
+    "from": "Tanjung Sekong, Jv",
+    "to": "Gebze"
+   }
+  ],
+  "lights": {
+   "Porto (AdSP)": "green",
+   "Punto Franco Nuovo": "green",
+   "PLT": "green"
+  },
+  "fernetti": {
+   "total": 274,
+   "red": 259,
+   "green": 15,
+   "by_terminal": {
+    "PLT": 208,
+    "SAMER SEAPORTS TERMINALS": 65,
+    "T.I.M.T. - MOLO VI": 1
+   }
+  },
+  "preavvisi": {
+   "total": 301,
+   "states": {
+    "PREAVVISO DOGANALE DA FARE": 153,
+    "ACCETTATO DALLA DOGANA": 146,
+    "ALTRO": 2
+   }
+  }
+ },
+ "ais": {
+  "ships": [
+   {
+    "name": "EPHESUS SEAWAYS",
+    "mmsi": 271046489,
+    "type": 71,
+    "length": 238,
+    "beam": 34,
+    "heading": 250.0,
+    "cog": 153.7,
+    "sog": 0.7,
+    "status": 0,
+    "destination": "ITTRS",
+    "eta": "12-05 16:30",
+    "source": "aisstream",
+    "lat": 45.64183,
+    "lon": 13.74673,
+    "seen": "2026-12-05T17:01:27Z",
+    "flag": "TR"
+   },
+   {
+    "name": "PACIFIC ACTIVITY",
+    "mmsi": 477112100,
+    "type": 70,
+    "length": 199,
+    "beam": 32,
+    "heading": 77.0,
+    "cog": 183.3,
+    "sog": 0.4,
+    "status": 1,
+    "destination": "IT RAN>IT TRS",
+    "eta": "12-04 23:15",
+    "source": "aisstream",
+    "lat": 45.66401,
+    "lon": 13.67224,
+    "seen": "2026-12-05T16:59:22Z",
+    "flag": "HK"
+   },
+   {
+    "name": "HARVESTER",
+    "mmsi": 636092733,
+    "type": 70,
+    "length": 181,
+    "beam": 30,
+    "heading": 329.0,
+    "cog": 173.7,
+    "sog": 0.0,
+    "status": 5,
+    "destination": "ITMNF > ITTRS",
+    "eta": "12-08 12:00",
+    "source": "aisstream",
+    "lat": 45.78932,
+    "lon": 13.55095,
+    "seen": "2026-12-05T17:00:31Z",
+    "flag": "LR"
+   },
+   {
+    "name": "LADY BERNA",
+    "mmsi": 577521000,
+    "type": 70,
+    "length": 100,
+    "beam": 16,
+    "heading": 84.0,
+    "cog": 77.4,
+    "sog": 0.0,
+    "status": 5,
+    "destination": "ITTRS",
+    "eta": "12-05 02:00",
+    "source": "aisstream",
+    "lat": 45.63628,
+    "lon": 13.75613,
+    "seen": "2026-12-05T17:01:50Z",
+    "flag": "VU"
+   }
+  ],
+  "note": "Fotografia Open Waters AIS",
+  "attribution": "Open Waters AIS",
+  "at": "2026-12-05T17:06:00+00:00"
+ },
+ "history": [
+  {
+   "ts": "2026-12-05T11:05:00+00:00",
+   "fernetti": 274,
+   "fernetti_red": 259,
+   "preavvisi": 301,
+   "ships": 14
+  }
+ ],
+ "stats": {
+  "checked": 121,
+  "kept": 8,
+  "sources": 9
+ },
+ "errors": [],
+ "note": "Prima pubblicazione: i dati si rigenerano ogni ora."
+}
