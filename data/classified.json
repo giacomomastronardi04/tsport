@@ -172,5 +172,11 @@
 },
 "dff67f9cb103": {
 "relevant": false
+},
+"e6c87c2ef490": {
+"relevant": true,
+"severity": "bassa",
+"category": null,
+"ai": false
 }
 }
