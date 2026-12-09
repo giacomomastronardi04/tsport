@@ -235,5 +235,35 @@
 "severity": "bassa",
 "category": null,
 "ai": false
+},
+"3c246a6829e5": {
+"relevant": false
+},
+"436a8418aca0": {
+"relevant": false
+},
+"55b0e37ff9d4": {
+"relevant": false
+},
+"516ca7250eb9": {
+"relevant": false
+},
+"f1c39493e575": {
+"relevant": true,
+"severity": "bassa",
+"category": null,
+"ai": false
+},
+"dcc44a3fa401": {
+"relevant": true,
+"severity": "bassa",
+"category": null,
+"ai": false
+},
+"0acc2b26b4e8": {
+"relevant": true,
+"severity": "bassa",
+"category": null,
+"ai": false
 }
 }
