@@ -220,5 +220,20 @@
 "severity": "bassa",
 "category": null,
 "ai": false
+},
+"cf0d45c47c9b": {
+"relevant": false
+},
+"b71783fc0306": {
+"relevant": true,
+"severity": "bassa",
+"category": null,
+"ai": false
+},
+"cd68a0b82c60": {
+"relevant": true,
+"severity": "bassa",
+"category": null,
+"ai": false
 }
 }
