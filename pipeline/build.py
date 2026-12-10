@@ -16,16 +16,52 @@ GIORNI = ["Lunedì", "Martedì", "Mercoledì", "Giovedì", "Venerdì", "Sabato",
 MESI = ["gennaio", "febbraio", "marzo", "aprile", "maggio", "giugno", "luglio", "agosto", "settembre",
         "ottobre", "novembre", "dicembre"]
 SEV = {"alta": ("high", "Alto"), "media": ("medium", "Medio"), "bassa": ("low", "Basso")}
-LEVEL = {"good": ("ok", "Normale"), "info": ("ok", "Normale"), "warning": ("watch", "Attenzione"),
+LEVEL = {"good": ("ok", "Normale"), "info": ("ok", "Normale"), "unknown": ("unk", "Fonte non raggiungibile"),
+         "warning": ("watch", "Attenzione"),
          "serious": ("alert", "Allerta"), "critical": ("alert", "Allerta")}
 START = date(2026, 12, 5)
 
 
-def when(iso):
+MESI3 = ["gen", "feb", "mar", "apr", "mag", "giu", "lug", "ago", "set", "ott", "nov", "dic"]
+
+
+def when(value):
+    """Date ISO o RSS ("Tue, 08 Dec 2026 15:04:18 +0000") in ora italiana: "8 dic, 16:04"."""
+    from email.utils import parsedate_to_datetime
+    s = str(value or "").strip()
+    if not s:
+        return ""
+    if re.fullmatch(r"\d{4}-\d\d-\d\d", s):
+        y, m, d = map(int, s.split("-"))
+        return f"{d} {MESI3[m - 1]}"
     try:
-        return datetime.fromisoformat(str(iso).replace("Z", "+00:00")).astimezone(ROME).strftime("%d/%m %H:%M")
+        dt = datetime.fromisoformat(s.replace("Z", "+00:00"))
     except ValueError:
-        return iso or ""
+        try:
+            dt = parsedate_to_datetime(s)
+        except (TypeError, ValueError):
+            return s
+    if dt.tzinfo is None:
+        dt = dt.replace(tzinfo=ROME)
+    dt = dt.astimezone(ROME)
+    return f"{dt.day} {MESI3[dt.month - 1]}, {dt:%H:%M}"
+
+
+SOURCE_NAMES = {"news": "Notizie (AdriaPorts, Shipping Italy, Autostrade Alto Adriatico)",
+                "scioperi": "Osservatorio scioperi MIT", "meteo": "MeteoAlarm",
+                "strade": "Autostrade per l'Italia", "ferrovia": "RFI Infomobilità"}
+
+
+def nice_error(e: str) -> str:
+    name, _, why = str(e).partition(":")
+    name = SOURCE_NAMES.get(name, name.replace("Sinfomar/", "Sinfomar, "))
+    if re.search(r"timed out|timeout", why, re.I):
+        why = "non ha risposto in tempo"
+    elif m := re.search(r"\b([45]\d\d)\b", why):
+        why = f"ha risposto con un errore ({m[1]})"
+    else:
+        why = "non raggiungibile"
+    return f"{name}: {why}"
 
 
 def flows(fern: dict, pre: dict) -> list:
@@ -88,6 +124,7 @@ def build(src: str, dst: str):
     env = Environment(loader=FileSystemLoader(os.path.join(os.path.dirname(os.path.abspath(src)), "..", "templates")),
                       autoescape=select_autoescape(["html", "j2"]))
     env.filters["when"] = when
+    env.filters["nice_error"] = nice_error
     html = env.get_template("index.html.j2").render(
         d=d, gen=gen, weekday=GIORNI[gen.weekday()], datestr=f"{gen.day} {MESI[gen.month - 1]} {gen.year}",
         short=f"{GIORNI[gen.weekday()][:3]} {gen.day} {MESI[gen.month - 1][:3]}", num=(gen.date() - START).days + 1,
