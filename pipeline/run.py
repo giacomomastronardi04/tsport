@@ -24,14 +24,15 @@ def dial(level, value, note):
     return {"level": level, "value": value, "note": note}
 
 
-def dials(s: dict, items: dict, ais_data: dict) -> dict:
+def dials(s: dict, items: dict, ais_data: dict, errors: list | None = None) -> dict:
     d = {}
+    failed = {e.split(":", 1)[0] for e in (errors or [])}
     lights = s.get("lights") or {}
     if lights:
         bad = [k for k, v in lights.items() if v != "green"]
         lvl = "critical" if any(lights[k] == "red" for k in bad) else ("warning" if bad else "good")
         d["accesso"] = dial(lvl, "Aperto" if not bad else "Limitato",
-                            "Semafori Sinfomar: " + ", ".join(f"{k} {'verde' if v == 'green' else v}" for k, v in lights.items()))
+                            "Semafori Sinfomar: " + ", ".join(f"{k} {'verde' if v == 'green' else 'rosso' if v == 'red' else v}" for k, v in lights.items()))
     f = s.get("fernetti")
     if f:
         lvl = "critical" if f["total"] >= C.FERNETTI_ROSSO else "warning" if f["total"] >= C.FERNETTI_GIALLO else "good"
@@ -43,9 +44,12 @@ def dials(s: dict, items: dict, ais_data: dict) -> dict:
     d["meteo"] = dial(lvl, f"{len(met)} avvisi" if met else "Nessun avviso", "MeteoAlarm, area Friuli Venezia Giulia")
     sc = items.get("scioperi", [])
     soon = [x for x in sc if x.get("date") and x["date"] <= (datetime.now(ROME) + timedelta(days=3)).strftime("%Y-%m-%d")]
-    d["scioperi"] = dial("serious" if soon else "warning" if sc else "good",
-                         f"{len(sc)} in calendario" if sc else "Nessuno",
-                         f"Ferrovie, merci e porti, nazionali o FVG, prossimi {C.SCIOPERI_GIORNI} giorni")
+    if "scioperi" in failed:
+        d["scioperi"] = dial("unknown", "Non letto", "L'Osservatorio scioperi del MIT non ha risposto in questo giro")
+    else:
+        d["scioperi"] = dial("serious" if soon else "warning" if sc else "good",
+                             f"{len(sc)} in calendario" if sc else "Nessuno",
+                             f"Ferrovie, merci e porti, nazionali o FVG, prossimi {C.SCIOPERI_GIORNI} giorni")
     fe = items.get("ferrovia", [])
     d["ferrovia"] = dial("warning" if fe else "good", f"{len(fe)} avvisi" if fe else "Regolare",
                          "RFI Infomobilità, linee di Trieste, Udine, Tarvisio, Gorizia")
@@ -90,7 +94,7 @@ def main():
         })
         latest = {
             "generated": now.isoformat(),
-            "dials": dials(s, by_kind, a),
+            "dials": dials(s, by_kind, a, n["errors"]),
             "items": kept,
             "sinfomar": s,
             "ais": a,
