@@ -1,7 +1,7 @@
 """Notizie e avvisi: RSS (AdriaPorts, Shipping Italy, Autostrade Alto Adriatico), scioperi MIT,
 MeteoAlarm, comunicati viabilità Autostrade per l'Italia, infomobilità RFI.
 
-Ogni elemento: {id, source, title, link, date, text, kind}. `text` serve solo al filtro AI e non
+Ogni elemento: {id, source, title, link, date, text, kind}. il campo text serve solo al filtro AI e non
 viene pubblicato: sul sito vanno il titolo, il link e il riassunto scritto dall'AI.
 """
 import hashlib
@@ -30,12 +30,24 @@ def _txt(html: str) -> str:
     return BeautifulSoup(html or "", "html.parser").get_text(" ", strip=True)
 
 
+JOINED = re.compile(r"^(.{12,}?[a-zà-ù0-9»”’'\)])([A-ZÀ-Ù][a-zà-ù’' ].{8,})$")
+
+
+def split_title(t: str):
+    """AdriaPorts mette il sottotitolo subito dopo il titolo, senza spazio: li separa."""
+    t = re.sub(r"\s+", " ", t or "").strip()
+    m = JOINED.match(t)
+    return (m[1], m[2]) if m else (t, "")
+
+
 def feeds() -> list[dict]:
     out = []
     for source, url in C.FEEDS.items():
         for e in feedparser.parse(_get(url)).entries[:30]:
-            out.append({"id": _id(source, e.link), "source": source, "title": e.title, "link": e.link,
-                        "date": e.get("published", ""), "text": _txt(e.get("summary", ""))[:800], "kind": "news"})
+            title, sub = split_title(e.title)
+            out.append({"id": _id(source, e.link), "source": source, "title": title, "sub": sub, "link": e.link,
+                        "date": e.get("published", ""), "text": (sub + " " + _txt(e.get("summary", ""))).strip()[:800],
+                        "kind": "news"})
     return out
 
 
@@ -82,7 +94,7 @@ def autostrade() -> list[dict]:
     return [{"id": _id("aspi", l), "source": "Autostrade per l'Italia", "title": t, "link": l, "date": "",
              "text": t, "kind": "strada"}
             for t, l in _links(C.ASPI_COMUNICATI, r"bulletin/view", "https://www.autostrade.it")
-            if re.search(C.ASPI_ROADS, t, re.I)]
+            if re.search(C.ASPI_ROADS, t, re.I) and not re.search(C.ASPI_EXCLUDE, t, re.I)]
 
 
 def rfi() -> list[dict]:
