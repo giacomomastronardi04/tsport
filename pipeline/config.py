@@ -14,7 +14,7 @@ ASPI_COMUNICATI = "https://www.autostrade.it/it/comunicazione-e-media/comunicati
 RFI_INFOMOBILITA = "https://www.rfi.it/it/news-e-media/infomobilita.html"
 
 # Filtri geografici / tematici (prefiltro prima dell'AI)
-ASPI_ROADS = r"\bA23\b|\bA4\b|TARVISIO|UDINE|PALMANOVA|GEMONA"
+ASPI_ROADS = r"\bA23\b|\bA4\b|\bA34\b|RACCORDO|TARVISIO|UDINE|PALMANOVA|GEMONA|TRIESTE|LISERT|SISTIANA|FERNETTI"; ASPI_EXCLUDE = r"MILANO|BRESCIA|BERGAMO|TORINO|VERONA|PADOVA|VICENZA|NOVARA|SERIATE|DALMINE"
 RFI_PLACES = r"trieste|udine|tarvisio|gorizia|monfalcone|opicina|cervignano|pontebba|portogruaro|venezia - trieste|villa opicina"
 METEO_AREA = r"friuli|venezia giulia|trieste"
 SCIOPERI_SETTORI = r"Settore: (Ferroviario|Marittimo|Porti|Trasporto merci|Autotrasporto|Logistica)"
