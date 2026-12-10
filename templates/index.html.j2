@@ -142,7 +142,7 @@ a{color:inherit}button{font:inherit;color:inherit}
 @keyframes flowm{to{stroke-dashoffset:-12}}
 @media(prefers-reduced-motion:reduce){ #mapsvg .flow .fd{animation:none;stroke-dasharray:none;opacity:.5}}
 #mapsvg .lt{cursor:pointer}#mapsvg .lt rect{fill:#1b2630;stroke:#fff;stroke-width:1.5}#mapsvg .lt circle{fill:#45525c}
-#mapsvg .lt.on circle:last-child{fill:#36d17c}#mapsvg .lt.off circle:first-child{fill:#ff4d3d}
+#mapsvg .lt.on circle:nth-of-type(2){fill:#36d17c}#mapsvg .lt.off circle:nth-of-type(1){fill:#ff4d3d}#mapsvg .lt.off rect{stroke:#ff4d3d;stroke-width:2}
 #mapsvg .rl{cursor:pointer}#mapsvg .rl rect{stroke:#fff;stroke-width:2}#mapsvg .rl path{stroke:#fff;stroke-width:1.6;fill:none}
 #mapsvg .rl.ok rect{fill:var(--ok)}#mapsvg .rl.watch rect{fill:var(--medium)}#mapsvg .rl.alert rect{fill:var(--high)}
 .lab.flowl{font-weight:800;fill:var(--ink)}.lab.raill{font-weight:800}.lab.raill.alert{fill:var(--high-ink)}.lab.raill.watch{fill:var(--medium-ink)}
@@ -200,7 +200,7 @@ a{color:inherit}button{font:inherit;color:inherit}
 .st li:nth-child(odd){border-right:1px solid var(--rule)}.st li:nth-last-child(-n+2){border-bottom:0}
 .st .lb{display:flex;align-items:center;gap:6px;font-size:12.5px;color:var(--ink-2)}
 .st .v{display:flex;align-items:center;gap:6px;font-weight:800;font-size:16px}
-.st .v.ok{color:var(--ok)}.st .v.watch{color:var(--medium-ink)}.st .v.alert{color:var(--high-ink)}
+.st .v.unk,.lvl.unk{color:var(--ink-2)}article .sub{margin:4px 0 0;color:var(--ink-2);font-size:14.5px;line-height:1.45}.st .v.ok{color:var(--ok)}.st .v.watch{color:var(--medium-ink)}.st .v.alert{color:var(--high-ink)}
 .st .nt{font-size:12.5px;color:var(--ink-2);line-height:1.35}
 @media(max-width:1000px){.today .in{grid-template-columns:1fr 1fr}.today .head{grid-column:1/-1}}
 @media(max-width:640px){.today .in{grid-template-columns:1fr}}
@@ -249,8 +249,8 @@ a{color:inherit}button{font:inherit;color:inherit}
   <ol class="brief">
   {% for i in items %}
    <li><article class="art" id="item-{{ loop.index }}">
-    <div class="meta"><span class="n" aria-hidden="true">{{ loop.index }}</span><span class="sev {{ i.sev }}">{{ i.sev_label }}</span><span>{{ i.source }}</span>{% if i.date %}<span class="num">{{ i.date }}</span>{% endif %}{% if i.cat_label %}<span>{{ i.cat_label }}</span>{% endif %}</div>
-    <h3><a href="{{ i.link }}" rel="noopener">{{ i.title }}</a></h3>
+    <div class="meta"><span class="n" aria-hidden="true">{{ loop.index }}</span><span class="sev {{ i.sev }}">{{ i.sev_label }}</span><span>{{ i.source }}</span>{% if i.date %}<span class="num">{{ i.date|when }}</span>{% endif %}{% if i.cat_label %}<span>{{ i.cat_label }}</span>{% endif %}</div>
+    <h3><a href="{{ i.link }}" rel="noopener">{{ i.title }}</a></h3>{% if i.sub %}<p class="sub">{{ i.sub }}</p>{% endif %}
     {% if i.summary %}<p>{{ i.summary }}</p><p class="fine">Riassunto AI. TSPort è indipendente; {{ i.source }} non ne è responsabile.</p>{% endif %}
     {% if i.impact %}<div class="impact"><div class="k">Impatto per chi pianifica<em>interpretazione di TSPort, non di {{ i.source }}</em></div><p>{{ i.impact }}</p>{% if i.affects %}<p class="small"><strong>Interessa</strong> {{ i.affects|join(' · ') }}</p>{% endif %}</div>{% endif %}
     <div class="links"><a href="{{ i.link }}" rel="noopener">Leggi l'originale</a></div>
@@ -411,7 +411,7 @@ footer .wide{font-size:13px;color:var(--ink-2)}footer p{max-width:90ch}
   </dl>
   <p class="small">Fonti: <a href="https://sinfomar.porto.trieste.it/index.jsp">Sinfomar</a>, <a href="https://openwaters.io/ais/">Open Waters AIS</a>, <a href="https://www.adriaports.com/">AdriaPorts</a>, <a href="https://www.shippingitaly.it/">Shipping Italy</a>, <a href="https://www.autostrade.it/">Autostrade per l'Italia</a>, <a href="https://www.autostradealtoadriatico.it/">Autostrade Alto Adriatico</a>, <a href="https://www.rfi.it/it/news-e-media/infomobilita.html">RFI</a>, <a href="https://scioperi.mit.gov.it/mit2/public/scioperi">Osservatorio scioperi MIT</a>, <a href="https://meteoalarm.org">MeteoAlarm</a>.</p>
   {% if d.note %}<p class="small"><strong>{{ d.note }}</strong></p>{% endif %}
-  {% if d.errors %}<p class="small mute">Non raggiungibili in questo giro: {{ d.errors|join('; ') }}</p>{% else %}<p class="small mute">Tutte le fonti hanno risposto.</p>{% endif %}
+  {% if d.errors %}<p class="small mute">Non raggiungibili in questo giro: {{ d.errors|map('nice_error')|join(' · ') }}. Le altre fonti sono aggiornate.</p>{% else %}<p class="small mute">Tutte le fonti hanno risposto.</p>{% endif %}
  </section>
 </div>
 <footer><div class="wide">
