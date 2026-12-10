@@ -313,5 +313,17 @@
 },
 "16e6bfa7e73e": {
 "relevant": false
+},
+"d7ca0727a52e": {
+"relevant": true,
+"severity": "bassa",
+"category": null,
+"ai": false
+},
+"315f6e6cfdfb": {
+"relevant": true,
+"severity": "bassa",
+"category": null,
+"ai": false
 }
 }
