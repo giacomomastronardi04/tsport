@@ -301,5 +301,14 @@
 },
 "d61441d9247b": {
 "relevant": false
+},
+"dfc5629d82fa": {
+"relevant": false
+},
+"69b83e3e685a": {
+"relevant": true,
+"severity": "bassa",
+"category": null,
+"ai": false
 }
 }
