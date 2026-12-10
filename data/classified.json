@@ -328,5 +328,23 @@
 },
 "5d442c50bb3d": {
 "relevant": false
+},
+"9daf466e47a6": {
+"relevant": false
+},
+"7a24f3ba75fa": {
+"relevant": false
+},
+"7d4be4e1caea": {
+"relevant": true,
+"severity": "bassa",
+"category": null,
+"ai": false
+},
+"97449ac3b0d0": {
+"relevant": true,
+"severity": "bassa",
+"category": null,
+"ai": false
 }
 }
