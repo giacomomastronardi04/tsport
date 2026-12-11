@@ -427,5 +427,23 @@
 "severity": "bassa",
 "category": null,
 "ai": false
+},
+"8b94963da181": {
+"relevant": false
+},
+"fec8f6b04e8a": {
+"relevant": false
+},
+"147fe13ecc37": {
+"relevant": true,
+"severity": "bassa",
+"category": null,
+"ai": false
+},
+"44f7ea6791df": {
+"relevant": true,
+"severity": "bassa",
+"category": null,
+"ai": false
 }
 }
