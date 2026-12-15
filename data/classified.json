@@ -565,5 +565,32 @@
 "severity": "bassa",
 "category": null,
 "ai": false
+},
+"5df006192e52": {
+"relevant": false
+},
+"9eb8e5abf149": {
+"relevant": false
+},
+"8bce77781e88": {
+"relevant": false
+},
+"771a9e4fd01d": {
+"relevant": false
+},
+"ad1074953e45": {
+"relevant": false
+},
+"1111e10a9250": {
+"relevant": false
+},
+"8e6cc7e462ef": {
+"relevant": false
+},
+"e0771b687d56": {
+"relevant": true,
+"severity": "bassa",
+"category": null,
+"ai": false
 }
 }
