@@ -661,5 +661,62 @@
 "severity": "bassa",
 "category": null,
 "ai": false
+},
+"10a2740078ed": {
+"relevant": false
+},
+"9bcb69c2ec4b": {
+"relevant": false
+},
+"7962fddd2a26": {
+"relevant": false
+},
+"77544b50f439": {
+"relevant": false
+},
+"de0055085a2d": {
+"relevant": false
+},
+"e6d9aa496c2a": {
+"relevant": false
+},
+"354a5087884e": {
+"relevant": false
+},
+"7d2794acaaa1": {
+"relevant": false
+},
+"3fbd1fb7009f": {
+"relevant": false
+},
+"d82411b89cd5": {
+"relevant": true,
+"severity": "bassa",
+"category": null,
+"ai": false
+},
+"931333b5754f": {
+"relevant": true,
+"severity": "bassa",
+"category": null,
+"ai": false
+},
+"0e0c3e257ee9": {
+"relevant": true,
+"severity": "bassa",
+"category": null,
+"ai": false
+},
+"9ed135b6f0f4": {
+"relevant": true,
+"severity": "bassa",
+"category": null,
+"ai": false
+},
+"dc041c917695": {
+"relevant": true,
+"severity": "bassa",
+"category": null,
+"ai": false
 }
 }
