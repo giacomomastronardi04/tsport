@@ -796,5 +796,17 @@
 },
 "55c7ef28dec1": {
 "relevant": false
+},
+"b2d8bc683294": {
+"relevant": true,
+"severity": "bassa",
+"category": null,
+"ai": false
+},
+"f6d5efde99d3": {
+"relevant": true,
+"severity": "bassa",
+"category": null,
+"ai": false
 }
 }
