@@ -940,5 +940,26 @@
 "severity": "bassa",
 "category": null,
 "ai": false
+},
+"ea19b971c637": {
+"relevant": false
+},
+"1cd027db3e22": {
+"relevant": true,
+"severity": "bassa",
+"category": null,
+"ai": false
+},
+"cb1dbfdce618": {
+"relevant": true,
+"severity": "bassa",
+"category": null,
+"ai": false
+},
+"feaf2ddc4ee3": {
+"relevant": true,
+"severity": "bassa",
+"category": null,
+"ai": false
 }
 }

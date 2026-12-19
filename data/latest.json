@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T14:31:04.272487+00:00",
+ "generated": "2026-12-19T16:34:44.541122+00:00",
  "dials": {
   "accesso": {
    "level": "good",
@@ -8,8 +8,8 @@
   },
   "fernetti": {
    "level": "warning",
-   "value": "245 mezzi fermi",
-   "note": "230 con semaforo rosso; diretti a PLT 132, Samer (Molo VI) 110, TIMT (Molo VI) 3"
+   "value": "243 mezzi fermi",
+   "note": "209 con semaforo rosso; diretti a PLT 132, Samer (Molo VI) 107, TIMT (Molo VI) 4"
   },
   "meteo": {
    "level": "warning",
@@ -33,11 +33,50 @@
   },
   "navi": {
    "level": "info",
-   "value": "16 navi",
-   "note": "In porto o in arrivo (Sinfomar); 7 segnali AIS nel Golfo"
+   "value": "17 navi",
+   "note": "In porto o in arrivo (Sinfomar); 9 segnali AIS nel Golfo"
   }
  },
  "items": [
+  {
+   "id": "1cd027db3e22",
+   "source": "AdriaPorts",
+   "title": "Porto Trieste e Tir, scatta il dirottamento dei mezzi verso Sdag",
+   "sub": "Via libera da Authority e operatori portuali, mentre la Prefettura valuta l’utilizzo dei parcheggi delle Noghere",
+   "link": "https://www.adriaports.com/it/logistica/porto-trieste-e-tir-scatta-il-dirottamento-dei-mezzi-verso-sdag/",
+   "date": "Sat, 19 Dec 2026 16:06:01 +0000",
+   "kind": "news",
+   "relevant": true,
+   "severity": "bassa",
+   "category": null,
+   "ai": false
+  },
+  {
+   "id": "cb1dbfdce618",
+   "source": "AdriaPorts",
+   "title": "Venezia, gara da 13,2 milioni per 11 nuovi motoscafi ACTVOfferte entro il 19 febbraio 2027. Prosegue il piano di rinnovo della flotta per il trasporto pubblico lagunare",
+   "sub": "",
+   "link": "https://www.adriaports.com/it/logistica/venezia-gara-da-132-milioni-per-11-nuovi-motoscafi-actv/",
+   "date": "Sat, 19 Dec 2026 15:25:59 +0000",
+   "kind": "news",
+   "relevant": true,
+   "severity": "bassa",
+   "category": null,
+   "ai": false
+  },
+  {
+   "id": "feaf2ddc4ee3",
+   "source": "AdriaPorts",
+   "title": "Trentino, incentivi del 60% al trasporto merci su ferro",
+   "sub": "Il sostegno coprirà i costi esterni evitati rispetto alla gomma. Il 90% dovrà essere trasferito alle imprese committenti",
+   "link": "https://www.adriaports.com/it/logistica/trentino-incentivi-del-60-al-trasporto-merci-su-ferro/",
+   "date": "Sat, 19 Dec 2026 14:57:12 +0000",
+   "kind": "news",
+   "relevant": true,
+   "severity": "bassa",
+   "category": null,
+   "ai": false
+  },
   {
    "id": "ede263aff9fd",
    "source": "AdriaPorts",
@@ -123,45 +162,6 @@
    "sub": "Il barometro dell’Organizzazione mondiale sale a 103,2 punti. In ripresa il trasporto marittimo container",
    "link": "https://www.adriaports.com/it/shipping/wto-commercio-mondiale-resiliente-anche-a-fine-2026/",
    "date": "Thu, 17 Dec 2026 20:51:46 +0000",
-   "kind": "news",
-   "relevant": true,
-   "severity": "bassa",
-   "category": null,
-   "ai": false
-  },
-  {
-   "id": "d1545f1384ed",
-   "source": "AdriaPorts",
-   "title": "Gemini e Adriatico: restano Capodistria e Fiume, fuori Trieste e Venezia",
-   "sub": "La revisione Maersk e Hapag-Lloyd conferma il ruolo dei porti sloveno e croato nella linea per l'Asia. Scali italiani trascurati",
-   "link": "https://www.adriaports.com/it/shipping/gemini-e-adriatico-restano-capodistria-e-fiume-fuori-trieste-e-venezia/",
-   "date": "Thu, 17 Dec 2026 17:26:11 +0000",
-   "kind": "news",
-   "relevant": true,
-   "severity": "bassa",
-   "category": null,
-   "ai": false
-  },
-  {
-   "id": "d82411b89cd5",
-   "source": "AdriaPorts",
-   "title": "Dogane, a Trieste le sfide del nuovo Codice europeo",
-   "sub": "Imprese e spedizionieri a confronto su digitalizzazione, sostenibilità e nuove responsabilità nella supply chain",
-   "link": "https://www.adriaports.com/it/logistica/dogane-a-trieste-le-sfide-del-nuovo-codice-europeo/",
-   "date": "Thu, 17 Dec 2026 14:10:48 +0000",
-   "kind": "news",
-   "relevant": true,
-   "severity": "bassa",
-   "category": null,
-   "ai": false
-  },
-  {
-   "id": "931333b5754f",
-   "source": "AdriaPorts",
-   "title": "A Italia Marittima il Propeller d’",
-   "sub": "Oro 2026Il riconoscimento alla compagnia di navigazione per il suo ruolo nello shipping internazionale e il legame con Trieste",
-   "link": "https://www.adriaports.com/it/logistica/a-italia-marittima-il-propeller-doro-2026/",
-   "date": "Wed, 16 Dec 2026 22:54:24 +0000",
    "kind": "news",
    "relevant": true,
    "severity": "bassa",
@@ -437,6 +437,15 @@
     "to": "Malta (Valletta)"
    },
    {
+    "name": "ARTEMIS",
+    "type": "PASSENGER SHIP",
+    "agent": "GFC SHIPPING",
+    "terminal": "MOLO BERSAGLIERI",
+    "berth": "30",
+    "from": "Piran",
+    "to": "Rovinj"
+   },
+   {
     "name": "ULUSOY-16",
     "type": "RORO",
     "agent": "SAMER & CO SHIPPING",
@@ -551,31 +560,31 @@
    "PLT": "green"
   },
   "fernetti": {
-   "total": 245,
-   "red": 230,
-   "green": 15,
+   "total": 243,
+   "red": 209,
+   "green": 34,
    "by_terminal": {
     "PLT": 132,
-    "SAMER SEAPORTS TERMINALS": 110,
-    "T.I.M.T. - MOLO VI": 3
+    "SAMER SEAPORTS TERMINALS": 107,
+    "T.I.M.T. - MOLO VI": 4
    }
   },
   "preavvisi": {
-   "total": 2273,
+   "total": 2268,
    "states": {
-    "PREAVVISO DOGANALE DA FARE": 1771,
+    "PREAVVISO DOGANALE DA FARE": 1766,
     "ACCETTATO DALLA DOGANA": 490,
     "ALTRO": 12
    },
    "by_terminal": {
     "TRIESTE MARINE TERMINAL": 1554,
     "AREA DI FREEESTE": 504,
-    "PLT": 133,
-    "SAMER SEAPORTS TERMINALS": 65,
+    "PLT": 129,
+    "SAMER SEAPORTS TERMINALS": 63,
     "GOKBORA ADSP ABA 008": 10,
     "BAT TRIESTE": 2,
+    "T.I.M.T. - MOLO VI": 2,
     "DOTAZIONI IMBARCATE IN PFN": 2,
-    "T.I.M.T. - MOLO VI": 1,
     "PORTO FRANCO NUOVO": 1,
     "TTP TRAGHETTI ORM.57": 1
    }
@@ -583,6 +592,42 @@
  },
  "ais": {
   "ships": [
+   {
+    "name": "PATRIA",
+    "mmsi": 636016250,
+    "type": 70,
+    "length": 175,
+    "beam": 29,
+    "heading": 315,
+    "cog": 316.6,
+    "sog": 12.1,
+    "status": 0,
+    "destination": "IT TRS",
+    "eta": "12-20 11:00",
+    "source": "station",
+    "lat": 42.848949999999995,
+    "lon": 15.490125,
+    "seen": "2026-12-19T16:33:03Z",
+    "flag": "LR"
+   },
+   {
+    "name": "10^ MRSC TRIESTE",
+    "mmsi": 992476137,
+    "type": 1,
+    "length": null,
+    "beam": null,
+    "heading": null,
+    "cog": null,
+    "sog": null,
+    "status": null,
+    "destination": "",
+    "eta": "",
+    "source": "station",
+    "lat": 45.6536,
+    "lon": 13.7693,
+    "seen": "2026-12-19T16:24:48Z",
+    "flag": "IT"
+   },
    {
     "name": "SPICA",
     "mmsi": 247333900,
@@ -710,8 +755,8 @@
     "flag": "IT"
    }
   ],
-  "skipped_sources": 59,
-  "at": "2026-12-19T14:31+00:00",
+  "skipped_sources": 61,
+  "at": "2026-12-19T16:34+00:00",
   "attribution": "Open Waters AIS (https://openwaters.io/ais/); Open Waters AIS (https://openwaters.io/ais/). aisstream.io",
   "note": "Open Waters AIS, fotografia oraria dell'Adriatico"
  },
@@ -720,13 +765,6 @@
   "note": "Chiave TomTom non configurata"
  },
  "history": [
-  {
-   "ts": "2026-12-12T16:04:06.417739+00:00",
-   "fernetti": 271,
-   "fernetti_red": 248,
-   "preavvisi": 1569,
-   "ships": 16
-  },
   {
    "ts": "2026-12-12T17:11:25.016166+00:00",
    "fernetti": 256,
@@ -1608,6 +1646,13 @@
    "fernetti_red": 230,
    "preavvisi": 2273,
    "ships": 16
+  },
+  {
+   "ts": "2026-12-19T16:34:44.541122+00:00",
+   "fernetti": 243,
+   "fernetti_red": 209,
+   "preavvisi": 2268,
+   "ships": 17
   }
  ],
  "stats": {
