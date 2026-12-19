@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-19T17:29:09.421023+00:00",
+ "generated": "2026-12-19T18:37:02.714303+00:00",
  "dials": {
   "accesso": {
-   "level": "good",
-   "value": "Aperto",
-   "note": "Semafori Sinfomar: Porto (AdSP) verde, Punto Franco Nuovo verde, PLT verde"
+   "level": "critical",
+   "value": "Limitato",
+   "note": "Semafori Sinfomar: Porto (AdSP) verde, Punto Franco Nuovo rosso, PLT verde"
   },
   "fernetti": {
    "level": "warning",
-   "value": "233 mezzi fermi",
-   "note": "209 con semaforo rosso; diretti a PLT 127, Samer (Molo VI) 105, TIMT (Molo VI) 1"
+   "value": "229 mezzi fermi",
+   "note": "221 con semaforo rosso; diretti a PLT 127, Samer (Molo VI) 101, TIMT (Molo VI) 1"
   },
   "meteo": {
    "level": "warning",
@@ -33,7 +33,7 @@
   },
   "navi": {
    "level": "info",
-   "value": "17 navi",
+   "value": "18 navi",
    "note": "In porto o in arrivo (Sinfomar); 8 segnali AIS nel Golfo"
   }
  },
@@ -428,6 +428,15 @@
     "to": "Cartagena"
    },
    {
+    "name": "ARTEMIS",
+    "type": "PASSENGER SHIP",
+    "agent": "GFC SHIPPING",
+    "terminal": "MOLO BERSAGLIERI",
+    "berth": "30",
+    "from": "Piran",
+    "to": "Rovinj"
+   },
+   {
     "name": "EPHESOS",
     "type": "TANKER",
     "agent": "MARTINOLI",
@@ -437,13 +446,13 @@
     "to": "Malta (Valletta)"
    },
    {
-    "name": "ARTEMIS",
-    "type": "PASSENGER SHIP",
-    "agent": "GFC SHIPPING",
-    "terminal": "MOLO BERSAGLIERI",
-    "berth": "30",
-    "from": "Piran",
-    "to": "Rovinj"
+    "name": "MINERVA ELEFTHERIA",
+    "type": "TANKER",
+    "agent": "INTERADRIA",
+    "terminal": "SIOT",
+    "berth": "SIOT 1",
+    "from": "Taranto",
+    "to": "Piraeus"
    },
    {
     "name": "ULUSOY-16",
@@ -556,23 +565,23 @@
   ],
   "lights": {
    "Porto (AdSP)": "green",
-   "Punto Franco Nuovo": "green",
+   "Punto Franco Nuovo": "red",
    "PLT": "green"
   },
   "fernetti": {
-   "total": 233,
-   "red": 209,
-   "green": 24,
+   "total": 229,
+   "red": 221,
+   "green": 8,
    "by_terminal": {
     "PLT": 127,
-    "SAMER SEAPORTS TERMINALS": 105,
+    "SAMER SEAPORTS TERMINALS": 101,
     "T.I.M.T. - MOLO VI": 1
    }
   },
   "preavvisi": {
-   "total": 2269,
+   "total": 2265,
    "states": {
-    "PREAVVISO DOGANALE DA FARE": 1767,
+    "PREAVVISO DOGANALE DA FARE": 1763,
     "ACCETTATO DALLA DOGANA": 490,
     "ALTRO": 12
    },
@@ -580,7 +589,7 @@
     "TRIESTE MARINE TERMINAL": 1554,
     "AREA DI FREEESTE": 504,
     "PLT": 131,
-    "SAMER SEAPORTS TERMINALS": 63,
+    "SAMER SEAPORTS TERMINALS": 59,
     "GOKBORA ADSP ABA 008": 10,
     "BAT TRIESTE": 2,
     "DOTAZIONI IMBARCATE IN PFN": 2,
@@ -598,16 +607,16 @@
     "type": 70,
     "length": 175,
     "beam": 29,
-    "heading": 315,
-    "cog": 317.8,
-    "sog": 12.4,
+    "heading": 318,
+    "cog": 320.9,
+    "sog": 13,
     "status": 0,
     "destination": "IT TRS",
     "eta": "12-20 11:00",
     "source": "station",
-    "lat": 42.991326666666666,
-    "lon": 15.320623333333334,
-    "seen": "2026-12-19T17:28:23Z",
+    "lat": 43.172925,
+    "lon": 15.108161666666666,
+    "seen": "2026-12-19T18:36:13Z",
     "flag": "LR"
    },
    {
@@ -738,7 +747,7 @@
    }
   ],
   "skipped_sources": 63,
-  "at": "2026-12-19T17:29+00:00",
+  "at": "2026-12-19T18:37+00:00",
   "attribution": "Open Waters AIS (https://openwaters.io/ais/); Open Waters AIS (https://openwaters.io/ais/). aisstream.io",
   "note": "Open Waters AIS, fotografia oraria dell'Adriatico"
  },
@@ -1635,6 +1644,13 @@
    "fernetti_red": 209,
    "preavvisi": 2269,
    "ships": 17
+  },
+  {
+   "ts": "2026-12-19T18:37:02.714303+00:00",
+   "fernetti": 229,
+   "fernetti_red": 221,
+   "preavvisi": 2265,
+   "ships": 18
   }
  ],
  "stats": {
