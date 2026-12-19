@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T08:38:38.646715+00:00",
+ "generated": "2026-12-19T09:37:32.087617+00:00",
  "dials": {
   "accesso": {
    "level": "good",
@@ -8,8 +8,8 @@
   },
   "fernetti": {
    "level": "warning",
-   "value": "238 mezzi fermi",
-   "note": "214 con semaforo rosso; diretti a PLT 138, Samer (Molo VI) 94, TIMT (Molo VI) 6"
+   "value": "240 mezzi fermi",
+   "note": "218 con semaforo rosso; diretti a PLT 140, Samer (Molo VI) 96, TIMT (Molo VI) 4"
   },
   "meteo": {
    "level": "warning",
@@ -27,14 +27,14 @@
    "note": "RFI Infomobilità, linee di Trieste, Udine, Tarvisio, Gorizia"
   },
   "strade": {
-   "level": "warning",
-   "value": "1 criticità",
+   "level": "good",
+   "value": "Nessuna criticità",
    "note": "Comunicati viabilità A4 e A23"
   },
   "navi": {
    "level": "info",
    "value": "15 navi",
-   "note": "In porto o in arrivo (Sinfomar); 8 segnali AIS nel Golfo"
+   "note": "In porto o in arrivo (Sinfomar); 7 segnali AIS nel Golfo"
   }
  },
  "items": [
@@ -345,18 +345,6 @@
    "relevant": true,
    "category": null,
    "ai": false
-  },
-  {
-   "id": "19a1b5e53ae2",
-   "source": "Autostrade per l'Italia",
-   "title": "R14 RACCORDO DI CASALECCHIO: CHIUSO PER UNA NOTTE IL TRATTO ALLACCIAMENTO A14-BOLOGNA CASALECCHIO VERSO FIRENZE",
-   "link": "https://www.autostrade.it/it/comunicazione-e-media/comunicati-stampa-viabilita/-/bulletin/view/124d02d6-368d-483d-b038-755ce03cce30",
-   "date": "",
-   "kind": "strada",
-   "relevant": true,
-   "severity": "bassa",
-   "category": null,
-   "ai": false
   }
  ],
  "sinfomar": {
@@ -503,32 +491,32 @@
    "PLT": "green"
   },
   "fernetti": {
-   "total": 238,
-   "red": 214,
-   "green": 24,
+   "total": 240,
+   "red": 218,
+   "green": 22,
    "by_terminal": {
-    "PLT": 138,
-    "SAMER SEAPORTS TERMINALS": 94,
-    "T.I.M.T. - MOLO VI": 6
+    "PLT": 140,
+    "SAMER SEAPORTS TERMINALS": 96,
+    "T.I.M.T. - MOLO VI": 4
    }
   },
   "preavvisi": {
-   "total": 2316,
+   "total": 2320,
    "states": {
-    "PREAVVISO DOGANALE DA FARE": 1814,
+    "PREAVVISO DOGANALE DA FARE": 1818,
     "ACCETTATO DALLA DOGANA": 490,
     "ALTRO": 12
    },
    "by_terminal": {
     "TRIESTE MARINE TERMINAL": 1554,
     "AREA DI FREEESTE": 504,
-    "PLT": 180,
-    "SAMER SEAPORTS TERMINALS": 58,
-    "T.I.M.T. - MOLO VI": 7,
+    "PLT": 189,
+    "SAMER SEAPORTS TERMINALS": 57,
     "GOKBORA ADSP ABA 008": 5,
+    "T.I.M.T. - MOLO VI": 4,
     "BAT TRIESTE": 2,
-    "DONELLI MAG.57bis": 2,
     "DOTAZIONI IMBARCATE IN PFN": 2,
+    "DONELLI MAG.57bis": 1,
     "PORTO FRANCO NUOVO": 1,
     "TTP TRAGHETTI ORM.57": 1
    }
@@ -536,24 +524,6 @@
  },
  "ais": {
   "ships": [
-   {
-    "name": "10^ MRSC TRIESTE",
-    "mmsi": 992476137,
-    "type": 1,
-    "length": null,
-    "beam": null,
-    "heading": null,
-    "cog": null,
-    "sog": null,
-    "status": null,
-    "destination": "",
-    "eta": "",
-    "source": "station",
-    "lat": 45.6536,
-    "lon": 13.7693,
-    "seen": "2026-12-19T08:29:38Z",
-    "flag": "IT"
-   },
    {
     "name": "SPICA",
     "mmsi": 247333900,
@@ -681,8 +651,8 @@
     "flag": "IT"
    }
   ],
-  "skipped_sources": 59,
-  "at": "2026-12-19T08:38+00:00",
+  "skipped_sources": 60,
+  "at": "2026-12-19T09:37+00:00",
   "attribution": "Open Waters AIS (https://openwaters.io/ais/); Open Waters AIS (https://openwaters.io/ais/). aisstream.io",
   "note": "Open Waters AIS, fotografia oraria dell'Adriatico"
  },
@@ -691,13 +661,6 @@
   "note": "Chiave TomTom non configurata"
  },
  "history": [
-  {
-   "ts": "2026-12-12T09:23:59.986251+00:00",
-   "fernetti": 254,
-   "fernetti_red": 239,
-   "preavvisi": 1604,
-   "ships": 13
-  },
   {
    "ts": "2026-12-12T11:03:45.889181+00:00",
    "fernetti": 267,
@@ -1565,11 +1528,18 @@
    "fernetti_red": 214,
    "preavvisi": 2316,
    "ships": 15
+  },
+  {
+   "ts": "2026-12-19T09:37:32.087617+00:00",
+   "fernetti": 240,
+   "fernetti_red": 218,
+   "preavvisi": 2320,
+   "ships": 15
   }
  ],
  "stats": {
-  "checked": 37,
-  "kept": 25,
+  "checked": 36,
+  "kept": 24,
   "sources": 9
  },
  "errors": [
