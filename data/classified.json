@@ -904,5 +904,41 @@
 },
 "05557eeb5872": {
 "relevant": false
+},
+"9b0cc3288697": {
+"relevant": false
+},
+"840db9b23299": {
+"relevant": false
+},
+"6ca8b6e8ad60": {
+"relevant": false
+},
+"afe7d1e5bcca": {
+"relevant": false
+},
+"668fe68cc9a6": {
+"relevant": true,
+"severity": "bassa",
+"category": null,
+"ai": false
+},
+"4d10aeaf51e4": {
+"relevant": true,
+"severity": "bassa",
+"category": null,
+"ai": false
+},
+"a75ea5a229e9": {
+"relevant": true,
+"severity": "bassa",
+"category": null,
+"ai": false
+},
+"5d3708dd04ca": {
+"relevant": true,
+"severity": "bassa",
+"category": null,
+"ai": false
 }
 }

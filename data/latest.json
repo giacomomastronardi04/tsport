@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T13:38:56.454850+00:00",
+ "generated": "2026-12-19T14:31:04.272487+00:00",
  "dials": {
   "accesso": {
    "level": "good",
@@ -8,8 +8,8 @@
   },
   "fernetti": {
    "level": "warning",
-   "value": "250 mezzi fermi",
-   "note": "237 con semaforo rosso; diretti a PLT 134, Samer (Molo VI) 111, TIMT (Molo VI) 5"
+   "value": "245 mezzi fermi",
+   "note": "230 con semaforo rosso; diretti a PLT 132, Samer (Molo VI) 110, TIMT (Molo VI) 3"
   },
   "meteo": {
    "level": "warning",
@@ -34,7 +34,7 @@
   "navi": {
    "level": "info",
    "value": "16 navi",
-   "note": "In porto o in arrivo (Sinfomar); 15 segnali AIS nel Golfo"
+   "note": "In porto o in arrivo (Sinfomar); 7 segnali AIS nel Golfo"
   }
  },
  "items": [
@@ -169,12 +169,51 @@
    "ai": false
   },
   {
-   "id": "b2d8bc683294",
+   "id": "668fe68cc9a6",
    "source": "Shipping Italy",
-   "title": "Primo round a Msc, bloccata negli Usa la causa da quasi 2 miliardi con Dreamology",
+   "title": "Il doganalista Sgs Stella apre nei porti di Ravenna, Trieste e Livorno",
    "sub": "",
-   "link": "https://www.shippingitaly.it/2026/12/18/primo-round-a-msc-bloccata-negli-usa-la-causa-da-quasi-2-miliardi-con-dreamology/",
-   "date": "Fri, 18 Dec 2026 07:00:11 +0000",
+   "link": "https://www.shippingitaly.it/2026/12/19/il-doganalista-sgs-stella-apre-nei-porti-di-ravenna-trieste-e-livorno/",
+   "date": "Sat, 19 Dec 2026 09:30:26 +0000",
+   "kind": "news",
+   "relevant": true,
+   "severity": "bassa",
+   "category": null,
+   "ai": false
+  },
+  {
+   "id": "4d10aeaf51e4",
+   "source": "Shipping Italy",
+   "title": "L’automatizzazione del La Spezia Container Terminal prende il via in Cina",
+   "sub": "",
+   "link": "https://www.shippingitaly.it/2026/12/19/lautomatizzazione-del-la-spezia-container-terminal-prende-il-via-in-cina/",
+   "date": "Sat, 19 Dec 2026 08:30:17 +0000",
+   "kind": "news",
+   "relevant": true,
+   "severity": "bassa",
+   "category": null,
+   "ai": false
+  },
+  {
+   "id": "a75ea5a229e9",
+   "source": "Shipping Italy",
+   "title": "Cambiaso Risso Marine ha festeggiato 80 anni “con in mente il domani”",
+   "sub": "",
+   "link": "https://www.shippingitaly.it/2026/12/19/cambiaso-risso-marine-ha-festeggiato-80-anni-con-in-mente-il-domani/",
+   "date": "Sat, 19 Dec 2026 07:30:26 +0000",
+   "kind": "news",
+   "relevant": true,
+   "severity": "bassa",
+   "category": null,
+   "ai": false
+  },
+  {
+   "id": "5d3708dd04ca",
+   "source": "Shipping Italy",
+   "title": "Il servizio Dragon di Msc torna a scalare Gioia Tauro",
+   "sub": "",
+   "link": "https://www.shippingitaly.it/2026/12/19/il-servizio-dragon-di-msc-torna-a-scalare-gioia-tauro/",
+   "date": "Sat, 19 Dec 2026 07:20:00 +0000",
    "kind": "news",
    "relevant": true,
    "severity": "bassa",
@@ -512,27 +551,27 @@
    "PLT": "green"
   },
   "fernetti": {
-   "total": 250,
-   "red": 237,
-   "green": 13,
+   "total": 245,
+   "red": 230,
+   "green": 15,
    "by_terminal": {
-    "PLT": 134,
-    "SAMER SEAPORTS TERMINALS": 111,
-    "T.I.M.T. - MOLO VI": 5
+    "PLT": 132,
+    "SAMER SEAPORTS TERMINALS": 110,
+    "T.I.M.T. - MOLO VI": 3
    }
   },
   "preavvisi": {
-   "total": 2306,
+   "total": 2273,
    "states": {
-    "PREAVVISO DOGANALE DA FARE": 1804,
+    "PREAVVISO DOGANALE DA FARE": 1771,
     "ACCETTATO DALLA DOGANA": 490,
     "ALTRO": 12
    },
    "by_terminal": {
     "TRIESTE MARINE TERMINAL": 1554,
     "AREA DI FREEESTE": 504,
-    "PLT": 161,
-    "SAMER SEAPORTS TERMINALS": 70,
+    "PLT": 133,
+    "SAMER SEAPORTS TERMINALS": 65,
     "GOKBORA ADSP ABA 008": 10,
     "BAT TRIESTE": 2,
     "DOTAZIONI IMBARCATE IN PFN": 2,
@@ -544,150 +583,6 @@
  },
  "ais": {
   "ships": [
-   {
-    "name": "ALTAIR",
-    "mmsi": 247111400,
-    "type": 36,
-    "length": 32,
-    "beam": 11,
-    "heading": null,
-    "cog": 303.2,
-    "sog": 0,
-    "status": 5,
-    "destination": "TRIESTE",
-    "eta": "10-19 12:00",
-    "source": "aisstream",
-    "lat": 45.61067,
-    "lon": 13.803266666666667,
-    "seen": "2026-12-19T13:37:00Z",
-    "flag": "IT"
-   },
-   {
-    "name": "SPIDER",
-    "mmsi": 247454700,
-    "type": 52,
-    "length": 30,
-    "beam": 10,
-    "heading": null,
-    "cog": 29,
-    "sog": 0,
-    "status": 5,
-    "destination": "ITTRS",
-    "eta": "07-08 07:00",
-    "source": "aisstream",
-    "lat": 45.63545166666667,
-    "lon": 13.767813333333333,
-    "seen": "2026-12-19T13:37:34Z",
-    "flag": "IT"
-   },
-   {
-    "name": "ULUSOY-16",
-    "mmsi": 271050376,
-    "type": 71,
-    "length": 210,
-    "beam": 26,
-    "heading": null,
-    "cog": null,
-    "sog": 0,
-    "status": 5,
-    "destination": "ITTRS",
-    "eta": "12-19 08:30",
-    "source": "aisstream",
-    "lat": 45.630813333333336,
-    "lon": 13.776594999999999,
-    "seen": "2026-12-19T13:36:46Z",
-    "flag": "TR"
-   },
-   {
-    "name": "EPHESUS SEAWAYS",
-    "mmsi": 271046489,
-    "type": 71,
-    "length": 238,
-    "beam": 34,
-    "heading": 261,
-    "cog": 170.7,
-    "sog": 0,
-    "status": 5,
-    "destination": "ITTRS",
-    "eta": "12-19 07:15",
-    "source": "aisstream",
-    "lat": 45.64134166666667,
-    "lon": 13.747071666666667,
-    "seen": "2026-12-19T13:37:38Z",
-    "flag": "TR"
-   },
-   {
-    "name": "NYUMBA R",
-    "mmsi": 215000668,
-    "type": 36,
-    "length": 94,
-    "beam": 52,
-    "heading": null,
-    "cog": null,
-    "sog": 0.1,
-    "status": null,
-    "destination": "",
-    "eta": "",
-    "source": "aisstream",
-    "lat": 45.60955166666667,
-    "lon": 13.752428333333334,
-    "seen": "2026-12-19T13:36:27Z",
-    "flag": "MT"
-   },
-   {
-    "name": "CIELO",
-    "mmsi": 305808000,
-    "type": 70,
-    "length": 112,
-    "beam": 15,
-    "heading": 245,
-    "cog": 151.4,
-    "sog": 0,
-    "status": 5,
-    "destination": "ITTRS",
-    "eta": "12-18 17:00",
-    "source": "aisstream",
-    "lat": 45.612136666666665,
-    "lon": 13.810693333333335,
-    "seen": "2026-12-19T13:36:30Z",
-    "flag": "AG"
-   },
-   {
-    "name": "BOARDWALK",
-    "mmsi": 319343600,
-    "type": 37,
-    "length": 117,
-    "beam": 18,
-    "heading": 30,
-    "cog": 318.5,
-    "sog": 0,
-    "status": 5,
-    "destination": "ME TIV>IT TRS",
-    "eta": "11-15 14:14",
-    "source": "aisstream",
-    "lat": 45.63373833333333,
-    "lon": 13.77271,
-    "seen": "2026-12-19T13:36:15Z",
-    "flag": "KY"
-   },
-   {
-    "name": "MSC NINA F",
-    "mmsi": 255805969,
-    "type": 71,
-    "length": 138,
-    "beam": 22,
-    "heading": 248,
-    "cog": 180.9,
-    "sog": 0,
-    "status": 5,
-    "destination": "ITTRS",
-    "eta": "12-19 05:00",
-    "source": "aisstream",
-    "lat": 45.628495,
-    "lon": 13.759601666666667,
-    "seen": "2026-12-19T13:38:05Z",
-    "flag": "PT"
-   },
    {
     "name": "SPICA",
     "mmsi": 247333900,
@@ -815,8 +710,8 @@
     "flag": "IT"
    }
   ],
-  "skipped_sources": 51,
-  "at": "2026-12-19T13:38+00:00",
+  "skipped_sources": 59,
+  "at": "2026-12-19T14:31+00:00",
   "attribution": "Open Waters AIS (https://openwaters.io/ais/); Open Waters AIS (https://openwaters.io/ais/). aisstream.io",
   "note": "Open Waters AIS, fotografia oraria dell'Adriatico"
  },
@@ -825,13 +720,6 @@
   "note": "Chiave TomTom non configurata"
  },
  "history": [
-  {
-   "ts": "2026-12-12T14:28:46.345596+00:00",
-   "fernetti": 275,
-   "fernetti_red": 269,
-   "preavvisi": 1574,
-   "ships": 15
-  },
   {
    "ts": "2026-12-12T16:04:06.417739+00:00",
    "fernetti": 271,
@@ -1713,11 +1601,18 @@
    "fernetti_red": 237,
    "preavvisi": 2306,
    "ships": 16
+  },
+  {
+   "ts": "2026-12-19T14:31:04.272487+00:00",
+   "fernetti": 245,
+   "fernetti_red": 230,
+   "preavvisi": 2273,
+   "ships": 16
   }
  ],
  "stats": {
   "checked": 37,
-  "kept": 25,
+  "kept": 28,
   "sources": 9
  },
  "errors": [
