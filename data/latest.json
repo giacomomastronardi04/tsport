@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T22:30:06.394717+00:00",
+ "generated": "2026-12-19T23:26:57.351782+00:00",
  "dials": {
   "accesso": {
    "level": "good",
@@ -9,7 +9,7 @@
   "fernetti": {
    "level": "warning",
    "value": "209 mezzi fermi",
-   "note": "165 con semaforo rosso; diretti a PLT 116, Samer (Molo VI) 91, TIMT (Molo VI) 2"
+   "note": "168 con semaforo rosso; diretti a PLT 118, Samer (Molo VI) 89, TIMT (Molo VI) 2"
   },
   "meteo": {
    "level": "warning",
@@ -33,7 +33,7 @@
   },
   "navi": {
    "level": "info",
-   "value": "18 navi",
+   "value": "17 navi",
    "note": "In porto o in arrivo (Sinfomar); 7 segnali AIS nel Golfo"
   }
  },
@@ -338,6 +338,18 @@
    "ai": false
   },
   {
+   "id": "ab6648df5a63",
+   "source": "MeteoAlarm",
+   "title": "Yellow Thunderstorm Warning issued for Italy - Friuli Venezia Giulia",
+   "link": "https://meteoalarm.org?geocode=EMMA_ID:IT020",
+   "date": "2026-12-21T00:00:00+00:00",
+   "severity": "bassa",
+   "kind": "meteo",
+   "relevant": true,
+   "category": null,
+   "ai": false
+  },
+  {
    "id": "a9fef0205916",
    "source": "MeteoAlarm",
    "title": "Orange Rain Warning issued for Italy - Friuli Venezia Giulia",
@@ -379,18 +391,6 @@
    "title": "Yellow Rain Warning issued for Italy - Friuli Venezia Giulia",
    "link": "https://meteoalarm.org?geocode=EMMA_ID:IT020",
    "date": "2026-12-19T09:00:00+00:00",
-   "severity": "bassa",
-   "kind": "meteo",
-   "relevant": true,
-   "category": null,
-   "ai": false
-  },
-  {
-   "id": "c473b8e111c5",
-   "source": "MeteoAlarm",
-   "title": "Yellow Snow-ice Warning issued for Italy - Friuli Venezia Giulia",
-   "link": "https://meteoalarm.org?geocode=EMMA_ID:IT020",
-   "date": "2026-12-18T10:00:00+00:00",
    "severity": "bassa",
    "kind": "meteo",
    "relevant": true,
@@ -552,15 +552,6 @@
     "berth": "ARS. BAC4",
     "from": "Venezia",
     "to": "Venezia"
-   },
-   {
-    "name": "AGIA MARINA",
-    "type": "GENERAL CARGO",
-    "agent": "GASTALDI",
-    "terminal": "ADRIATERMINAL",
-    "berth": "13",
-    "from": "Tanjung Sekong, Jv",
-    "to": "Gebze"
    }
   ],
   "lights": {
@@ -570,26 +561,26 @@
   },
   "fernetti": {
    "total": 209,
-   "red": 165,
-   "green": 44,
+   "red": 168,
+   "green": 41,
    "by_terminal": {
-    "PLT": 116,
-    "SAMER SEAPORTS TERMINALS": 91,
+    "PLT": 118,
+    "SAMER SEAPORTS TERMINALS": 89,
     "T.I.M.T. - MOLO VI": 2
    }
   },
   "preavvisi": {
-   "total": 2253,
+   "total": 1902,
    "states": {
-    "PREAVVISO DOGANALE DA FARE": 1751,
-    "ACCETTATO DALLA DOGANA": 490,
-    "ALTRO": 12
+    "PREAVVISO DOGANALE DA FARE": 1492,
+    "ACCETTATO DALLA DOGANA": 400,
+    "ALTRO": 10
    },
    "by_terminal": {
-    "TRIESTE MARINE TERMINAL": 1554,
-    "AREA DI FREEESTE": 504,
-    "PLT": 129,
-    "SAMER SEAPORTS TERMINALS": 49,
+    "TRIESTE MARINE TERMINAL": 1309,
+    "AREA DI FREEESTE": 413,
+    "PLT": 117,
+    "SAMER SEAPORTS TERMINALS": 46,
     "GOKBORA ADSP ABA 008": 10,
     "BAT TRIESTE": 2,
     "DOTAZIONI IMBARCATE IN PFN": 2,
@@ -728,8 +719,8 @@
     "flag": "IT"
    }
   ],
-  "skipped_sources": 63,
-  "at": "2026-12-19T22:30+00:00",
+  "skipped_sources": 62,
+  "at": "2026-12-19T23:26+00:00",
   "attribution": "Open Waters AIS (https://openwaters.io/ais/); Open Waters AIS (https://openwaters.io/ais/). aisstream.io",
   "note": "Open Waters AIS, fotografia oraria dell'Adriatico"
  },
@@ -1640,6 +1631,13 @@
    "fernetti_red": 165,
    "preavvisi": 2253,
    "ships": 18
+  },
+  {
+   "ts": "2026-12-19T23:26:57.351782+00:00",
+   "fernetti": 209,
+   "fernetti_red": 168,
+   "preavvisi": 1902,
+   "ships": 17
   }
  ],
  "stats": {
