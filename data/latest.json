@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T21:29:03.808716+00:00",
+ "generated": "2026-12-19T22:30:06.394717+00:00",
  "dials": {
   "accesso": {
    "level": "good",
@@ -8,8 +8,8 @@
   },
   "fernetti": {
    "level": "warning",
-   "value": "215 mezzi fermi",
-   "note": "161 con semaforo rosso; diretti a PLT 118, Samer (Molo VI) 96, TIMT (Molo VI) 1"
+   "value": "209 mezzi fermi",
+   "note": "165 con semaforo rosso; diretti a PLT 116, Samer (Molo VI) 91, TIMT (Molo VI) 2"
   },
   "meteo": {
    "level": "warning",
@@ -569,19 +569,19 @@
    "PLT": "green"
   },
   "fernetti": {
-   "total": 215,
-   "red": 161,
-   "green": 54,
+   "total": 209,
+   "red": 165,
+   "green": 44,
    "by_terminal": {
-    "PLT": 118,
-    "SAMER SEAPORTS TERMINALS": 96,
-    "T.I.M.T. - MOLO VI": 1
+    "PLT": 116,
+    "SAMER SEAPORTS TERMINALS": 91,
+    "T.I.M.T. - MOLO VI": 2
    }
   },
   "preavvisi": {
-   "total": 2262,
+   "total": 2253,
    "states": {
-    "PREAVVISO DOGANALE DA FARE": 1760,
+    "PREAVVISO DOGANALE DA FARE": 1751,
     "ACCETTATO DALLA DOGANA": 490,
     "ALTRO": 12
    },
@@ -589,7 +589,7 @@
     "TRIESTE MARINE TERMINAL": 1554,
     "AREA DI FREEESTE": 504,
     "PLT": 129,
-    "SAMER SEAPORTS TERMINALS": 58,
+    "SAMER SEAPORTS TERMINALS": 49,
     "GOKBORA ADSP ABA 008": 10,
     "BAT TRIESTE": 2,
     "DOTAZIONI IMBARCATE IN PFN": 2,
@@ -728,8 +728,8 @@
     "flag": "IT"
    }
   ],
-  "skipped_sources": 62,
-  "at": "2026-12-19T21:29+00:00",
+  "skipped_sources": 63,
+  "at": "2026-12-19T22:30+00:00",
   "attribution": "Open Waters AIS (https://openwaters.io/ais/); Open Waters AIS (https://openwaters.io/ais/). aisstream.io",
   "note": "Open Waters AIS, fotografia oraria dell'Adriatico"
  },
@@ -738,13 +738,6 @@
   "note": "Chiave TomTom non configurata"
  },
  "history": [
-  {
-   "ts": "2026-12-12T22:10:39.980396+00:00",
-   "fernetti": 227,
-   "fernetti_red": 221,
-   "preavvisi": 1571,
-   "ships": 14
-  },
   {
    "ts": "2026-12-13T00:01:51.428633+00:00",
    "fernetti": 229,
@@ -1639,6 +1632,13 @@
    "fernetti": 215,
    "fernetti_red": 161,
    "preavvisi": 2262,
+   "ships": 18
+  },
+  {
+   "ts": "2026-12-19T22:30:06.394717+00:00",
+   "fernetti": 209,
+   "fernetti_red": 165,
+   "preavvisi": 2253,
    "ships": 18
   }
  ],
