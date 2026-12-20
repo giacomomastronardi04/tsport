@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T11:30:49.897053+00:00",
+ "generated": "2026-12-20T12:45:47.092216+00:00",
  "dials": {
   "accesso": {
    "level": "critical",
@@ -8,8 +8,8 @@
   },
   "fernetti": {
    "level": "warning",
-   "value": "194 mezzi fermi",
-   "note": "172 con semaforo rosso; diretti a PLT 122, Samer (Molo VI) 69, TIMT (Molo VI) 3"
+   "value": "191 mezzi fermi",
+   "note": "172 con semaforo rosso; diretti a PLT 120, Samer (Molo VI) 68, TIMT (Molo VI) 3"
   },
   "meteo": {
    "level": "warning",
@@ -539,19 +539,19 @@
    "PLT": "green"
   },
   "fernetti": {
-   "total": 194,
+   "total": 191,
    "red": 172,
-   "green": 22,
+   "green": 19,
    "by_terminal": {
-    "PLT": 122,
-    "SAMER SEAPORTS TERMINALS": 69,
+    "PLT": 120,
+    "SAMER SEAPORTS TERMINALS": 68,
     "T.I.M.T. - MOLO VI": 3
    }
   },
   "preavvisi": {
-   "total": 1900,
+   "total": 1899,
    "states": {
-    "PREAVVISO DOGANALE DA FARE": 1489,
+    "PREAVVISO DOGANALE DA FARE": 1488,
     "ACCETTATO DALLA DOGANA": 401,
     "ALTRO": 10
    },
@@ -559,7 +559,7 @@
     "TRIESTE MARINE TERMINAL": 1309,
     "AREA DI FREEESTE": 413,
     "PLT": 113,
-    "SAMER SEAPORTS TERMINALS": 48,
+    "SAMER SEAPORTS TERMINALS": 47,
     "GOKBORA ADSP ABA 008": 10,
     "BAT TRIESTE": 2,
     "DOTAZIONI IMBARCATE IN PFN": 2,
@@ -586,7 +586,7 @@
     "source": "station",
     "lat": 45.6536,
     "lon": 13.7693,
-    "seen": "2026-12-20T11:28:20Z",
+    "seen": "2026-12-20T12:42:33Z",
     "flag": "IT"
    },
    {
@@ -717,7 +717,7 @@
    }
   ],
   "skipped_sources": 61,
-  "at": "2026-12-20T11:30+00:00",
+  "at": "2026-12-20T12:45+00:00",
   "attribution": "Open Waters AIS (https://openwaters.io/ais/); Open Waters AIS (https://openwaters.io/ais/). aisstream.io",
   "note": "Open Waters AIS, fotografia oraria dell'Adriatico"
  },
@@ -1669,6 +1669,13 @@
    "fernetti": 194,
    "fernetti_red": 172,
    "preavvisi": 1900,
+   "ships": 16
+  },
+  {
+   "ts": "2026-12-20T12:45:47.092216+00:00",
+   "fernetti": 191,
+   "fernetti_red": 172,
+   "preavvisi": 1899,
    "ships": 16
   }
  ],
