@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-20T10:31:50.480094+00:00",
+ "generated": "2026-12-20T11:30:49.897053+00:00",
  "dials": {
   "accesso": {
-   "level": "good",
-   "value": "Aperto",
-   "note": "Semafori Sinfomar: Porto (AdSP) verde, Punto Franco Nuovo verde, PLT verde"
+   "level": "critical",
+   "value": "Limitato",
+   "note": "Semafori Sinfomar: Porto (AdSP) verde, Punto Franco Nuovo rosso, PLT verde"
   },
   "fernetti": {
    "level": "warning",
-   "value": "199 mezzi fermi",
-   "note": "158 con semaforo rosso; diretti a PLT 125, Samer (Molo VI) 72, TIMT (Molo VI) 2"
+   "value": "194 mezzi fermi",
+   "note": "172 con semaforo rosso; diretti a PLT 122, Samer (Molo VI) 69, TIMT (Molo VI) 3"
   },
   "meteo": {
    "level": "warning",
@@ -34,10 +34,309 @@
   "navi": {
    "level": "info",
    "value": "16 navi",
-   "note": "In porto o in arrivo (Sinfomar); 7 segnali AIS nel Golfo"
+   "note": "In porto o in arrivo (Sinfomar); 8 segnali AIS nel Golfo"
   }
  },
  "items": [
+  {
+   "id": "1cd027db3e22",
+   "source": "AdriaPorts",
+   "title": "Porto Trieste e Tir, scatta il dirottamento dei mezzi verso Sdag",
+   "sub": "Via libera da Authority e operatori portuali, mentre la Prefettura valuta l’utilizzo dei parcheggi delle Noghere",
+   "link": "https://www.adriaports.com/it/logistica/porto-trieste-e-tir-scatta-il-dirottamento-dei-mezzi-verso-sdag/",
+   "date": "Sat, 19 Dec 2026 16:06:01 +0000",
+   "kind": "news",
+   "relevant": true,
+   "severity": "bassa",
+   "category": null,
+   "ai": false
+  },
+  {
+   "id": "cb1dbfdce618",
+   "source": "AdriaPorts",
+   "title": "Venezia, gara da 13,2 milioni per 11 nuovi motoscafi ACTVOfferte entro il 19 febbraio 2027. Prosegue il piano di rinnovo della flotta per il trasporto pubblico lagunare",
+   "sub": "",
+   "link": "https://www.adriaports.com/it/logistica/venezia-gara-da-132-milioni-per-11-nuovi-motoscafi-actv/",
+   "date": "Sat, 19 Dec 2026 15:25:59 +0000",
+   "kind": "news",
+   "relevant": true,
+   "severity": "bassa",
+   "category": null,
+   "ai": false
+  },
+  {
+   "id": "feaf2ddc4ee3",
+   "source": "AdriaPorts",
+   "title": "Trentino, incentivi del 60% al trasporto merci su ferro",
+   "sub": "Il sostegno coprirà i costi esterni evitati rispetto alla gomma. Il 90% dovrà essere trasferito alle imprese committenti",
+   "link": "https://www.adriaports.com/it/logistica/trentino-incentivi-del-60-al-trasporto-merci-su-ferro/",
+   "date": "Sat, 19 Dec 2026 14:57:12 +0000",
+   "kind": "news",
+   "relevant": true,
+   "severity": "bassa",
+   "category": null,
+   "ai": false
+  },
+  {
+   "id": "ede263aff9fd",
+   "source": "AdriaPorts",
+   "title": "Porto di Ravenna inaugura nuova imbarcazione elettrica",
+   "sub": "Presentata anche la Dichiarazione di Sostenibilità 2025. Nel 2027 nascerà la Comunità Energetica Rinnovabile",
+   "link": "https://www.adriaports.com/it/shipping/porto-di-ravenna-inaugura-nuova-imbarcazione-elettrica/",
+   "date": "Fri, 18 Dec 2026 16:14:35 +0000",
+   "kind": "news",
+   "relevant": true,
+   "severity": "bassa",
+   "category": null,
+   "ai": false
+  },
+  {
+   "id": "b67d7c89a976",
+   "source": "AdriaPorts",
+   "title": "Fincantieri, contratto da 1,2 miliardi per navi LSM della U.S. Navy",
+   "sub": "Il gruppo italiano sarà il cantiere capofila del programma americano Landing Ship Medium. Previste opzioni per altre tre unità",
+   "link": "https://www.adriaports.com/it/cantieri/fincantieri-contratto-da-12-miliardi-per-navi-lsm-della-u-s-navy/",
+   "date": "Fri, 18 Dec 2026 15:38:20 +0000",
+   "kind": "news",
+   "relevant": true,
+   "severity": "bassa",
+   "category": null,
+   "ai": false
+  },
+  {
+   "id": "c400edff8a23",
+   "source": "AdriaPorts",
+   "title": "FS rafforza la logistica ferroviaria: nasce FSX Rail Asset",
+   "sub": "Il piano prevede 200 miliardi di investimenti. Merci, intermodalità, riassetto della flotta, 23 terminal. collegamenti con porti e corridoi",
+   "link": "https://www.adriaports.com/it/ferrovie/fs-rafforza-la-logistica-ferroviaria-nasce-fsx-rail-asset/",
+   "date": "Fri, 18 Dec 2026 15:31:16 +0000",
+   "kind": "news",
+   "relevant": true,
+   "severity": "bassa",
+   "category": null,
+   "ai": false
+  },
+  {
+   "id": "a3aad485a338",
+   "source": "AdriaPorts",
+   "title": "Fincantieri e Leonardo, contratto per due nuove navi AGSIl programma J3MS prevede unità per intelligence marittima e sorveglianza multidominio. Prima consegna nel 2034",
+   "sub": "",
+   "link": "https://www.adriaports.com/it/cantieri/fincantieri-e-leonardo-contratto-per-due-nuove-navi-ags/",
+   "date": "Fri, 18 Dec 2026 15:25:01 +0000",
+   "kind": "news",
+   "relevant": true,
+   "severity": "bassa",
+   "category": null,
+   "ai": false
+  },
+  {
+   "id": "b1adde490e91",
+   "source": "AdriaPorts",
+   "title": "Medway Austria, nuovo certificato ferroviario per sei Paesi",
+   "sub": "La società del gruppo MSC ottiene anche il contratto di accesso alla rete ÖBB-Infrastruktur",
+   "link": "https://www.adriaports.com/it/logistica/medway-austria-nuovo-certificato-ferroviario-per-sei-paesi/",
+   "date": "Fri, 18 Dec 2026 11:19:34 +0000",
+   "kind": "news",
+   "relevant": true,
+   "severity": "bassa",
+   "category": null,
+   "ai": false
+  },
+  {
+   "id": "bd909d21d3b2",
+   "source": "AdriaPorts",
+   "title": "Caos Tir a Trieste, la Prefettura individua in Sdag una soluzione",
+   "sub": "Sul tavolo anche i parcheggi delle Noghere e l'area dell'ex Italcementi. Restano aperti i nodi dei rimorchi fermi nei terminal",
+   "link": "https://www.adriaports.com/it/logistica/caos-tir-a-trieste-la-prefettura-individua-in-sdag-una-soluzione/",
+   "date": "Thu, 17 Dec 2026 20:53:30 +0000",
+   "kind": "news",
+   "relevant": true,
+   "severity": "bassa",
+   "category": null,
+   "ai": false
+  },
+  {
+   "id": "a1ef5e1c6331",
+   "source": "AdriaPorts",
+   "title": "Wto, commercio mondiale resiliente anche a fine 2026",
+   "sub": "Il barometro dell’Organizzazione mondiale sale a 103,2 punti. In ripresa il trasporto marittimo container",
+   "link": "https://www.adriaports.com/it/shipping/wto-commercio-mondiale-resiliente-anche-a-fine-2026/",
+   "date": "Thu, 17 Dec 2026 20:51:46 +0000",
+   "kind": "news",
+   "relevant": true,
+   "severity": "bassa",
+   "category": null,
+   "ai": false
+  },
+  {
+   "id": "668fe68cc9a6",
+   "source": "Shipping Italy",
+   "title": "Il doganalista Sgs Stella apre nei porti di Ravenna, Trieste e Livorno",
+   "sub": "",
+   "link": "https://www.shippingitaly.it/2026/12/19/il-doganalista-sgs-stella-apre-nei-porti-di-ravenna-trieste-e-livorno/",
+   "date": "Sat, 19 Dec 2026 09:30:26 +0000",
+   "kind": "news",
+   "relevant": true,
+   "severity": "bassa",
+   "category": null,
+   "ai": false
+  },
+  {
+   "id": "4d10aeaf51e4",
+   "source": "Shipping Italy",
+   "title": "L’automatizzazione del La Spezia Container Terminal prende il via in Cina",
+   "sub": "",
+   "link": "https://www.shippingitaly.it/2026/12/19/lautomatizzazione-del-la-spezia-container-terminal-prende-il-via-in-cina/",
+   "date": "Sat, 19 Dec 2026 08:30:17 +0000",
+   "kind": "news",
+   "relevant": true,
+   "severity": "bassa",
+   "category": null,
+   "ai": false
+  },
+  {
+   "id": "a75ea5a229e9",
+   "source": "Shipping Italy",
+   "title": "Cambiaso Risso Marine ha festeggiato 80 anni “con in mente il domani”",
+   "sub": "",
+   "link": "https://www.shippingitaly.it/2026/12/19/cambiaso-risso-marine-ha-festeggiato-80-anni-con-in-mente-il-domani/",
+   "date": "Sat, 19 Dec 2026 07:30:26 +0000",
+   "kind": "news",
+   "relevant": true,
+   "severity": "bassa",
+   "category": null,
+   "ai": false
+  },
+  {
+   "id": "5d3708dd04ca",
+   "source": "Shipping Italy",
+   "title": "Il servizio Dragon di Msc torna a scalare Gioia Tauro",
+   "sub": "",
+   "link": "https://www.shippingitaly.it/2026/12/19/il-servizio-dragon-di-msc-torna-a-scalare-gioia-tauro/",
+   "date": "Sat, 19 Dec 2026 07:20:00 +0000",
+   "kind": "news",
+   "relevant": true,
+   "severity": "bassa",
+   "category": null,
+   "ai": false
+  },
+  {
+   "id": "b01cbed0babd",
+   "source": "Autostrade Alto Adriatico",
+   "title": "A4 (Venezia – Trieste), al via i lavori della terza corsia tra San Donà e Portogruaro",
+   "sub": "",
+   "link": "https://www.autostradealtoadriatico.it/a4-venezia-trieste-al-via-i-lavori-della-terza-corsia-tra-san-dona-e-portogruaro/",
+   "date": "Thu, 19 Nov 2026 13:00:32 +0000",
+   "kind": "news",
+   "relevant": true,
+   "severity": "bassa",
+   "category": null,
+   "ai": false
+  },
+  {
+   "id": "2195904ad95f",
+   "source": "Autostrade Alto Adriatico",
+   "title": "Autostrade Alto Adriatico e Trieste Campus per la sicurezza stradale",
+   "sub": "",
+   "link": "https://www.autostradealtoadriatico.it/autostrade-alto-adriatico-e-trieste-campus-per-la-sicurezza-stradale/",
+   "date": "Wed, 18 Nov 2026 13:00:07 +0000",
+   "kind": "news",
+   "relevant": true,
+   "severity": "bassa",
+   "category": null,
+   "ai": false
+  },
+  {
+   "id": "6446bb4b4918",
+   "source": "Autostrade Alto Adriatico",
+   "title": "Più traffico e incidenti dimezzati: i benefici della terza corsia della A4",
+   "sub": "",
+   "link": "https://www.autostradealtoadriatico.it/piu-traffico-e-incidenti-dimezzati-i-benefici-della-terza-corsia-della-a4/",
+   "date": "Mon, 09 Nov 2026 11:05:04 +0000",
+   "kind": "news",
+   "relevant": true,
+   "severity": "bassa",
+   "category": null,
+   "ai": false
+  },
+  {
+   "id": "4fbb2d711379",
+   "source": "Autostrade Alto Adriatico",
+   "title": "A28, chiusure svincolo Pordenone Centro Commerciale 5/6 novembre",
+   "sub": "",
+   "link": "https://www.autostradealtoadriatico.it/a28-chiusure-svincolo-pordenone-centro-commerciale-5-6-novembre/",
+   "date": "Thu, 05 Nov 2026 12:16:46 +0000",
+   "kind": "news",
+   "relevant": true,
+   "severity": "bassa",
+   "category": null,
+   "ai": false
+  },
+  {
+   "id": "a919dae4eabb",
+   "source": "Autostrade Alto Adriatico",
+   "title": "Al via i lavori di allargamento del casello di Redipuglia",
+   "sub": "",
+   "link": "https://www.autostradealtoadriatico.it/al-via-i-lavori-di-allargamento-del-casello-di-redipuglia/",
+   "date": "Fri, 30 Oct 2026 14:00:35 +0000",
+   "kind": "news",
+   "relevant": true,
+   "severity": "bassa",
+   "category": null,
+   "ai": false
+  },
+  {
+   "id": "6ea6cbe68cc4",
+   "source": "Autostrade Alto Adriatico",
+   "title": "A4 (Venezia – Trieste), lavori scarpata uscita Monfalcone Est e modifiche alla circolazione",
+   "sub": "",
+   "link": "https://www.autostradealtoadriatico.it/a4-venezia-trieste-lavori-scarpata-uscita-monfalcone-est-e-modifiche-alla-circolazione/",
+   "date": "Mon, 26 Oct 2026 11:42:18 +0000",
+   "kind": "news",
+   "relevant": true,
+   "severity": "bassa",
+   "category": null,
+   "ai": false
+  },
+  {
+   "id": "7e445e62924b",
+   "source": "Autostrade Alto Adriatico",
+   "title": "A28 (Portogruaro-Conegliano) lavori viadotto Livenza e modifiche alla circolazione",
+   "sub": "",
+   "link": "https://www.autostradealtoadriatico.it/a28-portogruaro-conegliano-lavori-viadotto-livenza-e-modifiche-alla-circolazione/",
+   "date": "Mon, 26 Oct 2026 11:39:57 +0000",
+   "kind": "news",
+   "relevant": true,
+   "severity": "bassa",
+   "category": null,
+   "ai": false
+  },
+  {
+   "id": "774ec9b26885",
+   "source": "Autostrade Alto Adriatico",
+   "title": "chiusura A4/A57 (direzione Tangenziale di Mestre) dal 13 al 31 ottobre",
+   "sub": "",
+   "link": "https://www.autostradealtoadriatico.it/chiusura-a4-a57-direzione-tangenziale-di-mestre-dal-13-al-31-ottobre/",
+   "date": "Fri, 09 Oct 2026 10:33:40 +0000",
+   "kind": "news",
+   "relevant": true,
+   "severity": "bassa",
+   "category": null,
+   "ai": false
+  },
+  {
+   "id": "4acbf3877860",
+   "source": "Autostrade Alto Adriatico",
+   "title": "Chiusura uscita svincolo Redipuglia (provenienza Venezia) 12/13 ottobre",
+   "sub": "",
+   "link": "https://www.autostradealtoadriatico.it/chiusura-uscita-svincolo-redipuglia-provenienza-venezia-12-13-ottobre/",
+   "date": "Thu, 08 Oct 2026 15:49:58 +0000",
+   "kind": "news",
+   "relevant": true,
+   "severity": "bassa",
+   "category": null,
+   "ai": false
+  },
   {
    "id": "3b5254cec0e7",
    "source": "MeteoAlarm",
@@ -236,31 +535,31 @@
   ],
   "lights": {
    "Porto (AdSP)": "green",
-   "Punto Franco Nuovo": "green",
+   "Punto Franco Nuovo": "red",
    "PLT": "green"
   },
   "fernetti": {
-   "total": 199,
-   "red": 158,
-   "green": 41,
+   "total": 194,
+   "red": 172,
+   "green": 22,
    "by_terminal": {
-    "PLT": 125,
-    "SAMER SEAPORTS TERMINALS": 72,
-    "T.I.M.T. - MOLO VI": 2
+    "PLT": 122,
+    "SAMER SEAPORTS TERMINALS": 69,
+    "T.I.M.T. - MOLO VI": 3
    }
   },
   "preavvisi": {
-   "total": 1899,
+   "total": 1900,
    "states": {
     "PREAVVISO DOGANALE DA FARE": 1489,
-    "ACCETTATO DALLA DOGANA": 400,
+    "ACCETTATO DALLA DOGANA": 401,
     "ALTRO": 10
    },
    "by_terminal": {
     "TRIESTE MARINE TERMINAL": 1309,
     "AREA DI FREEESTE": 413,
-    "PLT": 114,
-    "SAMER SEAPORTS TERMINALS": 46,
+    "PLT": 113,
+    "SAMER SEAPORTS TERMINALS": 48,
     "GOKBORA ADSP ABA 008": 10,
     "BAT TRIESTE": 2,
     "DOTAZIONI IMBARCATE IN PFN": 2,
@@ -272,6 +571,24 @@
  },
  "ais": {
   "ships": [
+   {
+    "name": "10^ MRSC TRIESTE",
+    "mmsi": 992476137,
+    "type": 1,
+    "length": null,
+    "beam": null,
+    "heading": null,
+    "cog": null,
+    "sog": null,
+    "status": null,
+    "destination": "",
+    "eta": "",
+    "source": "station",
+    "lat": 45.6536,
+    "lon": 13.7693,
+    "seen": "2026-12-20T11:28:20Z",
+    "flag": "IT"
+   },
    {
     "name": "SPICA",
     "mmsi": 247333900,
@@ -399,8 +716,8 @@
     "flag": "IT"
    }
   ],
-  "skipped_sources": 62,
-  "at": "2026-12-20T10:31+00:00",
+  "skipped_sources": 61,
+  "at": "2026-12-20T11:30+00:00",
   "attribution": "Open Waters AIS (https://openwaters.io/ais/); Open Waters AIS (https://openwaters.io/ais/). aisstream.io",
   "note": "Open Waters AIS, fotografia oraria dell'Adriatico"
  },
@@ -409,13 +726,6 @@
   "note": "Chiave TomTom non configurata"
  },
  "history": [
-  {
-   "ts": "2026-12-13T11:20:17.833164+00:00",
-   "fernetti": 222,
-   "fernetti_red": 179,
-   "preavvisi": 1255,
-   "ships": 14
-  },
   {
    "ts": "2026-12-13T13:17:47.361198+00:00",
    "fernetti": 208,
@@ -1353,15 +1663,21 @@
    "fernetti_red": 158,
    "preavvisi": 1899,
    "ships": 16
+  },
+  {
+   "ts": "2026-12-20T11:30:49.897053+00:00",
+   "fernetti": 194,
+   "fernetti_red": 172,
+   "preavvisi": 1900,
+   "ships": 16
   }
  ],
  "stats": {
-  "checked": 4,
-  "kept": 4,
+  "checked": 36,
+  "kept": 27,
   "sources": 9
  },
  "errors": [
-  "news: 520 Server Error:  for url: https://www.adriaports.com/it/feed/",
   "scioperi: 404 Client Error: Not Found for url: https://scioperi.mit.gov.it:443/mit2/public/scioperi/rss"
  ]
 }
