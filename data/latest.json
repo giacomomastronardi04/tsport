@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T23:26:57.351782+00:00",
+ "generated": "2026-12-20T00:48:41.345039+00:00",
  "dials": {
   "accesso": {
    "level": "good",
@@ -8,8 +8,8 @@
   },
   "fernetti": {
    "level": "warning",
-   "value": "209 mezzi fermi",
-   "note": "168 con semaforo rosso; diretti a PLT 118, Samer (Molo VI) 89, TIMT (Molo VI) 2"
+   "value": "214 mezzi fermi",
+   "note": "174 con semaforo rosso; diretti a PLT 124, Samer (Molo VI) 88, TIMT (Molo VI) 2"
   },
   "meteo": {
    "level": "warning",
@@ -33,7 +33,7 @@
   },
   "navi": {
    "level": "info",
-   "value": "17 navi",
+   "value": "16 navi",
    "note": "In porto o in arrivo (Sinfomar); 7 segnali AIS nel Golfo"
   }
  },
@@ -437,6 +437,15 @@
     "to": "Rovinj"
    },
    {
+    "name": "CMA CGM ARGON",
+    "type": "FULL CONTAINER",
+    "agent": "ISS TOSITTI",
+    "terminal": "T.M.T.-MOLO VII",
+    "berth": "",
+    "from": "Koper",
+    "to": "El Iskandariya (= Alexandria)"
+   },
+   {
     "name": "EPHESOS",
     "type": "TANKER",
     "agent": "MARTINOLI",
@@ -453,24 +462,6 @@
     "berth": "SIOT 1",
     "from": "Taranto",
     "to": "Piraeus"
-   },
-   {
-    "name": "ULUSOY-16",
-    "type": "RORO",
-    "agent": "SAMER & CO SHIPPING",
-    "terminal": "SCALO LEGNAMI - PLT",
-    "berth": "43",
-    "from": "Cesme",
-    "to": "Cesme"
-   },
-   {
-    "name": "EPHESUS SEAWAYS",
-    "type": "RORO",
-    "agent": "SAMER & CO SHIPPING",
-    "terminal": "SST - SAMER SEAPORT",
-    "berth": "32",
-    "from": "Pendik",
-    "to": "Pendik"
    },
    {
     "name": "ECO SALERNO",
@@ -560,26 +551,26 @@
    "PLT": "green"
   },
   "fernetti": {
-   "total": 209,
-   "red": 168,
-   "green": 41,
+   "total": 214,
+   "red": 174,
+   "green": 40,
    "by_terminal": {
-    "PLT": 118,
-    "SAMER SEAPORTS TERMINALS": 89,
+    "PLT": 124,
+    "SAMER SEAPORTS TERMINALS": 88,
     "T.I.M.T. - MOLO VI": 2
    }
   },
   "preavvisi": {
-   "total": 1902,
+   "total": 1899,
    "states": {
-    "PREAVVISO DOGANALE DA FARE": 1492,
+    "PREAVVISO DOGANALE DA FARE": 1489,
     "ACCETTATO DALLA DOGANA": 400,
     "ALTRO": 10
    },
    "by_terminal": {
     "TRIESTE MARINE TERMINAL": 1309,
     "AREA DI FREEESTE": 413,
-    "PLT": 117,
+    "PLT": 114,
     "SAMER SEAPORTS TERMINALS": 46,
     "GOKBORA ADSP ABA 008": 10,
     "BAT TRIESTE": 2,
@@ -719,8 +710,8 @@
     "flag": "IT"
    }
   ],
-  "skipped_sources": 62,
-  "at": "2026-12-19T23:26+00:00",
+  "skipped_sources": 61,
+  "at": "2026-12-20T00:48+00:00",
   "attribution": "Open Waters AIS (https://openwaters.io/ais/); Open Waters AIS (https://openwaters.io/ais/). aisstream.io",
   "note": "Open Waters AIS, fotografia oraria dell'Adriatico"
  },
@@ -729,13 +720,6 @@
   "note": "Chiave TomTom non configurata"
  },
  "history": [
-  {
-   "ts": "2026-12-13T00:01:51.428633+00:00",
-   "fernetti": 229,
-   "fernetti_red": 210,
-   "preavvisi": 1254,
-   "ships": 15
-  },
   {
    "ts": "2026-12-13T01:41:48.816030+00:00",
    "fernetti": 230,
@@ -1638,6 +1622,13 @@
    "fernetti_red": 168,
    "preavvisi": 1902,
    "ships": 17
+  },
+  {
+   "ts": "2026-12-20T00:48:41.345039+00:00",
+   "fernetti": 214,
+   "fernetti_red": 174,
+   "preavvisi": 1899,
+   "ships": 16
   }
  ],
  "stats": {
