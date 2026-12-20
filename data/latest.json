@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T00:48:41.345039+00:00",
+ "generated": "2026-12-20T01:45:55.267020+00:00",
  "dials": {
   "accesso": {
    "level": "good",
@@ -8,8 +8,8 @@
   },
   "fernetti": {
    "level": "warning",
-   "value": "214 mezzi fermi",
-   "note": "174 con semaforo rosso; diretti a PLT 124, Samer (Molo VI) 88, TIMT (Molo VI) 2"
+   "value": "212 mezzi fermi",
+   "note": "174 con semaforo rosso; diretti a PLT 124, Samer (Molo VI) 86, TIMT (Molo VI) 2"
   },
   "meteo": {
    "level": "warning",
@@ -551,12 +551,12 @@
    "PLT": "green"
   },
   "fernetti": {
-   "total": 214,
+   "total": 212,
    "red": 174,
-   "green": 40,
+   "green": 38,
    "by_terminal": {
     "PLT": 124,
-    "SAMER SEAPORTS TERMINALS": 88,
+    "SAMER SEAPORTS TERMINALS": 86,
     "T.I.M.T. - MOLO VI": 2
    }
   },
@@ -711,7 +711,7 @@
    }
   ],
   "skipped_sources": 61,
-  "at": "2026-12-20T00:48+00:00",
+  "at": "2026-12-20T01:45+00:00",
   "attribution": "Open Waters AIS (https://openwaters.io/ais/); Open Waters AIS (https://openwaters.io/ais/). aisstream.io",
   "note": "Open Waters AIS, fotografia oraria dell'Adriatico"
  },
@@ -720,13 +720,6 @@
   "note": "Chiave TomTom non configurata"
  },
  "history": [
-  {
-   "ts": "2026-12-13T01:41:48.816030+00:00",
-   "fernetti": 230,
-   "fernetti_red": 211,
-   "preavvisi": 1254,
-   "ships": 15
-  },
   {
    "ts": "2026-12-13T03:45:58.102266+00:00",
    "fernetti": 230,
@@ -1626,6 +1619,13 @@
   {
    "ts": "2026-12-20T00:48:41.345039+00:00",
    "fernetti": 214,
+   "fernetti_red": 174,
+   "preavvisi": 1899,
+   "ships": 16
+  },
+  {
+   "ts": "2026-12-20T01:45:55.267020+00:00",
+   "fernetti": 212,
    "fernetti_red": 174,
    "preavvisi": 1899,
    "ships": 16
