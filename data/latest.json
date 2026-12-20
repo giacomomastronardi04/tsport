@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T13:51:35.529103+00:00",
+ "generated": "2026-12-20T14:47:07.661608+00:00",
  "dials": {
   "accesso": {
    "level": "good",
@@ -9,7 +9,7 @@
   "fernetti": {
    "level": "warning",
    "value": "184 mezzi fermi",
-   "note": "152 con semaforo rosso; diretti a PLT 115, Samer (Molo VI) 66, TIMT (Molo VI) 3"
+   "note": "151 con semaforo rosso; diretti a PLT 116, Samer (Molo VI) 65, TIMT (Molo VI) 3"
   },
   "meteo": {
    "level": "warning",
@@ -33,8 +33,8 @@
   },
   "navi": {
    "level": "info",
-   "value": "16 navi",
-   "note": "In porto o in arrivo (Sinfomar); 8 segnali AIS nel Golfo"
+   "value": "15 navi",
+   "note": "In porto o in arrivo (Sinfomar); 7 segnali AIS nel Golfo"
   }
  },
  "items": [
@@ -479,15 +479,6 @@
     "to": "Patras"
    },
    {
-    "name": "MSC EAGLE III",
-    "type": "FULL CONTAINER",
-    "agent": "NCS",
-    "terminal": "T.M.T.-MOLO VII",
-    "berth": "",
-    "from": "Gioia Tauro",
-    "to": "Venezia"
-   },
-   {
     "name": "CIELO",
     "type": "GENERAL CARGO",
     "agent": "GFC SHIPPING",
@@ -540,11 +531,11 @@
   },
   "fernetti": {
    "total": 184,
-   "red": 152,
-   "green": 32,
+   "red": 151,
+   "green": 33,
    "by_terminal": {
-    "PLT": 115,
-    "SAMER SEAPORTS TERMINALS": 66,
+    "PLT": 116,
+    "SAMER SEAPORTS TERMINALS": 65,
     "T.I.M.T. - MOLO VI": 3
    }
   },
@@ -571,24 +562,6 @@
  },
  "ais": {
   "ships": [
-   {
-    "name": "10^ MRSC TRIESTE",
-    "mmsi": 992476137,
-    "type": 1,
-    "length": null,
-    "beam": null,
-    "heading": null,
-    "cog": null,
-    "sog": null,
-    "status": null,
-    "destination": "",
-    "eta": "",
-    "source": "station",
-    "lat": 45.6536,
-    "lon": 13.7693,
-    "seen": "2026-12-20T13:46:19Z",
-    "flag": "IT"
-   },
    {
     "name": "SPICA",
     "mmsi": 247333900,
@@ -716,8 +689,8 @@
     "flag": "IT"
    }
   ],
-  "skipped_sources": 62,
-  "at": "2026-12-20T13:51+00:00",
+  "skipped_sources": 63,
+  "at": "2026-12-20T14:47+00:00",
   "attribution": "Open Waters AIS (https://openwaters.io/ais/); Open Waters AIS (https://openwaters.io/ais/). aisstream.io",
   "note": "Open Waters AIS, fotografia oraria dell'Adriatico"
  },
@@ -1677,6 +1650,13 @@
    "fernetti_red": 152,
    "preavvisi": 1899,
    "ships": 16
+  },
+  {
+   "ts": "2026-12-20T14:47:07.661608+00:00",
+   "fernetti": 184,
+   "fernetti_red": 151,
+   "preavvisi": 1899,
+   "ships": 15
   }
  ],
  "stats": {
