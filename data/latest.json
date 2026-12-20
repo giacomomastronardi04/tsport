@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T04:39:07.517847+00:00",
+ "generated": "2026-12-20T05:34:19.060784+00:00",
  "dials": {
   "accesso": {
    "level": "good",
@@ -33,8 +33,8 @@
   },
   "navi": {
    "level": "info",
-   "value": "16 navi",
-   "note": "In porto o in arrivo (Sinfomar); 8 segnali AIS nel Golfo"
+   "value": "15 navi",
+   "note": "In porto o in arrivo (Sinfomar); 7 segnali AIS nel Golfo"
   }
  },
  "items": [
@@ -428,6 +428,24 @@
     "to": "Cartagena"
    },
    {
+    "name": "AEGEAN VISION",
+    "type": "TANKER",
+    "agent": "ISS TOSITTI",
+    "terminal": "SIOT",
+    "berth": "",
+    "from": "Novorossiysk",
+    "to": "Piraeus"
+   },
+   {
+    "name": "OLYMPOS SEAWAYS",
+    "type": "RORO",
+    "agent": "SAMER & CO SHIPPING",
+    "terminal": "SST - SAMER SEAPORT",
+    "berth": "32",
+    "from": "Mersin",
+    "to": "Mersin"
+   },
+   {
     "name": "ARTEMIS",
     "type": "PASSENGER SHIP",
     "agent": "GFC SHIPPING",
@@ -455,15 +473,6 @@
     "to": "Malta (Valletta)"
    },
    {
-    "name": "MINERVA ELEFTHERIA",
-    "type": "TANKER",
-    "agent": "INTERADRIA",
-    "terminal": "SIOT",
-    "berth": "SIOT 1",
-    "from": "Taranto",
-    "to": "Piraeus"
-   },
-   {
     "name": "ECO SALERNO",
     "type": "RORO",
     "agent": "PARISI",
@@ -471,24 +480,6 @@
     "berth": "SL",
     "from": "Gemlik",
     "to": "Patras"
-   },
-   {
-    "name": "MSC NINA F",
-    "type": "FULL CONTAINER",
-    "agent": "NCS",
-    "terminal": "T.M.T.-MOLO VII",
-    "berth": "",
-    "from": "Tekirdag",
-    "to": "Gioia Tauro"
-   },
-   {
-    "name": "MED URLA",
-    "type": "FULL CONTAINER",
-    "agent": "NCS",
-    "terminal": "T.M.T.-MOLO VII",
-    "berth": "",
-    "from": "Gemlik",
-    "to": "Koper"
    },
    {
     "name": "MSC EAGLE III",
@@ -583,24 +574,6 @@
  },
  "ais": {
   "ships": [
-   {
-    "name": "10^ MRSC TRIESTE",
-    "mmsi": 992476137,
-    "type": 1,
-    "length": null,
-    "beam": null,
-    "heading": null,
-    "cog": null,
-    "sog": null,
-    "status": null,
-    "destination": "",
-    "eta": "",
-    "source": "station",
-    "lat": 45.6536,
-    "lon": 13.7693,
-    "seen": "2026-12-20T04:35:07Z",
-    "flag": "IT"
-   },
    {
     "name": "SPICA",
     "mmsi": 247333900,
@@ -728,8 +701,8 @@
     "flag": "IT"
    }
   ],
-  "skipped_sources": 59,
-  "at": "2026-12-20T04:39+00:00",
+  "skipped_sources": 61,
+  "at": "2026-12-20T05:34+00:00",
   "attribution": "Open Waters AIS (https://openwaters.io/ais/); Open Waters AIS (https://openwaters.io/ais/). aisstream.io",
   "note": "Open Waters AIS, fotografia oraria dell'Adriatico"
  },
@@ -1661,6 +1634,13 @@
    "fernetti_red": 174,
    "preavvisi": 1899,
    "ships": 16
+  },
+  {
+   "ts": "2026-12-20T05:34:19.060784+00:00",
+   "fernetti": 206,
+   "fernetti_red": 174,
+   "preavvisi": 1899,
+   "ships": 15
   }
  ],
  "stats": {
