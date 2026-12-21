@@ -1003,5 +1003,23 @@
 "severity": "bassa",
 "category": null,
 "ai": false
+},
+"631977cc5e5b": {
+"relevant": false
+},
+"e145007e48bb": {
+"relevant": false
+},
+"beac1b34dfd2": {
+"relevant": true,
+"severity": "bassa",
+"category": null,
+"ai": false
+},
+"6081dd96336d": {
+"relevant": true,
+"severity": "bassa",
+"category": null,
+"ai": false
 }
 }
