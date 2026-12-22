@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T06:59:22.868158+00:00",
+ "generated": "2026-12-22T08:04:06.566358+00:00",
  "dials": {
   "accesso": {
    "level": "good",
@@ -8,8 +8,8 @@
   },
   "fernetti": {
    "level": "warning",
-   "value": "239 mezzi fermi",
-   "note": "214 con semaforo rosso; diretti a PLT 162, Samer (Molo VI) 71, TIMT (Molo VI) 6"
+   "value": "242 mezzi fermi",
+   "note": "217 con semaforo rosso; diretti a PLT 162, Samer (Molo VI) 72, TIMT (Molo VI) 8"
   },
   "meteo": {
    "level": "good",
@@ -33,8 +33,8 @@
   },
   "navi": {
    "level": "info",
-   "value": "16 navi",
-   "note": "In porto o in arrivo (Sinfomar); 8 segnali AIS nel Golfo"
+   "value": "17 navi",
+   "note": "In porto o in arrivo (Sinfomar); 7 segnali AIS nel Golfo"
   }
  },
  "items": [
@@ -456,6 +456,15 @@
     "berth": "",
     "from": "Chioggia",
     "to": "Chioggia"
+   },
+   {
+    "name": "AGIA MARINA",
+    "type": "GENERAL CARGO",
+    "agent": "GASTALDI",
+    "terminal": "ADRIATERMINAL",
+    "berth": "13",
+    "from": "Tanjung Sekong, Jv",
+    "to": "Gebze"
    }
   ],
   "lights": {
@@ -464,29 +473,29 @@
    "PLT": "green"
   },
   "fernetti": {
-   "total": 239,
-   "red": 214,
+   "total": 242,
+   "red": 217,
    "green": 25,
    "by_terminal": {
     "PLT": 162,
-    "SAMER SEAPORTS TERMINALS": 71,
-    "T.I.M.T. - MOLO VI": 6
+    "SAMER SEAPORTS TERMINALS": 72,
+    "T.I.M.T. - MOLO VI": 8
    }
   },
   "preavvisi": {
-   "total": 1561,
+   "total": 1592,
    "states": {
-    "PREAVVISO DOGANALE DA FARE": 1259,
-    "ACCETTATO DALLA DOGANA": 293,
+    "PREAVVISO DOGANALE DA FARE": 1276,
+    "ACCETTATO DALLA DOGANA": 307,
     "ALTRO": 9
    },
    "by_terminal": {
-    "TRIESTE MARINE TERMINAL": 1072,
-    "AREA DI FREEESTE": 292,
-    "PLT": 97,
-    "SAMER SEAPORTS TERMINALS": 55,
-    "T.I.M.T. - MOLO VI": 31,
-    "GOKBORA ADSP ABA 008": 7,
+    "TRIESTE MARINE TERMINAL": 1079,
+    "AREA DI FREEESTE": 306,
+    "PLT": 109,
+    "SAMER SEAPORTS TERMINALS": 56,
+    "T.I.M.T. - MOLO VI": 27,
+    "GOKBORA ADSP ABA 008": 8,
     "BAT TRIESTE": 2,
     "DONELLI MAG.57bis": 2,
     "DOTAZIONI IMBARCATE IN PFN": 1,
@@ -497,24 +506,6 @@
  },
  "ais": {
   "ships": [
-   {
-    "name": "10^ MRSC TRIESTE",
-    "mmsi": 992476137,
-    "type": 1,
-    "length": null,
-    "beam": null,
-    "heading": null,
-    "cog": null,
-    "sog": null,
-    "status": null,
-    "destination": "",
-    "eta": "",
-    "source": "station",
-    "lat": 45.6536,
-    "lon": 13.7693,
-    "seen": "2026-12-22T06:46:51Z",
-    "flag": "IT"
-   },
    {
     "name": "CASTOR 2",
     "mmsi": 247442800,
@@ -643,7 +634,7 @@
    }
   ],
   "skipped_sources": 60,
-  "at": "2026-12-22T06:59+00:00",
+  "at": "2026-12-22T08:04+00:00",
   "attribution": "Open Waters AIS (https://openwaters.io/ais/); Open Waters AIS (https://openwaters.io/ais/). aisstream.io",
   "note": "Open Waters AIS, fotografia oraria dell'Adriatico"
  },
@@ -652,13 +643,6 @@
   "note": "Chiave TomTom non configurata"
  },
  "history": [
-  {
-   "ts": "2026-12-15T07:54:24.660956+00:00",
-   "fernetti": 226,
-   "fernetti_red": 207,
-   "preavvisi": 1267,
-   "ships": 15
-  },
   {
    "ts": "2026-12-15T09:59:59.291365+00:00",
    "fernetti": 234,
@@ -1680,6 +1664,13 @@
    "fernetti_red": 214,
    "preavvisi": 1561,
    "ships": 16
+  },
+  {
+   "ts": "2026-12-22T08:04:06.566358+00:00",
+   "fernetti": 242,
+   "fernetti_red": 217,
+   "preavvisi": 1592,
+   "ships": 17
   }
  ],
  "stats": {
