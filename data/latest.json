@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-23T12:54:03.893795+00:00",
+ "generated": "2026-12-23T13:58:03.656083+00:00",
  "dials": {
   "accesso": {
-   "level": "critical",
-   "value": "Limitato",
-   "note": "Semafori Sinfomar: Porto (AdSP) verde, Punto Franco Nuovo rosso, PLT verde"
+   "level": "good",
+   "value": "Aperto",
+   "note": "Semafori Sinfomar: Porto (AdSP) verde, Punto Franco Nuovo verde, PLT verde"
   },
   "fernetti": {
    "level": "warning",
-   "value": "266 mezzi fermi",
-   "note": "238 con semaforo rosso; diretti a PLT 191, Samer (Molo VI) 69, TIMT (Molo VI) 6"
+   "value": "278 mezzi fermi",
+   "note": "239 con semaforo rosso; diretti a PLT 201, Samer (Molo VI) 71, TIMT (Molo VI) 6"
   },
   "meteo": {
    "level": "good",
@@ -34,7 +34,7 @@
   "navi": {
    "level": "info",
    "value": "15 navi",
-   "note": "In porto o in arrivo (Sinfomar); 8 segnali AIS nel Golfo"
+   "note": "In porto o in arrivo (Sinfomar); 7 segnali AIS nel Golfo"
   }
  },
  "items": [
@@ -143,12 +143,12 @@
    "ai": false
   },
   {
-   "id": "150bbe79f098",
+   "id": "b8306f5eedd7",
    "source": "Shipping Italy",
-   "title": "Msc Crociere firma con Meyer Werft per 4+2 navi da 177.000 GT e opziona l’ingresso nel cantiere",
+   "title": "Sosta imprevista in California per la bulk carrier V Uno di Visentini",
    "sub": "",
-   "link": "https://www.shippingitaly.it/2026/12/21/msc-crociere-firma-con-meyer-werft-per-42-navi-da-177-000-gt-e-opziona-lingresso-nel-cantiere/",
-   "date": "Mon, 21 Dec 2026 16:57:39 +0000",
+   "link": "https://www.shippingitaly.it/2026/12/22/sosta-imprevista-in-california-per-la-bulk-carrier-v-uno-di-visentini/",
+   "date": "Tue, 22 Dec 2026 08:00:32 +0000",
    "kind": "news",
    "relevant": true,
    "severity": "bassa",
@@ -413,34 +413,34 @@
   ],
   "lights": {
    "Porto (AdSP)": "green",
-   "Punto Franco Nuovo": "red",
+   "Punto Franco Nuovo": "green",
    "PLT": "green"
   },
   "fernetti": {
-   "total": 266,
-   "red": 238,
-   "green": 28,
+   "total": 278,
+   "red": 239,
+   "green": 39,
    "by_terminal": {
-    "PLT": 191,
-    "SAMER SEAPORTS TERMINALS": 69,
+    "PLT": 201,
+    "SAMER SEAPORTS TERMINALS": 71,
     "T.I.M.T. - MOLO VI": 6
    }
   },
   "preavvisi": {
-   "total": 1613,
+   "total": 1633,
    "states": {
-    "PREAVVISO DOGANALE DA FARE": 1308,
-    "ACCETTATO DALLA DOGANA": 301,
+    "PREAVVISO DOGANALE DA FARE": 1319,
+    "ACCETTATO DALLA DOGANA": 310,
     "ALTRO": 4
    },
    "by_terminal": {
-    "TRIESTE MARINE TERMINAL": 1106,
-    "AREA DI FREEESTE": 300,
-    "PLT": 139,
+    "TRIESTE MARINE TERMINAL": 1115,
+    "AREA DI FREEESTE": 309,
+    "PLT": 145,
     "SAMER SEAPORTS TERMINALS": 35,
-    "T.I.M.T. - MOLO VI": 21,
+    "T.I.M.T. - MOLO VI": 18,
     "GOKBORA ADSP ABA 008": 8,
-    "DONELLI MAG.57bis": 2,
+    "DONELLI MAG.57bis": 1,
     "TERMINAL CEREALI - PROMOLOG": 1,
     "DOTAZIONI IMBARCATE IN PFN": 1
    }
@@ -448,24 +448,6 @@
  },
  "ais": {
   "ships": [
-   {
-    "name": "10^ MRSC TRIESTE",
-    "mmsi": 992476137,
-    "type": 1,
-    "length": null,
-    "beam": null,
-    "heading": null,
-    "cog": null,
-    "sog": null,
-    "status": null,
-    "destination": "",
-    "eta": "",
-    "source": "station",
-    "lat": 45.6536,
-    "lon": 13.7693,
-    "seen": "2026-12-23T12:50:25Z",
-    "flag": "IT"
-   },
    {
     "name": "BINA II",
     "mmsi": 247393520,
@@ -593,8 +575,8 @@
     "flag": "IT"
    }
   ],
-  "skipped_sources": 61,
-  "at": "2026-12-23T12:54+00:00",
+  "skipped_sources": 63,
+  "at": "2026-12-23T13:58+00:00",
   "attribution": "Open Waters AIS (https://openwaters.io/ais/); Open Waters AIS (https://openwaters.io/ais/). aisstream.io",
   "note": "Open Waters AIS, fotografia oraria dell'Adriatico"
  },
@@ -603,13 +585,6 @@
   "note": "Chiave TomTom non configurata"
  },
  "history": [
-  {
-   "ts": "2026-12-16T13:55:50.180458+00:00",
-   "fernetti": 232,
-   "fernetti_red": 199,
-   "preavvisi": 1567,
-   "ships": 15
-  },
   {
    "ts": "2026-12-16T14:51:19.319197+00:00",
    "fernetti": 227,
@@ -1679,6 +1654,13 @@
    "fernetti": 266,
    "fernetti_red": 238,
    "preavvisi": 1613,
+   "ships": 15
+  },
+  {
+   "ts": "2026-12-23T13:58:03.656083+00:00",
+   "fernetti": 278,
+   "fernetti_red": 239,
+   "preavvisi": 1633,
    "ships": 15
   }
  ],

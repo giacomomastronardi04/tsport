@@ -1132,5 +1132,35 @@
 "severity": "bassa",
 "category": null,
 "ai": false
+},
+"23004ac9f5cc": {
+"relevant": false
+},
+"4b8577c46aad": {
+"relevant": false
+},
+"aec588f93e0e": {
+"relevant": false
+},
+"05dba2084279": {
+"relevant": false
+},
+"9774c6ef8ed0": {
+"relevant": false
+},
+"a5e2fb09b85a": {
+"relevant": false
+},
+"d121dd0f1bde": {
+"relevant": false
+},
+"6f6e30f5f233": {
+"relevant": false
+},
+"b8306f5eedd7": {
+"relevant": true,
+"severity": "bassa",
+"category": null,
+"ai": false
 }
 }
