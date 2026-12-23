@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T16:47:45.519623+00:00",
+ "generated": "2026-12-23T17:44:43.793439+00:00",
  "dials": {
   "accesso": {
    "level": "good",
@@ -8,8 +8,8 @@
   },
   "fernetti": {
    "level": "warning",
-   "value": "290 mezzi fermi",
-   "note": "259 con semaforo rosso; diretti a PLT 200, Samer (Molo VI) 86, TIMT (Molo VI) 4"
+   "value": "292 mezzi fermi",
+   "note": "261 con semaforo rosso; diretti a PLT 201, Samer (Molo VI) 87, TIMT (Molo VI) 4"
   },
   "meteo": {
    "level": "good",
@@ -34,7 +34,7 @@
   "navi": {
    "level": "info",
    "value": "15 navi",
-   "note": "In porto o in arrivo (Sinfomar); 5 segnali AIS nel Golfo"
+   "note": "In porto o in arrivo (Sinfomar); 7 segnali AIS nel Golfo"
   }
  },
  "items": [
@@ -442,36 +442,73 @@
    "PLT": "green"
   },
   "fernetti": {
-   "total": 290,
-   "red": 259,
+   "total": 292,
+   "red": 261,
    "green": 31,
    "by_terminal": {
-    "PLT": 200,
-    "SAMER SEAPORTS TERMINALS": 86,
+    "PLT": 201,
+    "SAMER SEAPORTS TERMINALS": 87,
     "T.I.M.T. - MOLO VI": 4
    }
   },
   "preavvisi": {
-   "total": 1730,
+   "total": 1747,
    "states": {
-    "PREAVVISO DOGANALE DA FARE": 1392,
-    "ACCETTATO DALLA DOGANA": 333,
-    "ALTRO": 5
+    "PREAVVISO DOGANALE DA FARE": 1408,
+    "ACCETTATO DALLA DOGANA": 335,
+    "ALTRO": 4
    },
    "by_terminal": {
-    "TRIESTE MARINE TERMINAL": 1178,
-    "AREA DI FREEESTE": 333,
-    "PLT": 154,
-    "SAMER SEAPORTS TERMINALS": 35,
-    "T.I.M.T. - MOLO VI": 21,
+    "TRIESTE MARINE TERMINAL": 1204,
+    "AREA DI FREEESTE": 334,
+    "PLT": 145,
+    "SAMER SEAPORTS TERMINALS": 33,
+    "T.I.M.T. - MOLO VI": 20,
     "GOKBORA ADSP ABA 008": 6,
-    "DOTAZIONI IMBARCATE IN PFN": 2,
-    "TERMINAL CEREALI - PROMOLOG": 1
+    "DONELLI MAG.57bis": 3,
+    "TERMINAL CEREALI - PROMOLOG": 1,
+    "DOTAZIONI IMBARCATE IN PFN": 1
    }
   }
  },
  "ais": {
   "ships": [
+   {
+    "name": "ASPENDOS SEAWAYS",
+    "mmsi": 271000792,
+    "type": 71,
+    "length": 193,
+    "beam": 26,
+    "heading": 324,
+    "cog": 321.1,
+    "sog": 19.8,
+    "status": 0,
+    "destination": "ITTRS",
+    "eta": "12-24 05:15",
+    "source": "station",
+    "lat": 42.669958333333334,
+    "lon": 15.728853333333332,
+    "seen": "2026-12-23T17:41:00Z",
+    "flag": "TR"
+   },
+   {
+    "name": "HAFNIA SEA",
+    "mmsi": 255815000,
+    "type": 71,
+    "length": 187,
+    "beam": 31,
+    "heading": 319,
+    "cog": 320.2,
+    "sog": 15,
+    "status": 0,
+    "destination": "TRIESTE",
+    "eta": "12-24 07:30",
+    "source": "station",
+    "lat": 42.895898333333335,
+    "lon": 15.522648333333333,
+    "seen": "2026-12-23T17:42:02Z",
+    "flag": "PT"
+   },
    {
     "name": "BINA II",
     "mmsi": 247393520,
@@ -564,7 +601,7 @@
    }
   ],
   "skipped_sources": 65,
-  "at": "2026-12-23T16:47+00:00",
+  "at": "2026-12-23T17:44+00:00",
   "attribution": "Open Waters AIS (https://openwaters.io/ais/); Open Waters AIS (https://openwaters.io/ais/). aisstream.io",
   "note": "Open Waters AIS, fotografia oraria dell'Adriatico"
  },
@@ -573,13 +610,6 @@
   "note": "Chiave TomTom non configurata"
  },
  "history": [
-  {
-   "ts": "2026-12-16T17:34:43.983861+00:00",
-   "fernetti": 221,
-   "fernetti_red": 193,
-   "preavvisi": 1703,
-   "ships": 14
-  },
   {
    "ts": "2026-12-16T18:44:08.414318+00:00",
    "fernetti": 217,
@@ -1649,6 +1679,13 @@
    "fernetti": 290,
    "fernetti_red": 259,
    "preavvisi": 1730,
+   "ships": 15
+  },
+  {
+   "ts": "2026-12-23T17:44:43.793439+00:00",
+   "fernetti": 292,
+   "fernetti_red": 261,
+   "preavvisi": 1747,
    "ships": 15
   }
  ],
