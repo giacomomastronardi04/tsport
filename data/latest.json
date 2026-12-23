@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T13:58:03.656083+00:00",
+ "generated": "2026-12-23T14:50:58.245330+00:00",
  "dials": {
   "accesso": {
    "level": "good",
@@ -8,8 +8,8 @@
   },
   "fernetti": {
    "level": "warning",
-   "value": "278 mezzi fermi",
-   "note": "239 con semaforo rosso; diretti a PLT 201, Samer (Molo VI) 71, TIMT (Molo VI) 6"
+   "value": "282 mezzi fermi",
+   "note": "246 con semaforo rosso; diretti a PLT 200, Samer (Molo VI) 75, TIMT (Molo VI) 7"
   },
   "meteo": {
    "level": "good",
@@ -27,8 +27,8 @@
    "note": "RFI Infomobilità, linee di Trieste, Udine, Tarvisio, Gorizia"
   },
   "strade": {
-   "level": "good",
-   "value": "Nessuna criticità",
+   "level": "warning",
+   "value": "1 criticità",
    "note": "Comunicati viabilità A4 e A23"
   },
   "navi": {
@@ -38,6 +38,19 @@
   }
  },
  "items": [
+  {
+   "id": "6a3b21a198a3",
+   "source": "AdriaPorts",
+   "title": "Fincantieri, dalla BEI 40 milioni per le navi intelligenti",
+   "sub": "Investimenti in quattro regioni italiane, tra le quali il Friuli Venezia Giulia, entro il 2030",
+   "link": "https://www.adriaports.com/it/cantieri/fincantieri-dalla-bei-40-milioni-per-le-navi-intelligenti/",
+   "date": "Wed, 23 Dec 2026 14:47:56 +0000",
+   "kind": "news",
+   "relevant": true,
+   "severity": "bassa",
+   "category": null,
+   "ai": false
+  },
   {
    "id": "689af6773820",
    "source": "AdriaPorts",
@@ -271,6 +284,18 @@
    "severity": "bassa",
    "category": null,
    "ai": false
+  },
+  {
+   "id": "87a1eb761528",
+   "source": "Autostrade per l'Italia",
+   "title": "D94 RACCORDO A14/TANGENZIALE DI BARI: CHIUSA STANOTTE L'IMMISSIONE SULLA TANGENZIALE VERSO A14/PESCARA",
+   "link": "https://www.autostrade.it/it/comunicazione-e-media/comunicati-stampa-viabilita/-/bulletin/view/0c2c2d82-1dbd-461a-821e-267b91147300",
+   "date": "",
+   "kind": "strada",
+   "relevant": true,
+   "severity": "bassa",
+   "category": null,
+   "ai": false
   }
  ],
  "sinfomar": {
@@ -417,30 +442,29 @@
    "PLT": "green"
   },
   "fernetti": {
-   "total": 278,
-   "red": 239,
-   "green": 39,
+   "total": 282,
+   "red": 246,
+   "green": 36,
    "by_terminal": {
-    "PLT": 201,
-    "SAMER SEAPORTS TERMINALS": 71,
-    "T.I.M.T. - MOLO VI": 6
+    "PLT": 200,
+    "SAMER SEAPORTS TERMINALS": 75,
+    "T.I.M.T. - MOLO VI": 7
    }
   },
   "preavvisi": {
-   "total": 1633,
+   "total": 1671,
    "states": {
-    "PREAVVISO DOGANALE DA FARE": 1319,
-    "ACCETTATO DALLA DOGANA": 310,
-    "ALTRO": 4
+    "PREAVVISO DOGANALE DA FARE": 1346,
+    "ACCETTATO DALLA DOGANA": 320,
+    "ALTRO": 5
    },
    "by_terminal": {
-    "TRIESTE MARINE TERMINAL": 1115,
-    "AREA DI FREEESTE": 309,
-    "PLT": 145,
+    "TRIESTE MARINE TERMINAL": 1123,
+    "AREA DI FREEESTE": 320,
+    "PLT": 158,
     "SAMER SEAPORTS TERMINALS": 35,
-    "T.I.M.T. - MOLO VI": 18,
-    "GOKBORA ADSP ABA 008": 8,
-    "DONELLI MAG.57bis": 1,
+    "T.I.M.T. - MOLO VI": 27,
+    "GOKBORA ADSP ABA 008": 6,
     "TERMINAL CEREALI - PROMOLOG": 1,
     "DOTAZIONI IMBARCATE IN PFN": 1
    }
@@ -448,6 +472,24 @@
  },
  "ais": {
   "ships": [
+   {
+    "name": "10^ MRSC TRIESTE",
+    "mmsi": 992476137,
+    "type": 1,
+    "length": null,
+    "beam": null,
+    "heading": null,
+    "cog": null,
+    "sog": null,
+    "status": null,
+    "destination": "",
+    "eta": "",
+    "source": "station",
+    "lat": 45.6536,
+    "lon": 13.7693,
+    "seen": "2026-12-23T14:49:44Z",
+    "flag": "IT"
+   },
    {
     "name": "BINA II",
     "mmsi": 247393520,
@@ -555,28 +597,10 @@
     "lon": 13.767678333333333,
     "seen": "2026-12-16T15:02:00Z",
     "flag": "IT"
-   },
-   {
-    "name": "GLADIATOR",
-    "mmsi": 247331300,
-    "type": 52,
-    "length": 32,
-    "beam": 11,
-    "heading": null,
-    "cog": 257.3,
-    "sog": 0,
-    "status": 5,
-    "destination": "TRIESTE",
-    "eta": "01-03 06:00",
-    "source": "aisstream",
-    "lat": 45.65641166666667,
-    "lon": 13.767135,
-    "seen": "2026-12-16T14:17:13Z",
-    "flag": "IT"
    }
   ],
   "skipped_sources": 63,
-  "at": "2026-12-23T13:58+00:00",
+  "at": "2026-12-23T14:50+00:00",
   "attribution": "Open Waters AIS (https://openwaters.io/ais/); Open Waters AIS (https://openwaters.io/ais/). aisstream.io",
   "note": "Open Waters AIS, fotografia oraria dell'Adriatico"
  },
@@ -1662,11 +1686,18 @@
    "fernetti_red": 239,
    "preavvisi": 1633,
    "ships": 15
+  },
+  {
+   "ts": "2026-12-23T14:50:58.245330+00:00",
+   "fernetti": 282,
+   "fernetti_red": 246,
+   "preavvisi": 1671,
+   "ships": 15
   }
  ],
  "stats": {
-  "checked": 32,
-  "kept": 18,
+  "checked": 33,
+  "kept": 20,
   "sources": 9
  },
  "errors": [
