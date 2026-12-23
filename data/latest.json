@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-23T21:37:24.833453+00:00",
+ "generated": "2026-12-23T22:38:58.369810+00:00",
  "dials": {
   "accesso": {
-   "level": "good",
-   "value": "Aperto",
-   "note": "Semafori Sinfomar: Porto (AdSP) verde, Punto Franco Nuovo verde, PLT verde"
+   "level": "critical",
+   "value": "Limitato",
+   "note": "Semafori Sinfomar: Porto (AdSP) verde, Punto Franco Nuovo verde, PLT rosso"
   },
   "fernetti": {
    "level": "warning",
-   "value": "274 mezzi fermi",
-   "note": "101 con semaforo rosso; diretti a PLT 185, Samer (Molo VI) 86, TIMT (Molo VI) 3"
+   "value": "267 mezzi fermi",
+   "note": "225 con semaforo rosso; diretti a PLT 178, Samer (Molo VI) 86, TIMT (Molo VI) 3"
   },
   "meteo": {
    "level": "good",
@@ -33,7 +33,7 @@
   },
   "navi": {
    "level": "info",
-   "value": "12 navi",
+   "value": "11 navi",
    "note": "In porto o in arrivo (Sinfomar); 4 segnali AIS nel Golfo"
   }
  },
@@ -373,15 +373,6 @@
     "to": "Pula"
    },
    {
-    "name": "ULUSOY-14",
-    "type": "RORO",
-    "agent": "SAMER & CO SHIPPING",
-    "terminal": "T.I.M.T. - MOLO VI",
-    "berth": "43",
-    "from": "Cesme",
-    "to": "Cesme"
-   },
-   {
     "name": "CIELO",
     "type": "GENERAL CARGO",
     "agent": "GFC SHIPPING",
@@ -412,29 +403,29 @@
   "lights": {
    "Porto (AdSP)": "green",
    "Punto Franco Nuovo": "green",
-   "PLT": "green"
+   "PLT": "red"
   },
   "fernetti": {
-   "total": 274,
-   "red": 101,
-   "green": 173,
+   "total": 267,
+   "red": 225,
+   "green": 42,
    "by_terminal": {
-    "PLT": 185,
+    "PLT": 178,
     "SAMER SEAPORTS TERMINALS": 86,
     "T.I.M.T. - MOLO VI": 3
    }
   },
   "preavvisi": {
-   "total": 1751,
+   "total": 1754,
    "states": {
-    "PREAVVISO DOGANALE DA FARE": 1412,
+    "PREAVVISO DOGANALE DA FARE": 1415,
     "ACCETTATO DALLA DOGANA": 335,
     "ALTRO": 4
    },
    "by_terminal": {
     "TRIESTE MARINE TERMINAL": 1213,
     "AREA DI FREEESTE": 334,
-    "PLT": 142,
+    "PLT": 145,
     "SAMER SEAPORTS TERMINALS": 33,
     "T.I.M.T. - MOLO VI": 20,
     "GOKBORA ADSP ABA 008": 6,
@@ -520,7 +511,7 @@
    }
   ],
   "skipped_sources": 60,
-  "at": "2026-12-23T21:37+00:00",
+  "at": "2026-12-23T22:38+00:00",
   "attribution": "Open Waters AIS (https://openwaters.io/ais/); Open Waters AIS (https://openwaters.io/ais/). aisstream.io",
   "note": "Open Waters AIS, fotografia oraria dell'Adriatico"
  },
@@ -529,20 +520,6 @@
   "note": "Chiave TomTom non configurata"
  },
  "history": [
-  {
-   "ts": "2026-12-16T21:38:41.621550+00:00",
-   "fernetti": 216,
-   "fernetti_red": 190,
-   "preavvisi": 1739,
-   "ships": 15
-  },
-  {
-   "ts": "2026-12-16T22:36:05.784576+00:00",
-   "fernetti": 213,
-   "fernetti_red": 183,
-   "preavvisi": 1740,
-   "ships": 15
-  },
   {
    "ts": "2026-12-16T23:32:55.598220+00:00",
    "fernetti": 210,
@@ -1613,6 +1590,13 @@
    "fernetti_red": 101,
    "preavvisi": 1751,
    "ships": 12
+  },
+  {
+   "ts": "2026-12-23T22:38:58.369810+00:00",
+   "fernetti": 267,
+   "fernetti_red": 225,
+   "preavvisi": 1754,
+   "ships": 11
   }
  ],
  "stats": {
