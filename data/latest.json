@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T18:48:51.980372+00:00",
+ "generated": "2026-12-23T19:45:53.727354+00:00",
  "dials": {
   "accesso": {
    "level": "good",
@@ -8,8 +8,8 @@
   },
   "fernetti": {
    "level": "warning",
-   "value": "292 mezzi fermi",
-   "note": "262 con semaforo rosso; diretti a PLT 201, Samer (Molo VI) 87, TIMT (Molo VI) 4"
+   "value": "291 mezzi fermi",
+   "note": "263 con semaforo rosso; diretti a PLT 201, Samer (Molo VI) 86, TIMT (Molo VI) 4"
   },
   "meteo": {
    "level": "good",
@@ -33,8 +33,8 @@
   },
   "navi": {
    "level": "info",
-   "value": "15 navi",
-   "note": "In porto o in arrivo (Sinfomar); 7 segnali AIS nel Golfo"
+   "value": "12 navi",
+   "note": "In porto o in arrivo (Sinfomar); 6 segnali AIS nel Golfo"
   }
  },
  "items": [
@@ -355,15 +355,6 @@
     "to": "Pendik"
    },
    {
-    "name": "MSC PORTO III",
-    "type": "FULL CONTAINER",
-    "agent": "NCS",
-    "terminal": "T.M.T.-MOLO VII",
-    "berth": "",
-    "from": "Venezia",
-    "to": "Koper"
-   },
-   {
     "name": "LIBERA",
     "type": "TANKER",
     "agent": "INTERADRIA",
@@ -391,15 +382,6 @@
     "to": "Cesme"
    },
    {
-    "name": "ECO MALTA",
-    "type": "RORO",
-    "agent": "A.M.R.",
-    "terminal": "SCALO LEGNAMI - PLT",
-    "berth": "",
-    "from": "Gemlik",
-    "to": "AMBARLI"
-   },
-   {
     "name": "CIELO",
     "type": "GENERAL CARGO",
     "agent": "GFC SHIPPING",
@@ -425,15 +407,6 @@
     "berth": "",
     "from": "Chioggia",
     "to": "Chioggia"
-   },
-   {
-    "name": "AGIA MARINA",
-    "type": "GENERAL CARGO",
-    "agent": "GASTALDI",
-    "terminal": "ADRIATERMINAL",
-    "berth": "13",
-    "from": "Tanjung Sekong, Jv",
-    "to": "Gebze"
    }
   ],
   "lights": {
@@ -442,30 +415,30 @@
    "PLT": "green"
   },
   "fernetti": {
-   "total": 292,
-   "red": 262,
-   "green": 30,
+   "total": 291,
+   "red": 263,
+   "green": 28,
    "by_terminal": {
     "PLT": 201,
-    "SAMER SEAPORTS TERMINALS": 87,
+    "SAMER SEAPORTS TERMINALS": 86,
     "T.I.M.T. - MOLO VI": 4
    }
   },
   "preavvisi": {
-   "total": 1754,
+   "total": 1750,
    "states": {
-    "PREAVVISO DOGANALE DA FARE": 1415,
+    "PREAVVISO DOGANALE DA FARE": 1411,
     "ACCETTATO DALLA DOGANA": 335,
     "ALTRO": 4
    },
    "by_terminal": {
     "TRIESTE MARINE TERMINAL": 1213,
     "AREA DI FREEESTE": 334,
-    "PLT": 143,
+    "PLT": 141,
     "SAMER SEAPORTS TERMINALS": 33,
     "T.I.M.T. - MOLO VI": 20,
     "GOKBORA ADSP ABA 008": 6,
-    "DONELLI MAG.57bis": 3,
+    "DONELLI MAG.57bis": 1,
     "TERMINAL CEREALI - PROMOLOG": 1,
     "DOTAZIONI IMBARCATE IN PFN": 1
    }
@@ -480,15 +453,15 @@
     "length": 193,
     "beam": 26,
     "heading": 324,
-    "cog": 319.3,
-    "sog": 19.9,
+    "cog": 320,
+    "sog": 20.4,
     "status": 0,
     "destination": "ITTRS",
     "eta": "12-24 05:15",
     "source": "station",
-    "lat": 42.94788833333334,
-    "lon": 15.432795,
-    "seen": "2026-12-23T18:44:43Z",
+    "lat": 43.20791833333333,
+    "lon": 15.141493333333333,
+    "seen": "2026-12-23T19:45:31Z",
     "flag": "TR"
    },
    {
@@ -506,7 +479,7 @@
     "source": "station",
     "lat": 45.6536,
     "lon": 13.7693,
-    "seen": "2026-12-23T18:48:25Z",
+    "seen": "2026-12-23T19:39:30Z",
     "flag": "IT"
    },
    {
@@ -580,28 +553,10 @@
     "lon": 13.75427,
     "seen": "2026-12-18T15:17:17Z",
     "flag": "GB"
-   },
-   {
-    "name": "",
-    "mmsi": 205382980,
-    "type": null,
-    "length": null,
-    "beam": null,
-    "heading": 227,
-    "cog": 228,
-    "sog": 8.2,
-    "status": 5,
-    "destination": "",
-    "eta": "",
-    "source": "aisstream",
-    "lat": 45.65176666666667,
-    "lon": 13.751305,
-    "seen": "2026-12-16T19:22:17Z",
-    "flag": "BE"
    }
   ],
-  "skipped_sources": 61,
-  "at": "2026-12-23T18:48+00:00",
+  "skipped_sources": 60,
+  "at": "2026-12-23T19:45+00:00",
   "attribution": "Open Waters AIS (https://openwaters.io/ais/); Open Waters AIS (https://openwaters.io/ais/). aisstream.io",
   "note": "Open Waters AIS, fotografia oraria dell'Adriatico"
  },
@@ -610,13 +565,6 @@
   "note": "Chiave TomTom non configurata"
  },
  "history": [
-  {
-   "ts": "2026-12-16T19:39:50.431713+00:00",
-   "fernetti": 217,
-   "fernetti_red": 196,
-   "preavvisi": 1705,
-   "ships": 14
-  },
   {
    "ts": "2026-12-16T20:40:48.437179+00:00",
    "fernetti": 215,
@@ -1687,6 +1635,13 @@
    "fernetti_red": 262,
    "preavvisi": 1754,
    "ships": 15
+  },
+  {
+   "ts": "2026-12-23T19:45:53.727354+00:00",
+   "fernetti": 291,
+   "fernetti_red": 263,
+   "preavvisi": 1750,
+   "ships": 12
   }
  ],
  "stats": {
