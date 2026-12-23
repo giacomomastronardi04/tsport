@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T08:04:05.106636+00:00",
+ "generated": "2026-12-23T08:55:34.763421+00:00",
  "dials": {
   "accesso": {
    "level": "good",
@@ -8,8 +8,8 @@
   },
   "fernetti": {
    "level": "warning",
-   "value": "240 mezzi fermi",
-   "note": "197 con semaforo rosso; diretti a PLT 163, Samer (Molo VI) 65, TIMT (Molo VI) 12"
+   "value": "255 mezzi fermi",
+   "note": "214 con semaforo rosso; diretti a PLT 180, Samer (Molo VI) 64, TIMT (Molo VI) 11"
   },
   "meteo": {
    "level": "good",
@@ -38,6 +38,19 @@
   }
  },
  "items": [
+  {
+   "id": "689af6773820",
+   "source": "AdriaPorts",
+   "title": "Porto di Capodistria, inaugurata la Banchina 12 da 42,9 milioni",
+   "sub": "La nuova infrastruttura aggiunge 200 metri, una rampa Ro-Ro e due binari ferroviari. Ottenuti 16 milioni dalla Ue",
+   "link": "https://www.adriaports.com/it/shipping/porto-di-capodistria-inaugurata-la-banchina-12-da-429-milioni/",
+   "date": "Wed, 23 Dec 2026 08:36:02 +0000",
+   "kind": "news",
+   "relevant": true,
+   "severity": "bassa",
+   "category": null,
+   "ai": false
+  },
   {
    "id": "e0a719209eb0",
    "source": "AdriaPorts",
@@ -123,19 +136,6 @@
    "sub": "A metà dicembre Alpt (Articolo 17) ha già superato le giornate di lavoro dell’intero 2025 (+6,3%)",
    "link": "https://www.adriaports.com/it/shipping/trieste-e-monfalcone-22-assunzioni-nei-porti/",
    "date": "Mon, 21 Dec 2026 16:11:46 +0000",
-   "kind": "news",
-   "relevant": true,
-   "severity": "bassa",
-   "category": null,
-   "ai": false
-  },
-  {
-   "id": "beac1b34dfd2",
-   "source": "AdriaPorts",
-   "title": "Fiume, progetto da 145 milioni per il nuovo terminal automotive",
-   "sub": "Nel porto croato previsti 50mila metri quadrati di nuovi piazzali e collegamenti ferroviari. Nel 2027 il bando per i finanziamenti europei",
-   "link": "https://www.adriaports.com/it/shipping/fiume-progetto-da-145-milioni-per-il-nuovo-terminal-automotive/",
-   "date": "Mon, 21 Dec 2026 07:47:11 +0000",
    "kind": "news",
    "relevant": true,
    "severity": "bassa",
@@ -417,13 +417,13 @@
    "PLT": "green"
   },
   "fernetti": {
-   "total": 240,
-   "red": 197,
-   "green": 43,
+   "total": 255,
+   "red": 214,
+   "green": 41,
    "by_terminal": {
-    "PLT": 163,
-    "SAMER SEAPORTS TERMINALS": 65,
-    "T.I.M.T. - MOLO VI": 12
+    "PLT": 180,
+    "SAMER SEAPORTS TERMINALS": 64,
+    "T.I.M.T. - MOLO VI": 11
    }
   },
   "preavvisi": {
@@ -463,7 +463,7 @@
     "source": "station",
     "lat": 45.6536,
     "lon": 13.7693,
-    "seen": "2026-12-23T08:01:33Z",
+    "seen": "2026-12-23T08:51:50Z",
     "flag": "IT"
    },
    {
@@ -594,7 +594,7 @@
    }
   ],
   "skipped_sources": 60,
-  "at": "2026-12-23T08:04+00:00",
+  "at": "2026-12-23T08:55+00:00",
   "attribution": "Open Waters AIS (https://openwaters.io/ais/); Open Waters AIS (https://openwaters.io/ais/). aisstream.io",
   "note": "Open Waters AIS, fotografia oraria dell'Adriatico"
  },
@@ -1678,6 +1678,13 @@
    "ts": "2026-12-23T08:04:05.106636+00:00",
    "fernetti": 240,
    "fernetti_red": 197,
+   "preavvisi": 1379,
+   "ships": 15
+  },
+  {
+   "ts": "2026-12-23T08:55:34.763421+00:00",
+   "fernetti": 255,
+   "fernetti_red": 214,
    "preavvisi": 1379,
    "ships": 15
   }
