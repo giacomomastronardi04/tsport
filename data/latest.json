@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T05:49:54.294369+00:00",
+ "generated": "2026-12-24T06:59:25.923207+00:00",
  "dials": {
   "accesso": {
    "level": "good",
@@ -9,7 +9,7 @@
   "fernetti": {
    "level": "warning",
    "value": "245 mezzi fermi",
-   "note": "223 con semaforo rosso; diretti a PLT 155, Samer (Molo VI) 87, TIMT (Molo VI) 3"
+   "note": "224 con semaforo rosso; diretti a PLT 154, Samer (Molo VI) 87, TIMT (Molo VI) 4"
   },
   "meteo": {
    "level": "good",
@@ -33,7 +33,7 @@
   },
   "navi": {
    "level": "info",
-   "value": "11 navi",
+   "value": "12 navi",
    "note": "In porto o in arrivo (Sinfomar); 5 segnali AIS nel Golfo"
   }
  },
@@ -328,6 +328,15 @@
     "to": "Rotterdam"
    },
    {
+    "name": "HAFNIA SEA",
+    "type": "RORO",
+    "agent": "SAMER & CO SHIPPING",
+    "terminal": "SST - SAMER SEAPORT",
+    "berth": "32",
+    "from": "Pendik",
+    "to": "Pendik"
+   },
+   {
     "name": "ASPENDOS SEAWAYS",
     "type": "RORO",
     "agent": "SAMER & CO SHIPPING",
@@ -407,12 +416,12 @@
   },
   "fernetti": {
    "total": 245,
-   "red": 223,
-   "green": 22,
+   "red": 224,
+   "green": 21,
    "by_terminal": {
-    "PLT": 155,
+    "PLT": 154,
     "SAMER SEAPORTS TERMINALS": 87,
-    "T.I.M.T. - MOLO VI": 3
+    "T.I.M.T. - MOLO VI": 4
    }
   },
   "preavvisi": {
@@ -451,7 +460,7 @@
     "source": "station",
     "lat": 45.6536,
     "lon": 13.7693,
-    "seen": "2026-12-24T05:48:15Z",
+    "seen": "2026-12-24T06:47:42Z",
     "flag": "IT"
    },
    {
@@ -527,8 +536,8 @@
     "flag": "GB"
    }
   ],
-  "skipped_sources": 64,
-  "at": "2026-12-24T05:49+00:00",
+  "skipped_sources": 63,
+  "at": "2026-12-24T06:59+00:00",
   "attribution": "Open Waters AIS (https://openwaters.io/ais/); Open Waters AIS (https://openwaters.io/ais/). aisstream.io",
   "note": "Open Waters AIS, fotografia oraria dell'Adriatico"
  },
@@ -537,13 +546,6 @@
   "note": "Chiave TomTom non configurata"
  },
  "history": [
-  {
-   "ts": "2026-12-17T06:55:15.704128+00:00",
-   "fernetti": 210,
-   "fernetti_red": 172,
-   "preavvisi": 1229,
-   "ships": 13
-  },
   {
    "ts": "2026-12-17T07:58:21.247036+00:00",
    "fernetti": 217,
@@ -1614,6 +1616,13 @@
    "fernetti_red": 223,
    "preavvisi": 1130,
    "ships": 11
+  },
+  {
+   "ts": "2026-12-24T06:59:25.923207+00:00",
+   "fernetti": 245,
+   "fernetti_red": 224,
+   "preavvisi": 1130,
+   "ships": 12
   }
  ],
  "stats": {
