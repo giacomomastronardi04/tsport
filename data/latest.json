@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T21:36:09.306366+00:00",
+ "generated": "2026-12-24T22:42:58.065449+00:00",
  "dials": {
   "accesso": {
    "level": "good",
@@ -8,8 +8,8 @@
   },
   "fernetti": {
    "level": "warning",
-   "value": "275 mezzi fermi",
-   "note": "254 con semaforo rosso; diretti a PLT 186, Samer (Molo VI) 84, TIMT (Molo VI) 5"
+   "value": "271 mezzi fermi",
+   "note": "250 con semaforo rosso; diretti a PLT 182, Samer (Molo VI) 84, TIMT (Molo VI) 5"
   },
   "meteo": {
    "level": "good",
@@ -415,11 +415,11 @@
    "PLT": "green"
   },
   "fernetti": {
-   "total": 275,
-   "red": 254,
+   "total": 271,
+   "red": 250,
    "green": 21,
    "by_terminal": {
-    "PLT": 186,
+    "PLT": 182,
     "SAMER SEAPORTS TERMINALS": 84,
     "T.I.M.T. - MOLO VI": 5
    }
@@ -461,7 +461,7 @@
     "source": "station",
     "lat": 45.6536,
     "lon": 13.7693,
-    "seen": "2026-12-24T21:24:43Z",
+    "seen": "2026-12-24T22:38:53Z",
     "flag": "IT"
    },
    {
@@ -538,7 +538,7 @@
    }
   ],
   "skipped_sources": 56,
-  "at": "2026-12-24T21:36+00:00",
+  "at": "2026-12-24T22:42+00:00",
   "attribution": "Open Waters AIS (https://openwaters.io/ais/); Open Waters AIS (https://openwaters.io/ais/). aisstream.io",
   "note": "Open Waters AIS, fotografia oraria dell'Adriatico"
  },
@@ -547,20 +547,6 @@
   "note": "Chiave TomTom non configurata"
  },
  "history": [
-  {
-   "ts": "2026-12-17T21:38:17.534838+00:00",
-   "fernetti": 213,
-   "fernetti_red": 191,
-   "preavvisi": 1714,
-   "ships": 14
-  },
-  {
-   "ts": "2026-12-17T22:35:57.695191+00:00",
-   "fernetti": 212,
-   "fernetti_red": 191,
-   "preavvisi": 1724,
-   "ships": 13
-  },
   {
    "ts": "2026-12-17T23:32:18.260970+00:00",
    "fernetti": 212,
@@ -1629,6 +1615,13 @@
    "ts": "2026-12-24T21:36:09.306366+00:00",
    "fernetti": 275,
    "fernetti_red": 254,
+   "preavvisi": 1163,
+   "ships": 12
+  },
+  {
+   "ts": "2026-12-24T22:42:58.065449+00:00",
+   "fernetti": 271,
+   "fernetti_red": 250,
    "preavvisi": 1163,
    "ships": 12
   }
