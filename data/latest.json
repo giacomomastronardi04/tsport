@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T08:57:39.055542+00:00",
+ "generated": "2026-12-24T09:51:32.193064+00:00",
  "dials": {
   "accesso": {
    "level": "good",
@@ -8,8 +8,8 @@
   },
   "fernetti": {
    "level": "warning",
-   "value": "262 mezzi fermi",
-   "note": "246 con semaforo rosso; diretti a PLT 163, Samer (Molo VI) 94, TIMT (Molo VI) 5"
+   "value": "265 mezzi fermi",
+   "note": "236 con semaforo rosso; diretti a PLT 162, Samer (Molo VI) 98, TIMT (Molo VI) 5"
   },
   "meteo": {
    "level": "good",
@@ -301,15 +301,6 @@
  "sinfomar": {
   "ships": [
    {
-    "name": "AMIRA LOULIA",
-    "type": "GENERAL CARGO",
-    "agent": "DE PALO",
-    "terminal": "ADRIATERMINAL",
-    "berth": "14",
-    "from": "Piraeus",
-    "to": "Rotterdam"
-   },
-   {
     "name": "ASLIHAN",
     "type": "GENERAL CARGO",
     "agent": "A.M.R.",
@@ -325,6 +316,15 @@
     "terminal": "ADRIATERMINAL",
     "berth": "12",
     "from": "Gebze",
+    "to": "Rotterdam"
+   },
+   {
+    "name": "AMIRA LOULIA",
+    "type": "GENERAL CARGO",
+    "agent": "DE PALO",
+    "terminal": "ADRIATERMINAL",
+    "berth": "14",
+    "from": "Piraeus",
     "to": "Rotterdam"
    },
    {
@@ -424,29 +424,29 @@
    "PLT": "green"
   },
   "fernetti": {
-   "total": 262,
-   "red": 246,
-   "green": 16,
+   "total": 265,
+   "red": 236,
+   "green": 29,
    "by_terminal": {
-    "PLT": 163,
-    "SAMER SEAPORTS TERMINALS": 94,
+    "PLT": 162,
+    "SAMER SEAPORTS TERMINALS": 98,
     "T.I.M.T. - MOLO VI": 5
    }
   },
   "preavvisi": {
-   "total": 1185,
+   "total": 1193,
    "states": {
-    "PREAVVISO DOGANALE DA FARE": 1014,
-    "ACCETTATO DALLA DOGANA": 171
+    "PREAVVISO DOGANALE DA FARE": 1021,
+    "ACCETTATO DALLA DOGANA": 172
    },
    "by_terminal": {
-    "TRIESTE MARINE TERMINAL": 800,
-    "AREA DI FREEESTE": 171,
-    "PLT": 143,
-    "SAMER SEAPORTS TERMINALS": 37,
-    "T.I.M.T. - MOLO VI": 24,
+    "TRIESTE MARINE TERMINAL": 818,
+    "AREA DI FREEESTE": 172,
+    "PLT": 150,
+    "SAMER SEAPORTS TERMINALS": 34,
+    "T.I.M.T. - MOLO VI": 10,
     "GOKBORA ADSP ABA 008": 6,
-    "DONELLI MAG.57bis": 2,
+    "DONELLI MAG.57bis": 1,
     "TERMINAL CEREALI - PROMOLOG": 1,
     "DOTAZIONI IMBARCATE IN PFN": 1
    }
@@ -527,8 +527,8 @@
     "flag": "GB"
    }
   ],
-  "skipped_sources": 64,
-  "at": "2026-12-24T08:57+00:00",
+  "skipped_sources": 63,
+  "at": "2026-12-24T09:51+00:00",
   "attribution": "Open Waters AIS (https://openwaters.io/ais/); Open Waters AIS (https://openwaters.io/ais/). aisstream.io",
   "note": "Open Waters AIS, fotografia oraria dell'Adriatico"
  },
@@ -537,13 +537,6 @@
   "note": "Chiave TomTom non configurata"
  },
  "history": [
-  {
-   "ts": "2026-12-17T09:48:13.735104+00:00",
-   "fernetti": 219,
-   "fernetti_red": 182,
-   "preavvisi": 1352,
-   "ships": 15
-  },
   {
    "ts": "2026-12-17T10:43:15.246202+00:00",
    "fernetti": 219,
@@ -1613,6 +1606,13 @@
    "fernetti": 262,
    "fernetti_red": 246,
    "preavvisi": 1185,
+   "ships": 13
+  },
+  {
+   "ts": "2026-12-24T09:51:32.193064+00:00",
+   "fernetti": 265,
+   "fernetti_red": 236,
+   "preavvisi": 1193,
    "ships": 13
   }
  ],
