@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T09:51:32.193064+00:00",
+ "generated": "2026-12-24T11:45:45.790017+00:00",
  "dials": {
   "accesso": {
    "level": "good",
@@ -8,8 +8,8 @@
   },
   "fernetti": {
    "level": "warning",
-   "value": "265 mezzi fermi",
-   "note": "236 con semaforo rosso; diretti a PLT 162, Samer (Molo VI) 98, TIMT (Molo VI) 5"
+   "value": "262 mezzi fermi",
+   "note": "235 con semaforo rosso; diretti a PLT 166, Samer (Molo VI) 91, TIMT (Molo VI) 5"
   },
   "meteo": {
    "level": "good",
@@ -33,11 +33,37 @@
   },
   "navi": {
    "level": "info",
-   "value": "13 navi",
-   "note": "In porto o in arrivo (Sinfomar); 4 segnali AIS nel Golfo"
+   "value": "15 navi",
+   "note": "In porto o in arrivo (Sinfomar); 6 segnali AIS nel Golfo"
   }
  },
  "items": [
+  {
+   "id": "5c6e77f39664",
+   "source": "AdriaPorts",
+   "title": "Porto di Trieste, lavori RFI a Campo Marzio e al futuro Varco 5",
+   "sub": "Dal 28 al 30 dicembre stop alla circolazione ferroviaria fino a Bivio d’Aurisina",
+   "link": "https://www.adriaports.com/it/ferrovie/porto-di-trieste-lavori-rfi-a-campo-marzio-e-al-futuro-varco-5/",
+   "date": "Thu, 24 Dec 2026 10:12:23 +0000",
+   "kind": "news",
+   "relevant": true,
+   "severity": "bassa",
+   "category": null,
+   "ai": false
+  },
+  {
+   "id": "25d43ad27a73",
+   "source": "AdriaPorts",
+   "title": "Mezzi pesanti, nel 2027 previsti 81 giorni di divieto",
+   "sub": "Il Ministero introduce due giornate di stop in più rispetto al '26. Più restrizioni in autunno, nuove regole per merci pericolose",
+   "link": "https://www.adriaports.com/it/logistica/mezzi-pesanti-nel-2027-previsti-81-giorni-di-divieto/",
+   "date": "Thu, 24 Dec 2026 09:59:22 +0000",
+   "kind": "news",
+   "relevant": true,
+   "severity": "bassa",
+   "category": null,
+   "ai": false
+  },
   {
    "id": "0ddb06c4c1a1",
    "source": "AdriaPorts",
@@ -123,32 +149,6 @@
    "sub": "Accordo con ÖBB Rail Cargo Group per l’utilizzo dell’autostrada viaggiante nei collegamenti tra Germania e Italia",
    "link": "https://www.adriaports.com/it/logistica/amazon-sceglie-il-trasporto-ferroviario-sul-brennero/",
    "date": "Mon, 21 Dec 2026 23:19:57 +0000",
-   "kind": "news",
-   "relevant": true,
-   "severity": "bassa",
-   "category": null,
-   "ai": false
-  },
-  {
-   "id": "8b530b7cba3e",
-   "source": "AdriaPorts",
-   "title": "Verona, 125 milioni per il potenziamento di Quadrante Europa",
-   "sub": "Il progetto complessivo vale 293 milioni di euro e prevede un aumento del 50% della capacità ferroviaria dell’interporto",
-   "link": "https://www.adriaports.com/it/logistica/verona-125-milioni-per-il-potenziamento-di-quadrante-europa/",
-   "date": "Mon, 21 Dec 2026 23:09:04 +0000",
-   "kind": "news",
-   "relevant": true,
-   "severity": "bassa",
-   "category": null,
-   "ai": false
-  },
-  {
-   "id": "c4c19024106c",
-   "source": "AdriaPorts",
-   "title": "MSC Crociere firma con Meyer Werft per 4 navi classe New Frontier",
-   "sub": "Opzione per altre due unità e consegne dal 2030 al 2033. Le uniutà da 177mila tonnellate di stazza lorda avranno propulsione a Gnl e batterie",
-   "link": "https://www.adriaports.com/it/cantieri/msc-crociere-firma-con-meyer-werft-per-4-navi-classe-new-frontier/",
-   "date": "Mon, 21 Dec 2026 17:41:39 +0000",
    "kind": "news",
    "relevant": true,
    "severity": "bassa",
@@ -319,6 +319,24 @@
     "to": "Rotterdam"
    },
    {
+    "name": "ARK FUTURA",
+    "type": "RORO",
+    "agent": "SAMER & CO SHIPPING",
+    "terminal": "SST - SAMER SEAPORT",
+    "berth": "31A",
+    "from": "Dumyat",
+    "to": "Dumyat"
+   },
+   {
+    "name": "CONTSHIP LUV",
+    "type": "FULL CONTAINER",
+    "agent": "MARTINOLI",
+    "terminal": "SCALO LEGNAMI - PLT",
+    "berth": "",
+    "from": "Rijeka",
+    "to": "Ravenna"
+   },
+   {
     "name": "AMIRA LOULIA",
     "type": "GENERAL CARGO",
     "agent": "DE PALO",
@@ -346,6 +364,15 @@
     "to": "Mersin"
    },
    {
+    "name": "STORIONE",
+    "type": "TUG",
+    "agent": "ABSIRTOSPED",
+    "terminal": "P.I.-CANALE NAVIGABILE",
+    "berth": "",
+    "from": "Porto Levante",
+    "to": "Venezia"
+   },
+   {
     "name": "ELIAS TSAKOS",
     "type": "TANKER",
     "agent": "ABSIRTOSPED",
@@ -362,15 +389,6 @@
     "berth": "SIOT",
     "from": "Ceyhan",
     "to": "Augusta"
-   },
-   {
-    "name": "GHIBLI",
-    "type": "TANKER",
-    "agent": "ABSIRTOSPED",
-    "terminal": "SIOT",
-    "berth": "SIOT 1",
-    "from": "Marsa Brega",
-    "to": "Malta (Valletta)"
    },
    {
     "name": "LIBERA",
@@ -424,36 +442,73 @@
    "PLT": "green"
   },
   "fernetti": {
-   "total": 265,
-   "red": 236,
-   "green": 29,
+   "total": 262,
+   "red": 235,
+   "green": 27,
    "by_terminal": {
-    "PLT": 162,
-    "SAMER SEAPORTS TERMINALS": 98,
+    "PLT": 166,
+    "SAMER SEAPORTS TERMINALS": 91,
     "T.I.M.T. - MOLO VI": 5
    }
   },
   "preavvisi": {
-   "total": 1193,
+   "total": 1256,
    "states": {
-    "PREAVVISO DOGANALE DA FARE": 1021,
-    "ACCETTATO DALLA DOGANA": 172
+    "PREAVVISO DOGANALE DA FARE": 1083,
+    "ACCETTATO DALLA DOGANA": 173
    },
    "by_terminal": {
-    "TRIESTE MARINE TERMINAL": 818,
-    "AREA DI FREEESTE": 172,
-    "PLT": 150,
-    "SAMER SEAPORTS TERMINALS": 34,
-    "T.I.M.T. - MOLO VI": 10,
-    "GOKBORA ADSP ABA 008": 6,
+    "TRIESTE MARINE TERMINAL": 858,
+    "AREA DI FREEESTE": 173,
+    "PLT": 165,
+    "SAMER SEAPORTS TERMINALS": 37,
+    "GOKBORA ADSP ABA 008": 9,
+    "T.I.M.T. - MOLO VI": 8,
+    "DOTAZIONI IMBARCATE IN PFN": 2,
+    "KORMAN MAG. 55": 2,
     "DONELLI MAG.57bis": 1,
-    "TERMINAL CEREALI - PROMOLOG": 1,
-    "DOTAZIONI IMBARCATE IN PFN": 1
+    "TERMINAL CEREALI - PROMOLOG": 1
    }
   }
  },
  "ais": {
   "ships": [
+   {
+    "name": "ULUSOY-14",
+    "mmsi": 271043164,
+    "type": 71,
+    "length": 208,
+    "beam": 26,
+    "heading": 137,
+    "cog": 139.1,
+    "sog": 16,
+    "status": 0,
+    "destination": "ITTRS-TRCES",
+    "eta": "12-26 10:00",
+    "source": "station",
+    "lat": 42.917135,
+    "lon": 15.380315,
+    "seen": "2026-12-24T11:33:52Z",
+    "flag": "TR"
+   },
+   {
+    "name": "10^ MRSC TRIESTE",
+    "mmsi": 992476137,
+    "type": 1,
+    "length": null,
+    "beam": null,
+    "heading": null,
+    "cog": null,
+    "sog": null,
+    "status": null,
+    "destination": "",
+    "eta": "",
+    "source": "station",
+    "lat": 45.6536,
+    "lon": 13.7693,
+    "seen": "2026-12-24T11:44:37Z",
+    "flag": "IT"
+   },
    {
     "name": "BINA II",
     "mmsi": 247393520,
@@ -527,8 +582,8 @@
     "flag": "GB"
    }
   ],
-  "skipped_sources": 63,
-  "at": "2026-12-24T09:51+00:00",
+  "skipped_sources": 62,
+  "at": "2026-12-24T11:45+00:00",
   "attribution": "Open Waters AIS (https://openwaters.io/ais/); Open Waters AIS (https://openwaters.io/ais/). aisstream.io",
   "note": "Open Waters AIS, fotografia oraria dell'Adriatico"
  },
@@ -537,20 +592,6 @@
   "note": "Chiave TomTom non configurata"
  },
  "history": [
-  {
-   "ts": "2026-12-17T10:43:15.246202+00:00",
-   "fernetti": 219,
-   "fernetti_red": 187,
-   "preavvisi": 1417,
-   "ships": 15
-  },
-  {
-   "ts": "2026-12-17T11:38:36.909556+00:00",
-   "fernetti": 227,
-   "fernetti_red": 190,
-   "preavvisi": 1416,
-   "ships": 15
-  },
   {
    "ts": "2026-12-17T12:49:22.619857+00:00",
    "fernetti": 221,
@@ -1614,6 +1655,13 @@
    "fernetti_red": 236,
    "preavvisi": 1193,
    "ships": 13
+  },
+  {
+   "ts": "2026-12-24T11:45:45.790017+00:00",
+   "fernetti": 262,
+   "fernetti_red": 235,
+   "preavvisi": 1256,
+   "ships": 15
   }
  ],
  "stats": {
