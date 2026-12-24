@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T04:52:49.148496+00:00",
+ "generated": "2026-12-24T05:49:54.294369+00:00",
  "dials": {
   "accesso": {
    "level": "good",
@@ -451,7 +451,7 @@
     "source": "station",
     "lat": 45.6536,
     "lon": 13.7693,
-    "seen": "2026-12-24T04:48:51Z",
+    "seen": "2026-12-24T05:48:15Z",
     "flag": "IT"
    },
    {
@@ -528,7 +528,7 @@
    }
   ],
   "skipped_sources": 64,
-  "at": "2026-12-24T04:52+00:00",
+  "at": "2026-12-24T05:49+00:00",
   "attribution": "Open Waters AIS (https://openwaters.io/ais/); Open Waters AIS (https://openwaters.io/ais/). aisstream.io",
   "note": "Open Waters AIS, fotografia oraria dell'Adriatico"
  },
@@ -537,13 +537,6 @@
   "note": "Chiave TomTom non configurata"
  },
  "history": [
-  {
-   "ts": "2026-12-17T05:43:38.096151+00:00",
-   "fernetti": 207,
-   "fernetti_red": 169,
-   "preavvisi": 1231,
-   "ships": 13
-  },
   {
    "ts": "2026-12-17T06:55:15.704128+00:00",
    "fernetti": 210,
@@ -1610,6 +1603,13 @@
   },
   {
    "ts": "2026-12-24T04:52:49.148496+00:00",
+   "fernetti": 245,
+   "fernetti_red": 223,
+   "preavvisi": 1130,
+   "ships": 11
+  },
+  {
+   "ts": "2026-12-24T05:49:54.294369+00:00",
    "fernetti": 245,
    "fernetti_red": 223,
    "preavvisi": 1130,
