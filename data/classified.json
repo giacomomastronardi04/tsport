@@ -1192,5 +1192,29 @@
 "severity": "bassa",
 "category": null,
 "ai": false
+},
+"f824bdb1b9bf": {
+"relevant": false
+},
+"225608f3a3b3": {
+"relevant": false
+},
+"89de4b4436e7": {
+"relevant": false
+},
+"a8ccc1e99eff": {
+"relevant": false
+},
+"c42850a3c414": {
+"relevant": false
+},
+"fee8c11b58d3": {
+"relevant": false
+},
+"17fb04d5a30a": {
+"relevant": true,
+"severity": "bassa",
+"category": null,
+"ai": false
 }
 }

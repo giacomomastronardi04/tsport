@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T12:53:29.597191+00:00",
+ "generated": "2026-12-24T13:58:15.280083+00:00",
  "dials": {
   "accesso": {
    "level": "good",
@@ -8,8 +8,8 @@
   },
   "fernetti": {
    "level": "warning",
-   "value": "287 mezzi fermi",
-   "note": "264 con semaforo rosso; diretti a PLT 189, Samer (Molo VI) 91, TIMT (Molo VI) 7"
+   "value": "289 mezzi fermi",
+   "note": "263 con semaforo rosso; diretti a PLT 193, Samer (Molo VI) 91, TIMT (Molo VI) 5"
   },
   "meteo": {
    "level": "good",
@@ -33,8 +33,8 @@
   },
   "navi": {
    "level": "info",
-   "value": "15 navi",
-   "note": "In porto o in arrivo (Sinfomar); 6 segnali AIS nel Golfo"
+   "value": "14 navi",
+   "note": "In porto o in arrivo (Sinfomar); 5 segnali AIS nel Golfo"
   }
  },
  "items": [
@@ -156,12 +156,12 @@
    "ai": false
   },
   {
-   "id": "b8306f5eedd7",
+   "id": "17fb04d5a30a",
    "source": "Shipping Italy",
-   "title": "Sosta imprevista in California per la bulk carrier V Uno di Visentini",
+   "title": "Al porto di Ancona in gara le banchine per traghetti e crociere",
    "sub": "",
-   "link": "https://www.shippingitaly.it/2026/12/22/sosta-imprevista-in-california-per-la-bulk-carrier-v-uno-di-visentini/",
-   "date": "Tue, 22 Dec 2026 08:00:32 +0000",
+   "link": "https://www.shippingitaly.it/2026/12/23/al-porto-di-ancona-in-gara-le-banchine-per-traghetti-e-crociere/",
+   "date": "Wed, 23 Dec 2026 14:30:22 +0000",
    "kind": "news",
    "relevant": true,
    "severity": "bassa",
@@ -319,15 +319,6 @@
     "to": "Rotterdam"
    },
    {
-    "name": "ARK FUTURA",
-    "type": "RORO",
-    "agent": "SAMER & CO SHIPPING",
-    "terminal": "SST - SAMER SEAPORT",
-    "berth": "31A",
-    "from": "Dumyat",
-    "to": "Dumyat"
-   },
-   {
     "name": "CONTSHIP LUV",
     "type": "FULL CONTAINER",
     "agent": "MARTINOLI",
@@ -335,6 +326,15 @@
     "berth": "",
     "from": "Rijeka",
     "to": "Ravenna"
+   },
+   {
+    "name": "ARK FUTURA",
+    "type": "RORO",
+    "agent": "SAMER & CO SHIPPING",
+    "terminal": "SST - SAMER SEAPORT",
+    "berth": "31A",
+    "from": "Dumyat",
+    "to": "Dumyat"
    },
    {
     "name": "AMIRA LOULIA",
@@ -409,15 +409,6 @@
     "to": "Pula"
    },
    {
-    "name": "CIELO",
-    "type": "GENERAL CARGO",
-    "agent": "GFC SHIPPING",
-    "terminal": "P.I.-CANALE NAVIGABILE",
-    "berth": "91A",
-    "from": "Mersin",
-    "to": "Mersin"
-   },
-   {
     "name": "RIZE",
     "type": "GENERAL CARGO",
     "agent": "A.M.R.",
@@ -442,26 +433,26 @@
    "PLT": "green"
   },
   "fernetti": {
-   "total": 287,
-   "red": 264,
-   "green": 23,
+   "total": 289,
+   "red": 263,
+   "green": 26,
    "by_terminal": {
-    "PLT": 189,
+    "PLT": 193,
     "SAMER SEAPORTS TERMINALS": 91,
-    "T.I.M.T. - MOLO VI": 7
+    "T.I.M.T. - MOLO VI": 5
    }
   },
   "preavvisi": {
-   "total": 1245,
+   "total": 1221,
    "states": {
-    "PREAVVISO DOGANALE DA FARE": 1072,
+    "PREAVVISO DOGANALE DA FARE": 1048,
     "ACCETTATO DALLA DOGANA": 173
    },
    "by_terminal": {
-    "TRIESTE MARINE TERMINAL": 864,
+    "TRIESTE MARINE TERMINAL": 865,
     "AREA DI FREEESTE": 173,
-    "PLT": 151,
-    "SAMER SEAPORTS TERMINALS": 37,
+    "PLT": 132,
+    "SAMER SEAPORTS TERMINALS": 31,
     "GOKBORA ADSP ABA 008": 9,
     "T.I.M.T. - MOLO VI": 6,
     "KORMAN MAG. 55": 2,
@@ -473,24 +464,6 @@
  },
  "ais": {
   "ships": [
-   {
-    "name": "ULUSOY-14",
-    "mmsi": 271043164,
-    "type": 71,
-    "length": 208,
-    "beam": 26,
-    "heading": 141,
-    "cog": 142.1,
-    "sog": 15.2,
-    "status": 0,
-    "destination": "ITTRS-TRCES",
-    "eta": "12-26 10:00",
-    "source": "station",
-    "lat": 42.728786666666664,
-    "lon": 15.593796666666666,
-    "seen": "2026-12-24T12:30:16Z",
-    "flag": "TR"
-   },
    {
     "name": "10^ MRSC TRIESTE",
     "mmsi": 992476137,
@@ -506,7 +479,7 @@
     "source": "station",
     "lat": 45.6536,
     "lon": 13.7693,
-    "seen": "2026-12-24T12:44:03Z",
+    "seen": "2026-12-24T13:57:01Z",
     "flag": "IT"
    },
    {
@@ -582,8 +555,8 @@
     "flag": "GB"
    }
   ],
-  "skipped_sources": 61,
-  "at": "2026-12-24T12:53+00:00",
+  "skipped_sources": 60,
+  "at": "2026-12-24T13:58+00:00",
   "attribution": "Open Waters AIS (https://openwaters.io/ais/); Open Waters AIS (https://openwaters.io/ais/). aisstream.io",
   "note": "Open Waters AIS, fotografia oraria dell'Adriatico"
  },
@@ -1662,6 +1635,13 @@
    "fernetti_red": 264,
    "preavvisi": 1245,
    "ships": 15
+  },
+  {
+   "ts": "2026-12-24T13:58:15.280083+00:00",
+   "fernetti": 289,
+   "fernetti_red": 263,
+   "preavvisi": 1221,
+   "ships": 14
   }
  ],
  "stats": {
