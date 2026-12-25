@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T19:41:43.695901+00:00",
+ "generated": "2026-12-25T20:37:28.195305+00:00",
  "dials": {
   "accesso": {
    "level": "good",
@@ -8,8 +8,8 @@
   },
   "fernetti": {
    "level": "warning",
-   "value": "232 mezzi fermi",
-   "note": "194 con semaforo rosso; diretti a PLT 156, Samer (Molo VI) 71, TIMT (Molo VI) 5"
+   "value": "230 mezzi fermi",
+   "note": "194 con semaforo rosso; diretti a PLT 156, Samer (Molo VI) 69, TIMT (Molo VI) 5"
   },
   "meteo": {
    "level": "warning",
@@ -34,7 +34,7 @@
   "navi": {
    "level": "info",
    "value": "10 navi",
-   "note": "In porto o in arrivo (Sinfomar); 3 segnali AIS nel Golfo"
+   "note": "In porto o in arrivo (Sinfomar); 4 segnali AIS nel Golfo"
   }
  },
  "items": [
@@ -410,12 +410,12 @@
    "PLT": "green"
   },
   "fernetti": {
-   "total": 232,
+   "total": 230,
    "red": 194,
-   "green": 38,
+   "green": 36,
    "by_terminal": {
     "PLT": 156,
-    "SAMER SEAPORTS TERMINALS": 71,
+    "SAMER SEAPORTS TERMINALS": 69,
     "T.I.M.T. - MOLO VI": 5
    }
   },
@@ -441,6 +441,24 @@
  },
  "ais": {
   "ships": [
+   {
+    "name": "ULUSOY-16",
+    "mmsi": 271050376,
+    "type": 70,
+    "length": 209,
+    "beam": 26,
+    "heading": 319,
+    "cog": 315.7,
+    "sog": 16.1,
+    "status": 0,
+    "destination": "ITTRS",
+    "eta": "12-26 11:45",
+    "source": "station",
+    "lat": 42.733200000000004,
+    "lon": 15.63395,
+    "seen": "2026-12-25T20:32:01Z",
+    "flag": "TR"
+   },
    {
     "name": "BINA II",
     "mmsi": 247393520,
@@ -496,8 +514,8 @@
     "flag": "AT"
    }
   ],
-  "skipped_sources": 57,
-  "at": "2026-12-25T19:41+00:00",
+  "skipped_sources": 56,
+  "at": "2026-12-25T20:37+00:00",
   "attribution": "Open Waters AIS (https://openwaters.io/ais/); Open Waters AIS (https://openwaters.io/ais/). aisstream.io",
   "note": "Open Waters AIS, fotografia oraria dell'Adriatico"
  },
@@ -506,20 +524,6 @@
   "note": "Chiave TomTom non configurata"
  },
  "history": [
-  {
-   "ts": "2026-12-18T19:43:35.044698+00:00",
-   "fernetti": 229,
-   "fernetti_red": 209,
-   "preavvisi": 2224,
-   "ships": 12
-  },
-  {
-   "ts": "2026-12-18T20:34:20.221935+00:00",
-   "fernetti": 228,
-   "fernetti_red": 209,
-   "preavvisi": 2281,
-   "ships": 11
-  },
   {
    "ts": "2026-12-18T21:34:47.789472+00:00",
    "fernetti": 229,
@@ -1573,6 +1577,13 @@
   {
    "ts": "2026-12-25T19:41:43.695901+00:00",
    "fernetti": 232,
+   "fernetti_red": 194,
+   "preavvisi": 1144,
+   "ships": 10
+  },
+  {
+   "ts": "2026-12-25T20:37:28.195305+00:00",
+   "fernetti": 230,
    "fernetti_red": 194,
    "preavvisi": 1144,
    "ships": 10
