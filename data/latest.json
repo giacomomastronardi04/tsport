@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-25T17:37:25.824353+00:00",
+ "generated": "2026-12-25T18:45:08.435530+00:00",
  "dials": {
   "accesso": {
-   "level": "critical",
-   "value": "Limitato",
-   "note": "Semafori Sinfomar: Porto (AdSP) verde, Punto Franco Nuovo rosso, PLT verde"
+   "level": "good",
+   "value": "Aperto",
+   "note": "Semafori Sinfomar: Porto (AdSP) verde, Punto Franco Nuovo verde, PLT verde"
   },
   "fernetti": {
    "level": "warning",
-   "value": "243 mezzi fermi",
-   "note": "235 con semaforo rosso; diretti a PLT 156, Samer (Molo VI) 82, TIMT (Molo VI) 5"
+   "value": "236 mezzi fermi",
+   "note": "203 con semaforo rosso; diretti a PLT 156, Samer (Molo VI) 75, TIMT (Molo VI) 5"
   },
   "meteo": {
    "level": "warning",
@@ -34,7 +34,7 @@
   "navi": {
    "level": "info",
    "value": "10 navi",
-   "note": "In porto o in arrivo (Sinfomar); 4 segnali AIS nel Golfo"
+   "note": "In porto o in arrivo (Sinfomar); 5 segnali AIS nel Golfo"
   }
  },
  "items": [
@@ -332,13 +332,13 @@
     "to": "Rotterdam"
    },
    {
-    "name": "PAQIZE",
-    "type": "RORO",
-    "agent": "SAMER & CO SHIPPING",
-    "terminal": "SST - SAMER SEAPORT",
-    "berth": "32",
-    "from": "Pendik",
-    "to": "Pendik"
+    "name": "SOHO SQUARE",
+    "type": "TANKER",
+    "agent": "GFC SHIPPING",
+    "terminal": "SIOT",
+    "berth": "SIOT",
+    "from": "Sidi Kerir Terminal",
+    "to": "Piraeus"
    },
    {
     "name": "ARTEMIS",
@@ -406,16 +406,16 @@
   ],
   "lights": {
    "Porto (AdSP)": "green",
-   "Punto Franco Nuovo": "red",
+   "Punto Franco Nuovo": "green",
    "PLT": "green"
   },
   "fernetti": {
-   "total": 243,
-   "red": 235,
-   "green": 8,
+   "total": 236,
+   "red": 203,
+   "green": 33,
    "by_terminal": {
     "PLT": 156,
-    "SAMER SEAPORTS TERMINALS": 82,
+    "SAMER SEAPORTS TERMINALS": 75,
     "T.I.M.T. - MOLO VI": 5
    }
   },
@@ -447,17 +447,35 @@
     "type": 71,
     "length": 238,
     "beam": 34,
-    "heading": 330,
-    "cog": 319.3,
-    "sog": 12.4,
+    "heading": 325,
+    "cog": 320.5,
+    "sog": 17.7,
     "status": 0,
     "destination": "ITTRS",
     "eta": "12-26 05:30",
     "source": "station",
-    "lat": 43.000505,
-    "lon": 15.400993333333334,
-    "seen": "2026-12-25T17:36:51Z",
+    "lat": 43.16340666666667,
+    "lon": 15.21823,
+    "seen": "2026-12-25T18:40:42Z",
     "flag": "TR"
+   },
+   {
+    "name": "10^ MRSC TRIESTE",
+    "mmsi": 992476137,
+    "type": 1,
+    "length": null,
+    "beam": null,
+    "heading": null,
+    "cog": null,
+    "sog": null,
+    "status": null,
+    "destination": "",
+    "eta": "",
+    "source": "station",
+    "lat": 45.6536,
+    "lon": 13.7693,
+    "seen": "2026-12-25T18:40:33Z",
+    "flag": "IT"
    },
    {
     "name": "BINA II",
@@ -514,8 +532,8 @@
     "flag": "AT"
    }
   ],
-  "skipped_sources": 56,
-  "at": "2026-12-25T17:37+00:00",
+  "skipped_sources": 55,
+  "at": "2026-12-25T18:45+00:00",
   "attribution": "Open Waters AIS (https://openwaters.io/ais/); Open Waters AIS (https://openwaters.io/ais/). aisstream.io",
   "note": "Open Waters AIS, fotografia oraria dell'Adriatico"
  },
@@ -524,13 +542,6 @@
   "note": "Chiave TomTom non configurata"
  },
  "history": [
-  {
-   "ts": "2026-12-18T18:45:03.821310+00:00",
-   "fernetti": 231,
-   "fernetti_red": 210,
-   "preavvisi": 2097,
-   "ships": 13
-  },
   {
    "ts": "2026-12-18T19:43:35.044698+00:00",
    "fernetti": 229,
@@ -1585,6 +1596,13 @@
    "ts": "2026-12-25T17:37:25.824353+00:00",
    "fernetti": 243,
    "fernetti_red": 235,
+   "preavvisi": 1144,
+   "ships": 10
+  },
+  {
+   "ts": "2026-12-25T18:45:08.435530+00:00",
+   "fernetti": 236,
+   "fernetti_red": 203,
    "preavvisi": 1144,
    "ships": 10
   }
