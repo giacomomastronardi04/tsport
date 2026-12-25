@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-25T12:49:42.056076+00:00",
+ "generated": "2026-12-25T13:52:50.470783+00:00",
  "dials": {
   "accesso": {
-   "level": "good",
-   "value": "Aperto",
-   "note": "Semafori Sinfomar: Porto (AdSP) verde, Punto Franco Nuovo verde, PLT verde"
+   "level": "critical",
+   "value": "Limitato",
+   "note": "Semafori Sinfomar: Porto (AdSP) verde, Punto Franco Nuovo rosso, PLT verde"
   },
   "fernetti": {
    "level": "warning",
-   "value": "264 mezzi fermi",
-   "note": "208 con semaforo rosso; diretti a PLT 157, Samer (Molo VI) 102, TIMT (Molo VI) 5"
+   "value": "249 mezzi fermi",
+   "note": "238 con semaforo rosso; diretti a PLT 157, Samer (Molo VI) 87, TIMT (Molo VI) 5"
   },
   "meteo": {
    "level": "warning",
@@ -156,12 +156,25 @@
    "ai": false
   },
   {
-   "id": "17fb04d5a30a",
+   "id": "3e6d7796c601",
    "source": "Shipping Italy",
-   "title": "Al porto di Ancona in gara le banchine per traghetti e crociere",
+   "title": "Novità per due linee di Msc e One fra Far East e Mediterraneo",
    "sub": "",
-   "link": "https://www.shippingitaly.it/2026/12/23/al-porto-di-ancona-in-gara-le-banchine-per-traghetti-e-crociere/",
-   "date": "Wed, 23 Dec 2026 14:30:22 +0000",
+   "link": "https://www.shippingitaly.it/2026/12/25/novita-per-due-linee-di-msc-e-one-fra-far-east-e-mediterraneo/",
+   "date": "Thu, 24 Dec 2026 23:27:29 +0000",
+   "kind": "news",
+   "relevant": true,
+   "severity": "bassa",
+   "category": null,
+   "ai": false
+  },
+  {
+   "id": "71de451f083a",
+   "source": "Shipping Italy",
+   "title": "Nel 2026 ordinate navi container per 5,37 milioni di Teu, il massimo almeno dal 2000",
+   "sub": "",
+   "link": "https://www.shippingitaly.it/2026/12/24/nel-2026-ordinate-navi-container-per-537-milioni-di-teu-il-massimo-almeno-dal-2000/",
+   "date": "Thu, 24 Dec 2026 09:00:07 +0000",
    "kind": "news",
    "relevant": true,
    "severity": "bassa",
@@ -393,16 +406,16 @@
   ],
   "lights": {
    "Porto (AdSP)": "green",
-   "Punto Franco Nuovo": "green",
+   "Punto Franco Nuovo": "red",
    "PLT": "green"
   },
   "fernetti": {
-   "total": 264,
-   "red": 208,
-   "green": 56,
+   "total": 249,
+   "red": 238,
+   "green": 11,
    "by_terminal": {
     "PLT": 157,
-    "SAMER SEAPORTS TERMINALS": 102,
+    "SAMER SEAPORTS TERMINALS": 87,
     "T.I.M.T. - MOLO VI": 5
    }
   },
@@ -502,7 +515,7 @@
    }
   ],
   "skipped_sources": 56,
-  "at": "2026-12-25T12:49+00:00",
+  "at": "2026-12-25T13:52+00:00",
   "attribution": "Open Waters AIS (https://openwaters.io/ais/); Open Waters AIS (https://openwaters.io/ais/). aisstream.io",
   "note": "Open Waters AIS, fotografia oraria dell'Adriatico"
  },
@@ -511,13 +524,6 @@
   "note": "Chiave TomTom non configurata"
  },
  "history": [
-  {
-   "ts": "2026-12-18T13:51:52.923388+00:00",
-   "fernetti": 235,
-   "fernetti_red": 209,
-   "preavvisi": 2002,
-   "ships": 11
-  },
   {
    "ts": "2026-12-18T14:45:31.093064+00:00",
    "fernetti": 234,
@@ -1574,11 +1580,18 @@
    "fernetti_red": 208,
    "preavvisi": 1144,
    "ships": 10
+  },
+  {
+   "ts": "2026-12-25T13:52:50.470783+00:00",
+   "fernetti": 249,
+   "fernetti_red": 238,
+   "preavvisi": 1144,
+   "ships": 10
   }
  ],
  "stats": {
   "checked": 33,
-  "kept": 20,
+  "kept": 21,
   "sources": 9
  },
  "errors": [
