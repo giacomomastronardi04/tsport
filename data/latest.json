@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T07:00:46.276128+00:00",
+ "generated": "2026-12-25T08:06:01.807876+00:00",
  "dials": {
   "accesso": {
    "level": "good",
@@ -8,8 +8,8 @@
   },
   "fernetti": {
    "level": "warning",
-   "value": "272 mezzi fermi",
-   "note": "221 con semaforo rosso; diretti a PLT 182, Samer (Molo VI) 85, TIMT (Molo VI) 5"
+   "value": "284 mezzi fermi",
+   "note": "202 con semaforo rosso; diretti a PLT 191, Samer (Molo VI) 88, TIMT (Molo VI) 5"
   },
   "meteo": {
    "level": "good",
@@ -34,7 +34,7 @@
   "navi": {
    "level": "info",
    "value": "9 navi",
-   "note": "In porto o in arrivo (Sinfomar); 6 segnali AIS nel Golfo"
+   "note": "In porto o in arrivo (Sinfomar); 7 segnali AIS nel Golfo"
   }
  },
  "items": [
@@ -388,12 +388,12 @@
    "PLT": "green"
   },
   "fernetti": {
-   "total": 272,
-   "red": 221,
-   "green": 51,
+   "total": 284,
+   "red": 202,
+   "green": 82,
    "by_terminal": {
-    "PLT": 182,
-    "SAMER SEAPORTS TERMINALS": 85,
+    "PLT": 191,
+    "SAMER SEAPORTS TERMINALS": 88,
     "T.I.M.T. - MOLO VI": 5
    }
   },
@@ -426,15 +426,15 @@
     "length": 250,
     "beam": 44,
     "heading": 320,
-    "cog": 320,
-    "sog": 10.1,
+    "cog": 318.9,
+    "sog": 10.3,
     "status": 0,
     "destination": "IT TRS",
     "eta": "12-26 06:00",
     "source": "station",
-    "lat": 42.80454666666667,
-    "lon": 15.613746666666666,
-    "seen": "2026-12-25T07:00:24Z",
+    "lat": 42.947988333333335,
+    "lon": 15.448749999999999,
+    "seen": "2026-12-25T08:05:16Z",
     "flag": "MH"
    },
    {
@@ -444,16 +444,34 @@
     "length": 249,
     "beam": 43,
     "heading": 322,
-    "cog": 321.3,
-    "sog": 13.8,
+    "cog": 322.1,
+    "sog": 13.1,
     "status": 0,
     "destination": "ITTRS",
     "eta": "12-25 21:00",
     "source": "station",
-    "lat": 43.60209166666667,
-    "lon": 14.709548333333334,
-    "seen": "2026-12-25T06:56:22Z",
+    "lat": 43.792501666666666,
+    "lon": 14.504035,
+    "seen": "2026-12-25T08:03:43Z",
     "flag": "LR"
+   },
+   {
+    "name": "10^ MRSC TRIESTE",
+    "mmsi": 992476137,
+    "type": 1,
+    "length": null,
+    "beam": null,
+    "heading": null,
+    "cog": null,
+    "sog": null,
+    "status": null,
+    "destination": "",
+    "eta": "",
+    "source": "station",
+    "lat": 45.6536,
+    "lon": 13.7693,
+    "seen": "2026-12-25T08:05:32Z",
+    "flag": "IT"
    },
    {
     "name": "BINA II",
@@ -529,7 +547,7 @@
    }
   ],
   "skipped_sources": 55,
-  "at": "2026-12-25T07:00+00:00",
+  "at": "2026-12-25T08:06+00:00",
   "attribution": "Open Waters AIS (https://openwaters.io/ais/); Open Waters AIS (https://openwaters.io/ais/). aisstream.io",
   "note": "Open Waters AIS, fotografia oraria dell'Adriatico"
  },
@@ -538,13 +556,6 @@
   "note": "Chiave TomTom non configurata"
  },
  "history": [
-  {
-   "ts": "2026-12-18T08:00:21.392709+00:00",
-   "fernetti": 210,
-   "fernetti_red": 181,
-   "preavvisi": 1696,
-   "ships": 12
-  },
   {
    "ts": "2026-12-18T08:49:30.124125+00:00",
    "fernetti": 212,
@@ -1606,6 +1617,13 @@
    "ts": "2026-12-25T07:00:46.276128+00:00",
    "fernetti": 272,
    "fernetti_red": 221,
+   "preavvisi": 1145,
+   "ships": 9
+  },
+  {
+   "ts": "2026-12-25T08:06:01.807876+00:00",
+   "fernetti": 284,
+   "fernetti_red": 202,
    "preavvisi": 1145,
    "ships": 9
   }
