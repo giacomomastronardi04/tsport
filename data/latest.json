@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T14:44:59.655476+00:00",
+ "generated": "2026-12-25T15:40:48.594358+00:00",
  "dials": {
   "accesso": {
    "level": "critical",
@@ -8,8 +8,8 @@
   },
   "fernetti": {
    "level": "warning",
-   "value": "247 mezzi fermi",
-   "note": "239 con semaforo rosso; diretti a PLT 158, Samer (Molo VI) 84, TIMT (Molo VI) 5"
+   "value": "246 mezzi fermi",
+   "note": "238 con semaforo rosso; diretti a PLT 158, Samer (Molo VI) 83, TIMT (Molo VI) 5"
   },
   "meteo": {
    "level": "warning",
@@ -34,7 +34,7 @@
   "navi": {
    "level": "info",
    "value": "10 navi",
-   "note": "In porto o in arrivo (Sinfomar); 5 segnali AIS nel Golfo"
+   "note": "In porto o in arrivo (Sinfomar); 4 segnali AIS nel Golfo"
   }
  },
  "items": [
@@ -410,12 +410,12 @@
    "PLT": "green"
   },
   "fernetti": {
-   "total": 247,
-   "red": 239,
+   "total": 246,
+   "red": 238,
    "green": 8,
    "by_terminal": {
     "PLT": 158,
-    "SAMER SEAPORTS TERMINALS": 84,
+    "SAMER SEAPORTS TERMINALS": 83,
     "T.I.M.T. - MOLO VI": 5
    }
   },
@@ -456,7 +456,7 @@
     "source": "station",
     "lat": 45.6536,
     "lon": 13.7693,
-    "seen": "2026-12-25T14:43:04Z",
+    "seen": "2026-12-25T15:32:39Z",
     "flag": "IT"
    },
    {
@@ -512,28 +512,10 @@
     "lon": 13.754645,
     "seen": "2026-12-21T09:34:55Z",
     "flag": "AT"
-   },
-   {
-    "name": "CACHET",
-    "mmsi": 235104602,
-    "type": 36,
-    "length": 17,
-    "beam": 4,
-    "heading": null,
-    "cog": null,
-    "sog": 0,
-    "status": null,
-    "destination": "",
-    "eta": "",
-    "source": "aisstream",
-    "lat": 45.607735000000005,
-    "lon": 13.75427,
-    "seen": "2026-12-18T15:17:17Z",
-    "flag": "GB"
    }
   ],
   "skipped_sources": 56,
-  "at": "2026-12-25T14:44+00:00",
+  "at": "2026-12-25T15:40+00:00",
   "attribution": "Open Waters AIS (https://openwaters.io/ais/); Open Waters AIS (https://openwaters.io/ais/). aisstream.io",
   "note": "Open Waters AIS, fotografia oraria dell'Adriatico"
  },
@@ -542,20 +524,6 @@
   "note": "Chiave TomTom non configurata"
  },
  "history": [
-  {
-   "ts": "2026-12-18T14:45:31.093064+00:00",
-   "fernetti": 234,
-   "fernetti_red": 223,
-   "preavvisi": 2040,
-   "ships": 11
-  },
-  {
-   "ts": "2026-12-18T15:37:44.349534+00:00",
-   "fernetti": 238,
-   "fernetti_red": 234,
-   "preavvisi": 2043,
-   "ships": 13
-  },
   {
    "ts": "2026-12-18T16:37:19.288080+00:00",
    "fernetti": 236,
@@ -1610,6 +1578,13 @@
    "ts": "2026-12-25T14:44:59.655476+00:00",
    "fernetti": 247,
    "fernetti_red": 239,
+   "preavvisi": 1144,
+   "ships": 10
+  },
+  {
+   "ts": "2026-12-25T15:40:48.594358+00:00",
+   "fernetti": 246,
+   "fernetti_red": 238,
    "preavvisi": 1144,
    "ships": 10
   }
