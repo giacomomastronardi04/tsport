@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T18:45:08.435530+00:00",
+ "generated": "2026-12-25T19:41:43.695901+00:00",
  "dials": {
   "accesso": {
    "level": "good",
@@ -8,8 +8,8 @@
   },
   "fernetti": {
    "level": "warning",
-   "value": "236 mezzi fermi",
-   "note": "203 con semaforo rosso; diretti a PLT 156, Samer (Molo VI) 75, TIMT (Molo VI) 5"
+   "value": "232 mezzi fermi",
+   "note": "194 con semaforo rosso; diretti a PLT 156, Samer (Molo VI) 71, TIMT (Molo VI) 5"
   },
   "meteo": {
    "level": "warning",
@@ -34,7 +34,7 @@
   "navi": {
    "level": "info",
    "value": "10 navi",
-   "note": "In porto o in arrivo (Sinfomar); 5 segnali AIS nel Golfo"
+   "note": "In porto o in arrivo (Sinfomar); 3 segnali AIS nel Golfo"
   }
  },
  "items": [
@@ -410,12 +410,12 @@
    "PLT": "green"
   },
   "fernetti": {
-   "total": 236,
-   "red": 203,
-   "green": 33,
+   "total": 232,
+   "red": 194,
+   "green": 38,
    "by_terminal": {
     "PLT": 156,
-    "SAMER SEAPORTS TERMINALS": 75,
+    "SAMER SEAPORTS TERMINALS": 71,
     "T.I.M.T. - MOLO VI": 5
    }
   },
@@ -441,42 +441,6 @@
  },
  "ais": {
   "ships": [
-   {
-    "name": "EPHESUS SEAWAYS",
-    "mmsi": 271046489,
-    "type": 71,
-    "length": 238,
-    "beam": 34,
-    "heading": 325,
-    "cog": 320.5,
-    "sog": 17.7,
-    "status": 0,
-    "destination": "ITTRS",
-    "eta": "12-26 05:30",
-    "source": "station",
-    "lat": 43.16340666666667,
-    "lon": 15.21823,
-    "seen": "2026-12-25T18:40:42Z",
-    "flag": "TR"
-   },
-   {
-    "name": "10^ MRSC TRIESTE",
-    "mmsi": 992476137,
-    "type": 1,
-    "length": null,
-    "beam": null,
-    "heading": null,
-    "cog": null,
-    "sog": null,
-    "status": null,
-    "destination": "",
-    "eta": "",
-    "source": "station",
-    "lat": 45.6536,
-    "lon": 13.7693,
-    "seen": "2026-12-25T18:40:33Z",
-    "flag": "IT"
-   },
    {
     "name": "BINA II",
     "mmsi": 247393520,
@@ -532,8 +496,8 @@
     "flag": "AT"
    }
   ],
-  "skipped_sources": 55,
-  "at": "2026-12-25T18:45+00:00",
+  "skipped_sources": 57,
+  "at": "2026-12-25T19:41+00:00",
   "attribution": "Open Waters AIS (https://openwaters.io/ais/); Open Waters AIS (https://openwaters.io/ais/). aisstream.io",
   "note": "Open Waters AIS, fotografia oraria dell'Adriatico"
  },
@@ -1603,6 +1567,13 @@
    "ts": "2026-12-25T18:45:08.435530+00:00",
    "fernetti": 236,
    "fernetti_red": 203,
+   "preavvisi": 1144,
+   "ships": 10
+  },
+  {
+   "ts": "2026-12-25T19:41:43.695901+00:00",
+   "fernetti": 232,
+   "fernetti_red": 194,
    "preavvisi": 1144,
    "ships": 10
   }
