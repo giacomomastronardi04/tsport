@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T08:06:01.807876+00:00",
+ "generated": "2026-12-25T09:47:18.264308+00:00",
  "dials": {
   "accesso": {
    "level": "good",
@@ -8,12 +8,12 @@
   },
   "fernetti": {
    "level": "warning",
-   "value": "284 mezzi fermi",
-   "note": "202 con semaforo rosso; diretti a PLT 191, Samer (Molo VI) 88, TIMT (Molo VI) 5"
+   "value": "261 mezzi fermi",
+   "note": "228 con semaforo rosso; diretti a PLT 173, Samer (Molo VI) 83, TIMT (Molo VI) 5"
   },
   "meteo": {
-   "level": "good",
-   "value": "Nessun avviso",
+   "level": "warning",
+   "value": "1 avvisi",
    "note": "MeteoAlarm, area Friuli Venezia Giulia"
   },
   "scioperi": {
@@ -27,14 +27,14 @@
    "note": "RFI Infomobilità, linee di Trieste, Udine, Tarvisio, Gorizia"
   },
   "strade": {
-   "level": "warning",
-   "value": "1 criticità",
+   "level": "good",
+   "value": "Nessuna criticità",
    "note": "Comunicati viabilità A4 e A23"
   },
   "navi": {
    "level": "info",
-   "value": "9 navi",
-   "note": "In porto o in arrivo (Sinfomar); 7 segnali AIS nel Golfo"
+   "value": "10 navi",
+   "note": "In porto o in arrivo (Sinfomar); 5 segnali AIS nel Golfo"
   }
  },
  "items": [
@@ -286,14 +286,14 @@
    "ai": false
   },
   {
-   "id": "87a1eb761528",
-   "source": "Autostrade per l'Italia",
-   "title": "D94 RACCORDO A14/TANGENZIALE DI BARI: CHIUSA STANOTTE L'IMMISSIONE SULLA TANGENZIALE VERSO A14/PESCARA",
-   "link": "https://www.autostrade.it/it/comunicazione-e-media/comunicati-stampa-viabilita/-/bulletin/view/0c2c2d82-1dbd-461a-821e-267b91147300",
-   "date": "",
-   "kind": "strada",
-   "relevant": true,
+   "id": "59dd8e361e17",
+   "source": "MeteoAlarm",
+   "title": "Yellow Fog Warning issued for Italy - Friuli Venezia Giulia",
+   "link": "https://meteoalarm.org?geocode=EMMA_ID:IT020",
+   "date": "2026-12-25T18:00:00+00:00",
    "severity": "bassa",
+   "kind": "meteo",
+   "relevant": true,
    "category": null,
    "ai": false
   }
@@ -317,6 +317,15 @@
     "berth": "12",
     "from": "Gebze",
     "to": "Rotterdam"
+   },
+   {
+    "name": "PAQIZE",
+    "type": "RORO",
+    "agent": "SAMER & CO SHIPPING",
+    "terminal": "SST - SAMER SEAPORT",
+    "berth": "32",
+    "from": "Pendik",
+    "to": "Pendik"
    },
    {
     "name": "ARTEMIS",
@@ -388,25 +397,25 @@
    "PLT": "green"
   },
   "fernetti": {
-   "total": 284,
-   "red": 202,
-   "green": 82,
+   "total": 261,
+   "red": 228,
+   "green": 33,
    "by_terminal": {
-    "PLT": 191,
-    "SAMER SEAPORTS TERMINALS": 88,
+    "PLT": 173,
+    "SAMER SEAPORTS TERMINALS": 83,
     "T.I.M.T. - MOLO VI": 5
    }
   },
   "preavvisi": {
-   "total": 1145,
+   "total": 1146,
    "states": {
-    "PREAVVISO DOGANALE DA FARE": 973,
+    "PREAVVISO DOGANALE DA FARE": 974,
     "ACCETTATO DALLA DOGANA": 172
    },
    "by_terminal": {
     "TRIESTE MARINE TERMINAL": 821,
     "AREA DI FREEESTE": 173,
-    "PLT": 102,
+    "PLT": 103,
     "SAMER SEAPORTS TERMINALS": 31,
     "GOKBORA ADSP ABA 008": 7,
     "T.I.M.T. - MOLO VI": 6,
@@ -425,53 +434,17 @@
     "type": 80,
     "length": 250,
     "beam": 44,
-    "heading": 320,
-    "cog": 318.9,
-    "sog": 10.3,
+    "heading": 323,
+    "cog": 321.9,
+    "sog": 9.7,
     "status": 0,
     "destination": "IT TRS",
     "eta": "12-26 06:00",
     "source": "station",
-    "lat": 42.947988333333335,
-    "lon": 15.448749999999999,
-    "seen": "2026-12-25T08:05:16Z",
+    "lat": 43.16222833333334,
+    "lon": 15.198953333333332,
+    "seen": "2026-12-25T09:46:35Z",
     "flag": "MH"
-   },
-   {
-    "name": "SOHO SQUARE",
-    "mmsi": 636019142,
-    "type": 80,
-    "length": 249,
-    "beam": 43,
-    "heading": 322,
-    "cog": 322.1,
-    "sog": 13.1,
-    "status": 0,
-    "destination": "ITTRS",
-    "eta": "12-25 21:00",
-    "source": "station",
-    "lat": 43.792501666666666,
-    "lon": 14.504035,
-    "seen": "2026-12-25T08:03:43Z",
-    "flag": "LR"
-   },
-   {
-    "name": "10^ MRSC TRIESTE",
-    "mmsi": 992476137,
-    "type": 1,
-    "length": null,
-    "beam": null,
-    "heading": null,
-    "cog": null,
-    "sog": null,
-    "status": null,
-    "destination": "",
-    "eta": "",
-    "source": "station",
-    "lat": 45.6536,
-    "lon": 13.7693,
-    "seen": "2026-12-25T08:05:32Z",
-    "flag": "IT"
    },
    {
     "name": "BINA II",
@@ -546,8 +519,8 @@
     "flag": "GB"
    }
   ],
-  "skipped_sources": 55,
-  "at": "2026-12-25T08:06+00:00",
+  "skipped_sources": 56,
+  "at": "2026-12-25T09:47+00:00",
   "attribution": "Open Waters AIS (https://openwaters.io/ais/); Open Waters AIS (https://openwaters.io/ais/). aisstream.io",
   "note": "Open Waters AIS, fotografia oraria dell'Adriatico"
  },
@@ -556,20 +529,6 @@
   "note": "Chiave TomTom non configurata"
  },
  "history": [
-  {
-   "ts": "2026-12-18T08:49:30.124125+00:00",
-   "fernetti": 212,
-   "fernetti_red": 177,
-   "preavvisi": 1774,
-   "ships": 12
-  },
-  {
-   "ts": "2026-12-18T09:46:41.884100+00:00",
-   "fernetti": 216,
-   "fernetti_red": 188,
-   "preavvisi": 1849,
-   "ships": 11
-  },
   {
    "ts": "2026-12-18T10:43:11.443577+00:00",
    "fernetti": 216,
@@ -1626,6 +1585,13 @@
    "fernetti_red": 202,
    "preavvisi": 1145,
    "ships": 9
+  },
+  {
+   "ts": "2026-12-25T09:47:18.264308+00:00",
+   "fernetti": 261,
+   "fernetti_red": 228,
+   "preavvisi": 1146,
+   "ships": 10
   }
  ],
  "stats": {
