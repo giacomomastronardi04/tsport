@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T16:41:50.744452+00:00",
+ "generated": "2026-12-25T17:37:25.824353+00:00",
  "dials": {
   "accesso": {
    "level": "critical",
@@ -8,8 +8,8 @@
   },
   "fernetti": {
    "level": "warning",
-   "value": "245 mezzi fermi",
-   "note": "237 con semaforo rosso; diretti a PLT 158, Samer (Molo VI) 82, TIMT (Molo VI) 5"
+   "value": "243 mezzi fermi",
+   "note": "235 con semaforo rosso; diretti a PLT 156, Samer (Molo VI) 82, TIMT (Molo VI) 5"
   },
   "meteo": {
    "level": "warning",
@@ -410,11 +410,11 @@
    "PLT": "green"
   },
   "fernetti": {
-   "total": 245,
-   "red": 237,
+   "total": 243,
+   "red": 235,
    "green": 8,
    "by_terminal": {
-    "PLT": 158,
+    "PLT": 156,
     "SAMER SEAPORTS TERMINALS": 82,
     "T.I.M.T. - MOLO VI": 5
    }
@@ -447,16 +447,16 @@
     "type": 71,
     "length": 238,
     "beam": 34,
-    "heading": 328,
-    "cog": 319.8,
-    "sog": 12.7,
+    "heading": 330,
+    "cog": 319.3,
+    "sog": 12.4,
     "status": 0,
     "destination": "ITTRS",
     "eta": "12-26 05:30",
     "source": "station",
-    "lat": 42.853696666666664,
-    "lon": 15.56868,
-    "seen": "2026-12-25T16:41:22Z",
+    "lat": 43.000505,
+    "lon": 15.400993333333334,
+    "seen": "2026-12-25T17:36:51Z",
     "flag": "TR"
    },
    {
@@ -515,7 +515,7 @@
    }
   ],
   "skipped_sources": 56,
-  "at": "2026-12-25T16:41+00:00",
+  "at": "2026-12-25T17:37+00:00",
   "attribution": "Open Waters AIS (https://openwaters.io/ais/); Open Waters AIS (https://openwaters.io/ais/). aisstream.io",
   "note": "Open Waters AIS, fotografia oraria dell'Adriatico"
  },
@@ -524,13 +524,6 @@
   "note": "Chiave TomTom non configurata"
  },
  "history": [
-  {
-   "ts": "2026-12-18T17:36:10.707394+00:00",
-   "fernetti": 236,
-   "fernetti_red": 217,
-   "preavvisi": 2080,
-   "ships": 13
-  },
   {
    "ts": "2026-12-18T18:45:03.821310+00:00",
    "fernetti": 231,
@@ -1585,6 +1578,13 @@
    "ts": "2026-12-25T16:41:50.744452+00:00",
    "fernetti": 245,
    "fernetti_red": 237,
+   "preavvisi": 1144,
+   "ships": 10
+  },
+  {
+   "ts": "2026-12-25T17:37:25.824353+00:00",
+   "fernetti": 243,
+   "fernetti_red": 235,
    "preavvisi": 1144,
    "ships": 10
   }
