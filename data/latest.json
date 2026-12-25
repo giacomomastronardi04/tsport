@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-25T11:39:16.705135+00:00",
+ "generated": "2026-12-25T12:49:42.056076+00:00",
  "dials": {
   "accesso": {
-   "level": "critical",
-   "value": "Limitato",
-   "note": "Semafori Sinfomar: Porto (AdSP) verde, Punto Franco Nuovo rosso, PLT verde"
+   "level": "good",
+   "value": "Aperto",
+   "note": "Semafori Sinfomar: Porto (AdSP) verde, Punto Franco Nuovo verde, PLT verde"
   },
   "fernetti": {
    "level": "warning",
-   "value": "266 mezzi fermi",
-   "note": "256 con semaforo rosso; diretti a PLT 160, Samer (Molo VI) 101, TIMT (Molo VI) 5"
+   "value": "264 mezzi fermi",
+   "note": "208 con semaforo rosso; diretti a PLT 157, Samer (Molo VI) 102, TIMT (Molo VI) 5"
   },
   "meteo": {
    "level": "warning",
@@ -393,16 +393,16 @@
   ],
   "lights": {
    "Porto (AdSP)": "green",
-   "Punto Franco Nuovo": "red",
+   "Punto Franco Nuovo": "green",
    "PLT": "green"
   },
   "fernetti": {
-   "total": 266,
-   "red": 256,
-   "green": 10,
+   "total": 264,
+   "red": 208,
+   "green": 56,
    "by_terminal": {
-    "PLT": 160,
-    "SAMER SEAPORTS TERMINALS": 101,
+    "PLT": 157,
+    "SAMER SEAPORTS TERMINALS": 102,
     "T.I.M.T. - MOLO VI": 5
    }
   },
@@ -501,8 +501,8 @@
     "flag": "GB"
    }
   ],
-  "skipped_sources": 57,
-  "at": "2026-12-25T11:39+00:00",
+  "skipped_sources": 56,
+  "at": "2026-12-25T12:49+00:00",
   "attribution": "Open Waters AIS (https://openwaters.io/ais/); Open Waters AIS (https://openwaters.io/ais/). aisstream.io",
   "note": "Open Waters AIS, fotografia oraria dell'Adriatico"
  },
@@ -511,13 +511,6 @@
   "note": "Chiave TomTom non configurata"
  },
  "history": [
-  {
-   "ts": "2026-12-18T12:48:48.777203+00:00",
-   "fernetti": 241,
-   "fernetti_red": 229,
-   "preavvisi": 1990,
-   "ships": 11
-  },
   {
    "ts": "2026-12-18T13:51:52.923388+00:00",
    "fernetti": 235,
@@ -1572,6 +1565,13 @@
    "ts": "2026-12-25T11:39:16.705135+00:00",
    "fernetti": 266,
    "fernetti_red": 256,
+   "preavvisi": 1144,
+   "ships": 10
+  },
+  {
+   "ts": "2026-12-25T12:49:42.056076+00:00",
+   "fernetti": 264,
+   "fernetti_red": 208,
    "preavvisi": 1144,
    "ships": 10
   }
