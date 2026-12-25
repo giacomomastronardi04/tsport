@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T22:39:13.725179+00:00",
+ "generated": "2026-12-25T23:33:21.899543+00:00",
  "dials": {
   "accesso": {
    "level": "good",
@@ -33,7 +33,7 @@
   },
   "navi": {
    "level": "info",
-   "value": "10 navi",
+   "value": "9 navi",
    "note": "In porto o in arrivo (Sinfomar); 5 segnali AIS nel Golfo"
   }
  },
@@ -341,15 +341,6 @@
     "to": "Piraeus"
    },
    {
-    "name": "ARTEMIS",
-    "type": "PASSENGER SHIP",
-    "agent": "GFC SHIPPING",
-    "terminal": "MOLO BERSAGLIERI",
-    "berth": "30",
-    "from": "Venezia",
-    "to": "Piran"
-   },
-   {
     "name": "ARK FUTURA",
     "type": "RORO",
     "agent": "SAMER & CO SHIPPING",
@@ -448,15 +439,15 @@
     "length": 140,
     "beam": 24,
     "heading": 326,
-    "cog": 320,
-    "sog": 10.8,
+    "cog": 318.7,
+    "sog": 10.4,
     "status": 0,
     "destination": "ITTRS",
     "eta": "12-26 19:00",
     "source": "station",
-    "lat": 42.75443833333333,
-    "lon": 15.662536666666666,
-    "seen": "2026-12-25T22:35:36Z",
+    "lat": 42.88671333333333,
+    "lon": 15.514316666666668,
+    "seen": "2026-12-25T23:32:46Z",
     "flag": "NL"
    },
    {
@@ -466,15 +457,15 @@
     "length": 209,
     "beam": 26,
     "heading": 329,
-    "cog": 323.5,
-    "sog": 15.9,
+    "cog": 323.3,
+    "sog": 15.8,
     "status": 0,
     "destination": "ITTRS",
     "eta": "12-26 10:45",
     "source": "station",
-    "lat": 43.133766666666666,
-    "lon": 15.1241,
-    "seen": "2026-12-25T22:39:06Z",
+    "lat": 43.31876666666667,
+    "lon": 14.938733333333333,
+    "seen": "2026-12-25T23:31:30Z",
     "flag": "TR"
    },
    {
@@ -532,8 +523,8 @@
     "flag": "AT"
    }
   ],
-  "skipped_sources": 55,
-  "at": "2026-12-25T22:39+00:00",
+  "skipped_sources": 56,
+  "at": "2026-12-25T23:33+00:00",
   "attribution": "Open Waters AIS (https://openwaters.io/ais/); Open Waters AIS (https://openwaters.io/ais/). aisstream.io",
   "note": "Open Waters AIS, fotografia oraria dell'Adriatico"
  },
@@ -1605,6 +1596,13 @@
    "fernetti_red": 193,
    "preavvisi": 1144,
    "ships": 10
+  },
+  {
+   "ts": "2026-12-25T23:33:21.899543+00:00",
+   "fernetti": 227,
+   "fernetti_red": 193,
+   "preavvisi": 1144,
+   "ships": 9
   }
  ],
  "stats": {
