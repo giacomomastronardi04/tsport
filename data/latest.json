@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T05:52:28.735761+00:00",
+ "generated": "2026-12-25T07:00:46.276128+00:00",
  "dials": {
   "accesso": {
    "level": "good",
@@ -8,8 +8,8 @@
   },
   "fernetti": {
    "level": "warning",
-   "value": "271 mezzi fermi",
-   "note": "222 con semaforo rosso; diretti a PLT 182, Samer (Molo VI) 84, TIMT (Molo VI) 5"
+   "value": "272 mezzi fermi",
+   "note": "221 con semaforo rosso; diretti a PLT 182, Samer (Molo VI) 85, TIMT (Molo VI) 5"
   },
   "meteo": {
    "level": "good",
@@ -33,7 +33,7 @@
   },
   "navi": {
    "level": "info",
-   "value": "12 navi",
+   "value": "9 navi",
    "note": "In porto o in arrivo (Sinfomar); 6 segnali AIS nel Golfo"
   }
  },
@@ -328,15 +328,6 @@
     "to": "Piran"
    },
    {
-    "name": "CONTSHIP LUV",
-    "type": "FULL CONTAINER",
-    "agent": "MARTINOLI",
-    "terminal": "SCALO LEGNAMI - PLT",
-    "berth": "",
-    "from": "Rijeka",
-    "to": "Ravenna"
-   },
-   {
     "name": "ARK FUTURA",
     "type": "RORO",
     "agent": "SAMER & CO SHIPPING",
@@ -362,24 +353,6 @@
     "berth": "",
     "from": "Porto Levante",
     "to": "Venezia"
-   },
-   {
-    "name": "ELIAS TSAKOS",
-    "type": "TANKER",
-    "agent": "ABSIRTOSPED",
-    "terminal": "SIOT",
-    "berth": "",
-    "from": "Az Zawiyah",
-    "to": "Piraeus"
-   },
-   {
-    "name": "SEA CONDOR",
-    "type": "TANKER",
-    "agent": "TARABOCHIA",
-    "terminal": "SIOT",
-    "berth": "SIOT",
-    "from": "Ceyhan",
-    "to": "Augusta"
    },
    {
     "name": "JAGUAR",
@@ -415,12 +388,12 @@
    "PLT": "green"
   },
   "fernetti": {
-   "total": 271,
-   "red": 222,
-   "green": 49,
+   "total": 272,
+   "red": 221,
+   "green": 51,
    "by_terminal": {
     "PLT": 182,
-    "SAMER SEAPORTS TERMINALS": 84,
+    "SAMER SEAPORTS TERMINALS": 85,
     "T.I.M.T. - MOLO VI": 5
    }
   },
@@ -453,15 +426,15 @@
     "length": 250,
     "beam": 44,
     "heading": 320,
-    "cog": 319.3,
-    "sog": 9.8,
+    "cog": 320,
+    "sog": 10.1,
     "status": 0,
     "destination": "IT TRS",
-    "eta": "12-25 16:00",
+    "eta": "12-26 06:00",
     "source": "station",
-    "lat": 42.656055,
-    "lon": 15.785374999999998,
-    "seen": "2026-12-25T05:49:26Z",
+    "lat": 42.80454666666667,
+    "lon": 15.613746666666666,
+    "seen": "2026-12-25T07:00:24Z",
     "flag": "MH"
    },
    {
@@ -470,16 +443,16 @@
     "type": 80,
     "length": 249,
     "beam": 43,
-    "heading": 321,
-    "cog": 320,
-    "sog": 13.3,
+    "heading": 322,
+    "cog": 321.3,
+    "sog": 13.8,
     "status": 0,
     "destination": "ITTRS",
     "eta": "12-25 21:00",
     "source": "station",
-    "lat": 43.41785,
-    "lon": 14.917763333333333,
-    "seen": "2026-12-25T05:52:11Z",
+    "lat": 43.60209166666667,
+    "lon": 14.709548333333334,
+    "seen": "2026-12-25T06:56:22Z",
     "flag": "LR"
    },
    {
@@ -555,8 +528,8 @@
     "flag": "GB"
    }
   ],
-  "skipped_sources": 54,
-  "at": "2026-12-25T05:52+00:00",
+  "skipped_sources": 55,
+  "at": "2026-12-25T07:00+00:00",
   "attribution": "Open Waters AIS (https://openwaters.io/ais/); Open Waters AIS (https://openwaters.io/ais/). aisstream.io",
   "note": "Open Waters AIS, fotografia oraria dell'Adriatico"
  },
@@ -565,13 +538,6 @@
   "note": "Chiave TomTom non configurata"
  },
  "history": [
-  {
-   "ts": "2026-12-18T06:55:15.705444+00:00",
-   "fernetti": 212,
-   "fernetti_red": 187,
-   "preavvisi": 1695,
-   "ships": 12
-  },
   {
    "ts": "2026-12-18T08:00:21.392709+00:00",
    "fernetti": 210,
@@ -1635,6 +1601,13 @@
    "fernetti_red": 222,
    "preavvisi": 1145,
    "ships": 12
+  },
+  {
+   "ts": "2026-12-25T07:00:46.276128+00:00",
+   "fernetti": 272,
+   "fernetti_red": 221,
+   "preavvisi": 1145,
+   "ships": 9
   }
  ],
  "stats": {
