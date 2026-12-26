@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T02:45:10.033641+00:00",
+ "generated": "2026-12-26T03:43:51.361435+00:00",
  "dials": {
   "accesso": {
    "level": "good",
@@ -420,15 +420,16 @@
    }
   },
   "preavvisi": {
-   "total": 1144,
+   "total": 1145,
    "states": {
     "PREAVVISO DOGANALE DA FARE": 972,
-    "ACCETTATO DALLA DOGANA": 172
+    "ACCETTATO DALLA DOGANA": 172,
+    "ALTRO": 1
    },
    "by_terminal": {
     "TRIESTE MARINE TERMINAL": 821,
     "AREA DI FREEESTE": 173,
-    "PLT": 101,
+    "PLT": 102,
     "SAMER SEAPORTS TERMINALS": 31,
     "GOKBORA ADSP ABA 008": 7,
     "T.I.M.T. - MOLO VI": 6,
@@ -496,8 +497,8 @@
     "flag": "AT"
    }
   ],
-  "skipped_sources": 56,
-  "at": "2026-12-26T02:45+00:00",
+  "skipped_sources": 57,
+  "at": "2026-12-26T03:43+00:00",
   "attribution": "Open Waters AIS (https://openwaters.io/ais/); Open Waters AIS (https://openwaters.io/ais/). aisstream.io",
   "note": "Open Waters AIS, fotografia oraria dell'Adriatico"
  },
@@ -506,13 +507,6 @@
   "note": "Chiave TomTom non configurata"
  },
  "history": [
-  {
-   "ts": "2026-12-19T03:39:48.996960+00:00",
-   "fernetti": 227,
-   "fernetti_red": 205,
-   "preavvisi": 2291,
-   "ships": 9
-  },
   {
    "ts": "2026-12-19T04:39:21.323818+00:00",
    "fernetti": 227,
@@ -1582,6 +1576,13 @@
    "fernetti": 226,
    "fernetti_red": 193,
    "preavvisi": 1144,
+   "ships": 10
+  },
+  {
+   "ts": "2026-12-26T03:43:51.361435+00:00",
+   "fernetti": 226,
+   "fernetti_red": 193,
+   "preavvisi": 1145,
    "ships": 10
   }
  ],
