@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-26T11:31:10.009869+00:00",
+ "generated": "2026-12-26T12:44:39.919376+00:00",
  "dials": {
   "accesso": {
    "level": "critical",
    "value": "Limitato",
-   "note": "Semafori Sinfomar: Porto (AdSP) verde, Punto Franco Nuovo rosso, PLT rosso"
+   "note": "Semafori Sinfomar: Porto (AdSP) verde, Punto Franco Nuovo rosso, PLT verde"
   },
   "fernetti": {
    "level": "warning",
-   "value": "228 mezzi fermi",
-   "note": "226 con semaforo rosso; diretti a PLT 145, Samer (Molo VI) 73, TIMT (Molo VI) 10"
+   "value": "237 mezzi fermi",
+   "note": "225 con semaforo rosso; diretti a PLT 154, Samer (Molo VI) 73, TIMT (Molo VI) 10"
   },
   "meteo": {
    "level": "good",
@@ -34,7 +34,7 @@
   "navi": {
    "level": "info",
    "value": "12 navi",
-   "note": "In porto o in arrivo (Sinfomar); 3 segnali AIS nel Golfo"
+   "note": "In porto o in arrivo (Sinfomar); 4 segnali AIS nel Golfo"
   }
  },
  "items": [
@@ -426,22 +426,22 @@
   "lights": {
    "Porto (AdSP)": "green",
    "Punto Franco Nuovo": "red",
-   "PLT": "red"
+   "PLT": "green"
   },
   "fernetti": {
-   "total": 228,
-   "red": 226,
-   "green": 2,
+   "total": 237,
+   "red": 225,
+   "green": 12,
    "by_terminal": {
-    "PLT": 145,
+    "PLT": 154,
     "SAMER SEAPORTS TERMINALS": 73,
     "T.I.M.T. - MOLO VI": 10
    }
   },
   "preavvisi": {
-   "total": 1145,
+   "total": 1146,
    "states": {
-    "PREAVVISO DOGANALE DA FARE": 972,
+    "PREAVVISO DOGANALE DA FARE": 973,
     "ACCETTATO DALLA DOGANA": 172,
     "ALTRO": 1
    },
@@ -450,8 +450,8 @@
     "AREA DI FREEESTE": 173,
     "PLT": 106,
     "SAMER SEAPORTS TERMINALS": 27,
+    "T.I.M.T. - MOLO VI": 7,
     "GOKBORA ADSP ABA 008": 7,
-    "T.I.M.T. - MOLO VI": 6,
     "KORMAN MAG. 55": 2,
     "DONELLI MAG.57bis": 1,
     "TERMINAL CEREALI - PROMOLOG": 1,
@@ -461,6 +461,24 @@
  },
  "ais": {
   "ships": [
+   {
+    "name": "ECO MEDITERRANEA",
+    "mmsi": 247383900,
+    "type": 71,
+    "length": 238,
+    "beam": 34,
+    "heading": 324,
+    "cog": 322.3,
+    "sog": 12.1,
+    "status": 0,
+    "destination": "TRAMB>ITTRS",
+    "eta": "12-27 05:15",
+    "source": "station",
+    "lat": 42.866185,
+    "lon": 15.547101666666666,
+    "seen": "2026-12-26T12:36:04Z",
+    "flag": "IT"
+   },
    {
     "name": "BINA II",
     "mmsi": 247393520,
@@ -516,8 +534,8 @@
     "flag": "AT"
    }
   ],
-  "skipped_sources": 57,
-  "at": "2026-12-26T11:31+00:00",
+  "skipped_sources": 58,
+  "at": "2026-12-26T12:44+00:00",
   "attribution": "Open Waters AIS (https://openwaters.io/ais/); Open Waters AIS (https://openwaters.io/ais/). aisstream.io",
   "note": "Open Waters AIS, fotografia oraria dell'Adriatico"
  },
@@ -526,13 +544,6 @@
   "note": "Chiave TomTom non configurata"
  },
  "history": [
-  {
-   "ts": "2026-12-19T12:42:37.751698+00:00",
-   "fernetti": 253,
-   "fernetti_red": 240,
-   "preavvisi": 2310,
-   "ships": 16
-  },
   {
    "ts": "2026-12-19T13:38:56.454850+00:00",
    "fernetti": 250,
@@ -1602,6 +1613,13 @@
    "fernetti": 228,
    "fernetti_red": 226,
    "preavvisi": 1145,
+   "ships": 12
+  },
+  {
+   "ts": "2026-12-26T12:44:39.919376+00:00",
+   "fernetti": 237,
+   "fernetti_red": 225,
+   "preavvisi": 1146,
    "ships": 12
   }
  ],
