@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-26T10:34:06.223562+00:00",
+ "generated": "2026-12-26T11:31:10.009869+00:00",
  "dials": {
   "accesso": {
    "level": "critical",
    "value": "Limitato",
-   "note": "Semafori Sinfomar: Porto (AdSP) verde, Punto Franco Nuovo rosso, PLT verde"
+   "note": "Semafori Sinfomar: Porto (AdSP) verde, Punto Franco Nuovo rosso, PLT rosso"
   },
   "fernetti": {
    "level": "warning",
-   "value": "222 mezzi fermi",
-   "note": "211 con semaforo rosso; diretti a PLT 144, Samer (Molo VI) 70, TIMT (Molo VI) 8"
+   "value": "228 mezzi fermi",
+   "note": "226 con semaforo rosso; diretti a PLT 145, Samer (Molo VI) 73, TIMT (Molo VI) 10"
   },
   "meteo": {
    "level": "good",
@@ -34,7 +34,7 @@
   "navi": {
    "level": "info",
    "value": "12 navi",
-   "note": "In porto o in arrivo (Sinfomar); 4 segnali AIS nel Golfo"
+   "note": "In porto o in arrivo (Sinfomar); 3 segnali AIS nel Golfo"
   }
  },
  "items": [
@@ -426,22 +426,22 @@
   "lights": {
    "Porto (AdSP)": "green",
    "Punto Franco Nuovo": "red",
-   "PLT": "green"
+   "PLT": "red"
   },
   "fernetti": {
-   "total": 222,
-   "red": 211,
-   "green": 11,
+   "total": 228,
+   "red": 226,
+   "green": 2,
    "by_terminal": {
-    "PLT": 144,
-    "SAMER SEAPORTS TERMINALS": 70,
-    "T.I.M.T. - MOLO VI": 8
+    "PLT": 145,
+    "SAMER SEAPORTS TERMINALS": 73,
+    "T.I.M.T. - MOLO VI": 10
    }
   },
   "preavvisi": {
-   "total": 1147,
+   "total": 1145,
    "states": {
-    "PREAVVISO DOGANALE DA FARE": 974,
+    "PREAVVISO DOGANALE DA FARE": 972,
     "ACCETTATO DALLA DOGANA": 172,
     "ALTRO": 1
    },
@@ -449,9 +449,9 @@
     "TRIESTE MARINE TERMINAL": 821,
     "AREA DI FREEESTE": 173,
     "PLT": 106,
-    "SAMER SEAPORTS TERMINALS": 28,
-    "T.I.M.T. - MOLO VI": 7,
+    "SAMER SEAPORTS TERMINALS": 27,
     "GOKBORA ADSP ABA 008": 7,
+    "T.I.M.T. - MOLO VI": 6,
     "KORMAN MAG. 55": 2,
     "DONELLI MAG.57bis": 1,
     "TERMINAL CEREALI - PROMOLOG": 1,
@@ -461,24 +461,6 @@
  },
  "ais": {
   "ships": [
-   {
-    "name": "10^ MRSC TRIESTE",
-    "mmsi": 992476137,
-    "type": 1,
-    "length": null,
-    "beam": null,
-    "heading": null,
-    "cog": null,
-    "sog": null,
-    "status": null,
-    "destination": "",
-    "eta": "",
-    "source": "station",
-    "lat": 45.6536,
-    "lon": 13.7693,
-    "seen": "2026-12-26T10:30:19Z",
-    "flag": "IT"
-   },
    {
     "name": "BINA II",
     "mmsi": 247393520,
@@ -534,8 +516,8 @@
     "flag": "AT"
    }
   ],
-  "skipped_sources": 56,
-  "at": "2026-12-26T10:34+00:00",
+  "skipped_sources": 57,
+  "at": "2026-12-26T11:31+00:00",
   "attribution": "Open Waters AIS (https://openwaters.io/ais/); Open Waters AIS (https://openwaters.io/ais/). aisstream.io",
   "note": "Open Waters AIS, fotografia oraria dell'Adriatico"
  },
@@ -544,13 +526,6 @@
   "note": "Chiave TomTom non configurata"
  },
  "history": [
-  {
-   "ts": "2026-12-19T11:30:58.254516+00:00",
-   "fernetti": 250,
-   "fernetti_red": 235,
-   "preavvisi": 2325,
-   "ships": 16
-  },
   {
    "ts": "2026-12-19T12:42:37.751698+00:00",
    "fernetti": 253,
@@ -1620,6 +1595,13 @@
    "fernetti": 222,
    "fernetti_red": 211,
    "preavvisi": 1147,
+   "ships": 12
+  },
+  {
+   "ts": "2026-12-26T11:31:10.009869+00:00",
+   "fernetti": 228,
+   "fernetti_red": 226,
+   "preavvisi": 1145,
    "ships": 12
   }
  ],
