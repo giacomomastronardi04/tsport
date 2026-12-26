@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T13:43:08.935500+00:00",
+ "generated": "2026-12-26T14:32:17.292531+00:00",
  "dials": {
   "accesso": {
    "level": "good",
@@ -8,8 +8,8 @@
   },
   "fernetti": {
    "level": "warning",
-   "value": "235 mezzi fermi",
-   "note": "208 con semaforo rosso; diretti a PLT 152, Samer (Molo VI) 73, TIMT (Molo VI) 10"
+   "value": "237 mezzi fermi",
+   "note": "207 con semaforo rosso; diretti a PLT 157, Samer (Molo VI) 76, TIMT (Molo VI) 4"
   },
   "meteo": {
    "level": "good",
@@ -34,7 +34,7 @@
   "navi": {
    "level": "info",
    "value": "12 navi",
-   "note": "In porto o in arrivo (Sinfomar); 4 segnali AIS nel Golfo"
+   "note": "In porto o in arrivo (Sinfomar); 3 segnali AIS nel Golfo"
   }
  },
  "items": [
@@ -429,19 +429,19 @@
    "PLT": "green"
   },
   "fernetti": {
-   "total": 235,
-   "red": 208,
-   "green": 27,
+   "total": 237,
+   "red": 207,
+   "green": 30,
    "by_terminal": {
-    "PLT": 152,
-    "SAMER SEAPORTS TERMINALS": 73,
-    "T.I.M.T. - MOLO VI": 10
+    "PLT": 157,
+    "SAMER SEAPORTS TERMINALS": 76,
+    "T.I.M.T. - MOLO VI": 4
    }
   },
   "preavvisi": {
-   "total": 1146,
+   "total": 1145,
    "states": {
-    "PREAVVISO DOGANALE DA FARE": 973,
+    "PREAVVISO DOGANALE DA FARE": 972,
     "ACCETTATO DALLA DOGANA": 172,
     "ALTRO": 1
    },
@@ -449,7 +449,7 @@
     "TRIESTE MARINE TERMINAL": 821,
     "AREA DI FREEESTE": 173,
     "PLT": 107,
-    "SAMER SEAPORTS TERMINALS": 27,
+    "SAMER SEAPORTS TERMINALS": 26,
     "GOKBORA ADSP ABA 008": 7,
     "T.I.M.T. - MOLO VI": 6,
     "KORMAN MAG. 55": 2,
@@ -461,24 +461,6 @@
  },
  "ais": {
   "ships": [
-   {
-    "name": "ECO MEDITERRANEA",
-    "mmsi": 247383900,
-    "type": 71,
-    "length": 238,
-    "beam": 34,
-    "heading": 322,
-    "cog": 317.3,
-    "sog": 12,
-    "status": 0,
-    "destination": "TRAMB>ITTRS",
-    "eta": "12-27 05:15",
-    "source": "station",
-    "lat": 43.02820166666667,
-    "lon": 15.367571666666667,
-    "seen": "2026-12-26T13:38:44Z",
-    "flag": "IT"
-   },
    {
     "name": "BINA II",
     "mmsi": 247393520,
@@ -535,7 +517,7 @@
    }
   ],
   "skipped_sources": 58,
-  "at": "2026-12-26T13:43+00:00",
+  "at": "2026-12-26T14:32+00:00",
   "attribution": "Open Waters AIS (https://openwaters.io/ais/); Open Waters AIS (https://openwaters.io/ais/). aisstream.io",
   "note": "Open Waters AIS, fotografia oraria dell'Adriatico"
  },
@@ -544,13 +526,6 @@
   "note": "Chiave TomTom non configurata"
  },
  "history": [
-  {
-   "ts": "2026-12-19T14:31:04.272487+00:00",
-   "fernetti": 245,
-   "fernetti_red": 230,
-   "preavvisi": 2273,
-   "ships": 16
-  },
   {
    "ts": "2026-12-19T16:34:44.541122+00:00",
    "fernetti": 243,
@@ -1620,6 +1595,13 @@
    "fernetti": 235,
    "fernetti_red": 208,
    "preavvisi": 1146,
+   "ships": 12
+  },
+  {
+   "ts": "2026-12-26T14:32:17.292531+00:00",
+   "fernetti": 237,
+   "fernetti_red": 207,
+   "preavvisi": 1145,
    "ships": 12
   }
  ],
