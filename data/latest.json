@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T09:36:15.804872+00:00",
+ "generated": "2026-12-26T10:34:06.223562+00:00",
  "dials": {
   "accesso": {
    "level": "critical",
@@ -8,8 +8,8 @@
   },
   "fernetti": {
    "level": "warning",
-   "value": "227 mezzi fermi",
-   "note": "209 con semaforo rosso; diretti a PLT 155, Samer (Molo VI) 70, TIMT (Molo VI) 2"
+   "value": "222 mezzi fermi",
+   "note": "211 con semaforo rosso; diretti a PLT 144, Samer (Molo VI) 70, TIMT (Molo VI) 8"
   },
   "meteo": {
    "level": "good",
@@ -34,10 +34,62 @@
   "navi": {
    "level": "info",
    "value": "12 navi",
-   "note": "In porto o in arrivo (Sinfomar); 5 segnali AIS nel Golfo"
+   "note": "In porto o in arrivo (Sinfomar); 4 segnali AIS nel Golfo"
   }
  },
  "items": [
+  {
+   "id": "7663d904ab21",
+   "source": "AdriaPorts",
+   "title": "Porto di Capodistria congestionato: treni in ritardo fino a 48 ore",
+   "sub": "Livello critico di occupazione al terminal container. Restrizioni sulla rete ferroviaria slovena aggravano le difficoltà",
+   "link": "https://www.adriaports.com/it/logistica/porto-di-capodistria-congestionato-treni-in-ritardo-fino-a-48-ore/",
+   "date": "Sat, 26 Dec 2026 10:16:21 +0000",
+   "kind": "news",
+   "relevant": true,
+   "severity": "bassa",
+   "category": null,
+   "ai": false
+  },
+  {
+   "id": "cc6c594a7b24",
+   "source": "AdriaPorts",
+   "title": "Ue, nuove regole ambientali per le navi: si parte dal 2028",
+   "sub": "Ampliate le attività marittime includendo rimorchiatori, pilotine e navi di servizio portuale. Rivisti anche altri requisiti",
+   "link": "https://www.adriaports.com/it/shipping/ue-nuove-regole-ambientali-per-le-navi-si-parte-dal-2028/",
+   "date": "Sat, 26 Dec 2026 10:00:11 +0000",
+   "kind": "news",
+   "relevant": true,
+   "severity": "bassa",
+   "category": null,
+   "ai": false
+  },
+  {
+   "id": "05d8c86b037f",
+   "source": "AdriaPorts",
+   "title": "Sailing Yacht A, da Trieste ad Ancona e poi a Genova",
+   "sub": "Il sindaco del capoluogo marchigiano annuncia una permanenza di circa sei mesi prima del trasferimento in Liguria per manutenzione straordinaria",
+   "link": "https://www.adriaports.com/it/yachting/sailing-yacht-a-da-trieste-ad-ancona-e-poi-a-genova/",
+   "date": "Fri, 25 Dec 2026 22:55:19 +0000",
+   "kind": "news",
+   "relevant": true,
+   "severity": "bassa",
+   "category": null,
+   "ai": false
+  },
+  {
+   "id": "74ab6a6ad2e7",
+   "source": "AdriaPorts",
+   "title": "Interporto Padova, dividendo straordinario da quasi 20 milioni",
+   "sub": "La distribuzione nell’anno della cessione del70% del terminal a PSA e Logtainer e della fusione con Padova Hall",
+   "link": "https://www.adriaports.com/it/logistica/interporto-padova-dividendo-straordinario-da-quasi-20-milioni/",
+   "date": "Fri, 25 Dec 2026 21:51:25 +0000",
+   "kind": "news",
+   "relevant": true,
+   "severity": "bassa",
+   "category": null,
+   "ai": false
+  },
   {
    "id": "b141de4546ac",
    "source": "AdriaPorts",
@@ -110,45 +162,6 @@
    "sub": "La nuova infrastruttura aggiunge 200 metri, una rampa Ro-Ro e due binari ferroviari. Ottenuti 16 milioni dalla Ue",
    "link": "https://www.adriaports.com/it/shipping/porto-di-capodistria-inaugurata-la-banchina-12-da-429-milioni/",
    "date": "Wed, 23 Dec 2026 08:36:02 +0000",
-   "kind": "news",
-   "relevant": true,
-   "severity": "bassa",
-   "category": null,
-   "ai": false
-  },
-  {
-   "id": "e0a719209eb0",
-   "source": "AdriaPorts",
-   "title": "Porto di Trieste, al via rimozione forzata motrici senza targa",
-   "sub": "Operazione congiunta di Polizia stradale, Autorità portuale e Polizia locale",
-   "link": "https://www.adriaports.com/it/logistica/porto-di-trieste-al-via-rimozione-forzata-motrici-senza-targa/",
-   "date": "Wed, 23 Dec 2026 07:49:56 +0000",
-   "kind": "news",
-   "relevant": true,
-   "severity": "bassa",
-   "category": null,
-   "ai": false
-  },
-  {
-   "id": "ee8376c41b69",
-   "source": "AdriaPorts",
-   "title": "Trieste-Muggia, Ocean verso il subentro a Delfino Verde",
-   "sub": "Il gruppo armatoriale acquisterà inizialmente le motonavi per il servizio passeggeri, per poi costruire in proprio le nuove unità",
-   "link": "https://www.adriaports.com/it/shipping/trieste-muggia-ocean-verso-il-subentro-a-delfino-verde/",
-   "date": "Tue, 22 Dec 2026 17:06:41 +0000",
-   "kind": "news",
-   "relevant": true,
-   "severity": "bassa",
-   "category": null,
-   "ai": false
-  },
-  {
-   "id": "ee59b79b57d2",
-   "source": "AdriaPorts",
-   "title": "A Fincantieri-Vard ordine da oltre 300 milioni per due posacavi",
-   "sub": "La danese NCT Offshore commissiona due navi per le reti sottomarine in fibra ottica",
-   "link": "https://www.adriaports.com/it/cantieri/a-fincantieri-vard-ordine-da-oltre-300-milioni-per-due-posacavi/",
-   "date": "Tue, 22 Dec 2026 13:27:12 +0000",
    "kind": "news",
    "relevant": true,
    "severity": "bassa",
@@ -416,28 +429,28 @@
    "PLT": "green"
   },
   "fernetti": {
-   "total": 227,
-   "red": 209,
-   "green": 18,
+   "total": 222,
+   "red": 211,
+   "green": 11,
    "by_terminal": {
-    "PLT": 155,
+    "PLT": 144,
     "SAMER SEAPORTS TERMINALS": 70,
-    "T.I.M.T. - MOLO VI": 2
+    "T.I.M.T. - MOLO VI": 8
    }
   },
   "preavvisi": {
-   "total": 1148,
+   "total": 1147,
    "states": {
-    "PREAVVISO DOGANALE DA FARE": 975,
+    "PREAVVISO DOGANALE DA FARE": 974,
     "ACCETTATO DALLA DOGANA": 172,
     "ALTRO": 1
    },
    "by_terminal": {
     "TRIESTE MARINE TERMINAL": 821,
     "AREA DI FREEESTE": 173,
-    "PLT": 105,
-    "SAMER SEAPORTS TERMINALS": 29,
-    "T.I.M.T. - MOLO VI": 8,
+    "PLT": 106,
+    "SAMER SEAPORTS TERMINALS": 28,
+    "T.I.M.T. - MOLO VI": 7,
     "GOKBORA ADSP ABA 008": 7,
     "KORMAN MAG. 55": 2,
     "DONELLI MAG.57bis": 1,
@@ -448,24 +461,6 @@
  },
  "ais": {
   "ships": [
-   {
-    "name": "ARCTIC STAR",
-    "mmsi": 241952000,
-    "type": 80,
-    "length": 250,
-    "beam": 42,
-    "heading": 324,
-    "cog": 323.8,
-    "sog": 11.9,
-    "status": 0,
-    "destination": "ITTRS",
-    "eta": "12-27 00:30",
-    "source": "station",
-    "lat": 43.16553666666667,
-    "lon": 15.183021666666667,
-    "seen": "2026-12-26T09:35:48Z",
-    "flag": "GR"
-   },
    {
     "name": "10^ MRSC TRIESTE",
     "mmsi": 992476137,
@@ -481,7 +476,7 @@
     "source": "station",
     "lat": 45.6536,
     "lon": 13.7693,
-    "seen": "2026-12-26T09:30:58Z",
+    "seen": "2026-12-26T10:30:19Z",
     "flag": "IT"
    },
    {
@@ -540,7 +535,7 @@
    }
   ],
   "skipped_sources": 56,
-  "at": "2026-12-26T09:36+00:00",
+  "at": "2026-12-26T10:34+00:00",
   "attribution": "Open Waters AIS (https://openwaters.io/ais/); Open Waters AIS (https://openwaters.io/ais/). aisstream.io",
   "note": "Open Waters AIS, fotografia oraria dell'Adriatico"
  },
@@ -549,20 +544,6 @@
   "note": "Chiave TomTom non configurata"
  },
  "history": [
-  {
-   "ts": "2026-12-19T09:37:32.087617+00:00",
-   "fernetti": 240,
-   "fernetti_red": 218,
-   "preavvisi": 2320,
-   "ships": 15
-  },
-  {
-   "ts": "2026-12-19T10:32:05.888275+00:00",
-   "fernetti": 248,
-   "fernetti_red": 229,
-   "preavvisi": 2328,
-   "ships": 15
-  },
   {
    "ts": "2026-12-19T11:30:58.254516+00:00",
    "fernetti": 250,
@@ -1633,11 +1614,18 @@
    "fernetti_red": 209,
    "preavvisi": 1148,
    "ships": 12
+  },
+  {
+   "ts": "2026-12-26T10:34:06.223562+00:00",
+   "fernetti": 222,
+   "fernetti_red": 211,
+   "preavvisi": 1147,
+   "ships": 12
   }
  ],
  "stats": {
   "checked": 32,
-  "kept": 20,
+  "kept": 21,
   "sources": 9
  },
  "errors": [
