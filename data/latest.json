@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T23:33:21.899543+00:00",
+ "generated": "2026-12-26T00:55:06.637866+00:00",
  "dials": {
   "accesso": {
    "level": "good",
@@ -8,8 +8,8 @@
   },
   "fernetti": {
    "level": "warning",
-   "value": "227 mezzi fermi",
-   "note": "193 con semaforo rosso; diretti a PLT 156, Samer (Molo VI) 66, TIMT (Molo VI) 5"
+   "value": "226 mezzi fermi",
+   "note": "193 con semaforo rosso; diretti a PLT 156, Samer (Molo VI) 65, TIMT (Molo VI) 5"
   },
   "meteo": {
    "level": "warning",
@@ -401,12 +401,12 @@
    "PLT": "green"
   },
   "fernetti": {
-   "total": 227,
+   "total": 226,
    "red": 193,
-   "green": 34,
+   "green": 33,
    "by_terminal": {
     "PLT": 156,
-    "SAMER SEAPORTS TERMINALS": 66,
+    "SAMER SEAPORTS TERMINALS": 65,
     "T.I.M.T. - MOLO VI": 5
    }
   },
@@ -439,34 +439,34 @@
     "length": 140,
     "beam": 24,
     "heading": 326,
-    "cog": 318.7,
-    "sog": 10.4,
+    "cog": 317.5,
+    "sog": 10.6,
     "status": 0,
     "destination": "ITTRS",
     "eta": "12-26 19:00",
     "source": "station",
-    "lat": 42.88671333333333,
-    "lon": 15.514316666666668,
-    "seen": "2026-12-25T23:32:46Z",
+    "lat": 43.069665,
+    "lon": 15.293058333333333,
+    "seen": "2026-12-26T00:54:57Z",
     "flag": "NL"
    },
    {
-    "name": "ULUSOY-16",
-    "mmsi": 271050376,
-    "type": 70,
-    "length": 209,
-    "beam": 26,
-    "heading": 329,
-    "cog": 323.3,
-    "sog": 15.8,
-    "status": 0,
-    "destination": "ITTRS",
-    "eta": "12-26 10:45",
+    "name": "10^ MRSC TRIESTE",
+    "mmsi": 992476137,
+    "type": 1,
+    "length": null,
+    "beam": null,
+    "heading": null,
+    "cog": null,
+    "sog": null,
+    "status": null,
+    "destination": "",
+    "eta": "",
     "source": "station",
-    "lat": 43.31876666666667,
-    "lon": 14.938733333333333,
-    "seen": "2026-12-25T23:31:30Z",
-    "flag": "TR"
+    "lat": 45.6536,
+    "lon": 13.7693,
+    "seen": "2026-12-26T00:51:35Z",
+    "flag": "IT"
    },
    {
     "name": "BINA II",
@@ -523,8 +523,8 @@
     "flag": "AT"
    }
   ],
-  "skipped_sources": 56,
-  "at": "2026-12-25T23:33+00:00",
+  "skipped_sources": 55,
+  "at": "2026-12-26T00:55+00:00",
   "attribution": "Open Waters AIS (https://openwaters.io/ais/); Open Waters AIS (https://openwaters.io/ais/). aisstream.io",
   "note": "Open Waters AIS, fotografia oraria dell'Adriatico"
  },
@@ -533,13 +533,6 @@
   "note": "Chiave TomTom non configurata"
  },
  "history": [
-  {
-   "ts": "2026-12-19T00:52:54.014589+00:00",
-   "fernetti": 227,
-   "fernetti_red": 204,
-   "preavvisi": 2280,
-   "ships": 9
-  },
   {
    "ts": "2026-12-19T02:42:40.710485+00:00",
    "fernetti": 227,
@@ -1600,6 +1593,13 @@
   {
    "ts": "2026-12-25T23:33:21.899543+00:00",
    "fernetti": 227,
+   "fernetti_red": 193,
+   "preavvisi": 1144,
+   "ships": 9
+  },
+  {
+   "ts": "2026-12-26T00:55:06.637866+00:00",
+   "fernetti": 226,
    "fernetti_red": 193,
    "preavvisi": 1144,
    "ships": 9
