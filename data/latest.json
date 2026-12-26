@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T20:31:52.157022+00:00",
+ "generated": "2026-12-26T21:31:04.174661+00:00",
  "dials": {
   "accesso": {
    "level": "good",
@@ -8,8 +8,8 @@
   },
   "fernetti": {
    "level": "warning",
-   "value": "216 mezzi fermi",
-   "note": "171 con semaforo rosso; diretti a PLT 152, Samer (Molo VI) 60, TIMT (Molo VI) 4"
+   "value": "215 mezzi fermi",
+   "note": "178 con semaforo rosso; diretti a PLT 152, Samer (Molo VI) 59, TIMT (Molo VI) 4"
   },
   "meteo": {
    "level": "good",
@@ -34,7 +34,7 @@
   "navi": {
    "level": "info",
    "value": "12 navi",
-   "note": "In porto o in arrivo (Sinfomar); 4 segnali AIS nel Golfo"
+   "note": "In porto o in arrivo (Sinfomar); 3 segnali AIS nel Golfo"
   }
  },
  "items": [
@@ -429,12 +429,12 @@
    "PLT": "green"
   },
   "fernetti": {
-   "total": 216,
-   "red": 171,
-   "green": 45,
+   "total": 215,
+   "red": 178,
+   "green": 37,
    "by_terminal": {
     "PLT": 152,
-    "SAMER SEAPORTS TERMINALS": 60,
+    "SAMER SEAPORTS TERMINALS": 59,
     "T.I.M.T. - MOLO VI": 4
    }
   },
@@ -461,24 +461,6 @@
  },
  "ais": {
   "ships": [
-   {
-    "name": "10^ MRSC TRIESTE",
-    "mmsi": 992476137,
-    "type": 1,
-    "length": null,
-    "beam": null,
-    "heading": null,
-    "cog": null,
-    "sog": null,
-    "status": null,
-    "destination": "",
-    "eta": "",
-    "source": "station",
-    "lat": 45.6536,
-    "lon": 13.7693,
-    "seen": "2026-12-26T20:23:58Z",
-    "flag": "IT"
-   },
    {
     "name": "BINA II",
     "mmsi": 247393520,
@@ -534,8 +516,8 @@
     "flag": "AT"
    }
   ],
-  "skipped_sources": 58,
-  "at": "2026-12-26T20:31+00:00",
+  "skipped_sources": 60,
+  "at": "2026-12-26T21:31+00:00",
   "attribution": "Open Waters AIS (https://openwaters.io/ais/); Open Waters AIS (https://openwaters.io/ais/). aisstream.io",
   "note": "Open Waters AIS, fotografia oraria dell'Adriatico"
  },
@@ -544,13 +526,6 @@
   "note": "Chiave TomTom non configurata"
  },
  "history": [
-  {
-   "ts": "2026-12-19T21:29:03.808716+00:00",
-   "fernetti": 215,
-   "fernetti_red": 161,
-   "preavvisi": 2262,
-   "ships": 18
-  },
   {
    "ts": "2026-12-19T22:30:06.394717+00:00",
    "fernetti": 209,
@@ -1626,6 +1601,13 @@
    "ts": "2026-12-26T20:31:52.157022+00:00",
    "fernetti": 216,
    "fernetti_red": 171,
+   "preavvisi": 1143,
+   "ships": 12
+  },
+  {
+   "ts": "2026-12-26T21:31:04.174661+00:00",
+   "fernetti": 215,
+   "fernetti_red": 178,
    "preavvisi": 1143,
    "ships": 12
   }
