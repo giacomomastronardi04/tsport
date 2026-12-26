@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T01:55:08.913174+00:00",
+ "generated": "2026-12-26T02:45:10.033641+00:00",
  "dials": {
   "accesso": {
    "level": "good",
@@ -34,7 +34,7 @@
   "navi": {
    "level": "info",
    "value": "10 navi",
-   "note": "In porto o in arrivo (Sinfomar); 5 segnali AIS nel Golfo"
+   "note": "In porto o in arrivo (Sinfomar); 3 segnali AIS nel Golfo"
   }
  },
  "items": [
@@ -442,42 +442,6 @@
  "ais": {
   "ships": [
    {
-    "name": "ROLLDOCK SUN",
-    "mmsi": 244615929,
-    "type": 79,
-    "length": 140,
-    "beam": 24,
-    "heading": 327,
-    "cog": 321.2,
-    "sog": 11.2,
-    "status": 0,
-    "destination": "ITTRS",
-    "eta": "12-26 19:00",
-    "source": "station",
-    "lat": 43.200235,
-    "lon": 15.13854,
-    "seen": "2026-12-26T01:52:16Z",
-    "flag": "NL"
-   },
-   {
-    "name": "10^ MRSC TRIESTE",
-    "mmsi": 992476137,
-    "type": 1,
-    "length": null,
-    "beam": null,
-    "heading": null,
-    "cog": null,
-    "sog": null,
-    "status": null,
-    "destination": "",
-    "eta": "",
-    "source": "station",
-    "lat": 45.6536,
-    "lon": 13.7693,
-    "seen": "2026-12-26T01:50:56Z",
-    "flag": "IT"
-   },
-   {
     "name": "BINA II",
     "mmsi": 247393520,
     "type": 37,
@@ -532,8 +496,8 @@
     "flag": "AT"
    }
   ],
-  "skipped_sources": 55,
-  "at": "2026-12-26T01:55+00:00",
+  "skipped_sources": 56,
+  "at": "2026-12-26T02:45+00:00",
   "attribution": "Open Waters AIS (https://openwaters.io/ais/); Open Waters AIS (https://openwaters.io/ais/). aisstream.io",
   "note": "Open Waters AIS, fotografia oraria dell'Adriatico"
  },
@@ -542,13 +506,6 @@
   "note": "Chiave TomTom non configurata"
  },
  "history": [
-  {
-   "ts": "2026-12-19T02:42:40.710485+00:00",
-   "fernetti": 227,
-   "fernetti_red": 205,
-   "preavvisi": 2282,
-   "ships": 9
-  },
   {
    "ts": "2026-12-19T03:39:48.996960+00:00",
    "fernetti": 227,
@@ -1615,6 +1572,13 @@
   },
   {
    "ts": "2026-12-26T01:55:08.913174+00:00",
+   "fernetti": 226,
+   "fernetti_red": 193,
+   "preavvisi": 1144,
+   "ships": 10
+  },
+  {
+   "ts": "2026-12-26T02:45:10.033641+00:00",
    "fernetti": 226,
    "fernetti_red": 193,
    "preavvisi": 1144,
