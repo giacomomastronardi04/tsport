@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T18:39:26.884252+00:00",
+ "generated": "2026-12-26T19:35:39.173977+00:00",
  "dials": {
   "accesso": {
    "level": "good",
@@ -8,8 +8,8 @@
   },
   "fernetti": {
    "level": "warning",
-   "value": "226 mezzi fermi",
-   "note": "179 con semaforo rosso; diretti a PLT 151, Samer (Molo VI) 71, TIMT (Molo VI) 4"
+   "value": "223 mezzi fermi",
+   "note": "170 con semaforo rosso; diretti a PLT 151, Samer (Molo VI) 68, TIMT (Molo VI) 4"
   },
   "meteo": {
    "level": "good",
@@ -34,7 +34,7 @@
   "navi": {
    "level": "info",
    "value": "12 navi",
-   "note": "In porto o in arrivo (Sinfomar); 4 segnali AIS nel Golfo"
+   "note": "In porto o in arrivo (Sinfomar); 3 segnali AIS nel Golfo"
   }
  },
  "items": [
@@ -429,19 +429,19 @@
    "PLT": "green"
   },
   "fernetti": {
-   "total": 226,
-   "red": 179,
-   "green": 47,
+   "total": 223,
+   "red": 170,
+   "green": 53,
    "by_terminal": {
     "PLT": 151,
-    "SAMER SEAPORTS TERMINALS": 71,
+    "SAMER SEAPORTS TERMINALS": 68,
     "T.I.M.T. - MOLO VI": 4
    }
   },
   "preavvisi": {
-   "total": 1142,
+   "total": 1143,
    "states": {
-    "PREAVVISO DOGANALE DA FARE": 969,
+    "PREAVVISO DOGANALE DA FARE": 970,
     "ACCETTATO DALLA DOGANA": 172,
     "ALTRO": 1
    },
@@ -449,7 +449,7 @@
     "TRIESTE MARINE TERMINAL": 821,
     "AREA DI FREEESTE": 173,
     "PLT": 104,
-    "SAMER SEAPORTS TERMINALS": 26,
+    "SAMER SEAPORTS TERMINALS": 27,
     "GOKBORA ADSP ABA 008": 7,
     "T.I.M.T. - MOLO VI": 6,
     "KORMAN MAG. 55": 2,
@@ -461,24 +461,6 @@
  },
  "ais": {
   "ships": [
-   {
-    "name": "10^ MRSC TRIESTE",
-    "mmsi": 992476137,
-    "type": 1,
-    "length": null,
-    "beam": null,
-    "heading": null,
-    "cog": null,
-    "sog": null,
-    "status": null,
-    "destination": "",
-    "eta": "",
-    "source": "station",
-    "lat": 45.6536,
-    "lon": 13.7693,
-    "seen": "2026-12-26T18:37:38Z",
-    "flag": "IT"
-   },
    {
     "name": "BINA II",
     "mmsi": 247393520,
@@ -534,8 +516,8 @@
     "flag": "AT"
    }
   ],
-  "skipped_sources": 58,
-  "at": "2026-12-26T18:39+00:00",
+  "skipped_sources": 59,
+  "at": "2026-12-26T19:35+00:00",
   "attribution": "Open Waters AIS (https://openwaters.io/ais/); Open Waters AIS (https://openwaters.io/ais/). aisstream.io",
   "note": "Open Waters AIS, fotografia oraria dell'Adriatico"
  },
@@ -544,13 +526,6 @@
   "note": "Chiave TomTom non configurata"
  },
  "history": [
-  {
-   "ts": "2026-12-19T19:33:41.245009+00:00",
-   "fernetti": 228,
-   "fernetti_red": 209,
-   "preavvisi": 2263,
-   "ships": 18
-  },
   {
    "ts": "2026-12-19T20:31:42.605299+00:00",
    "fernetti": 225,
@@ -1628,6 +1603,13 @@
    "fernetti_red": 179,
    "preavvisi": 1142,
    "ships": 12
+  },
+  {
+   "ts": "2026-12-26T19:35:39.173977+00:00",
+   "fernetti": 223,
+   "fernetti_red": 170,
+   "preavvisi": 1143,
+   "ships": 12
   }
  ],
  "stats": {
@@ -1636,6 +1618,7 @@
   "sources": 9
  },
  "errors": [
-  "scioperi: 404 Client Error: Not Found for url: https://scioperi.mit.gov.it:443/mit2/public/scioperi/rss"
+  "scioperi: 404 Client Error: Not Found for url: https://scioperi.mit.gov.it:443/mit2/public/scioperi/rss",
+  "ferrovia: 403 Client Error: Forbidden for url: https://www.rfi.it/it/news-e-media/infomobilita.html"
  ]
 }
