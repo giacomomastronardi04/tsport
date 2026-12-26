@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T00:55:06.637866+00:00",
+ "generated": "2026-12-26T01:55:08.913174+00:00",
  "dials": {
   "accesso": {
    "level": "good",
@@ -33,7 +33,7 @@
   },
   "navi": {
    "level": "info",
-   "value": "9 navi",
+   "value": "10 navi",
    "note": "In porto o in arrivo (Sinfomar); 5 segnali AIS nel Golfo"
   }
  },
@@ -332,6 +332,15 @@
     "to": "Rotterdam"
    },
    {
+    "name": "KRITI JOURNEY",
+    "type": "TANKER",
+    "agent": "ABSIRTOSPED",
+    "terminal": "SIOT",
+    "berth": "SIOT",
+    "from": "Az Zawiyah",
+    "to": "Piraeus"
+   },
+   {
     "name": "SOHO SQUARE",
     "type": "TANKER",
     "agent": "GFC SHIPPING",
@@ -438,16 +447,16 @@
     "type": 79,
     "length": 140,
     "beam": 24,
-    "heading": 326,
-    "cog": 317.5,
-    "sog": 10.6,
+    "heading": 327,
+    "cog": 321.2,
+    "sog": 11.2,
     "status": 0,
     "destination": "ITTRS",
     "eta": "12-26 19:00",
     "source": "station",
-    "lat": 43.069665,
-    "lon": 15.293058333333333,
-    "seen": "2026-12-26T00:54:57Z",
+    "lat": 43.200235,
+    "lon": 15.13854,
+    "seen": "2026-12-26T01:52:16Z",
     "flag": "NL"
    },
    {
@@ -465,7 +474,7 @@
     "source": "station",
     "lat": 45.6536,
     "lon": 13.7693,
-    "seen": "2026-12-26T00:51:35Z",
+    "seen": "2026-12-26T01:50:56Z",
     "flag": "IT"
    },
    {
@@ -524,7 +533,7 @@
    }
   ],
   "skipped_sources": 55,
-  "at": "2026-12-26T00:55+00:00",
+  "at": "2026-12-26T01:55+00:00",
   "attribution": "Open Waters AIS (https://openwaters.io/ais/); Open Waters AIS (https://openwaters.io/ais/). aisstream.io",
   "note": "Open Waters AIS, fotografia oraria dell'Adriatico"
  },
@@ -1603,6 +1612,13 @@
    "fernetti_red": 193,
    "preavvisi": 1144,
    "ships": 9
+  },
+  {
+   "ts": "2026-12-26T01:55:08.913174+00:00",
+   "fernetti": 226,
+   "fernetti_red": 193,
+   "preavvisi": 1144,
+   "ships": 10
   }
  ],
  "stats": {
