@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T08:42:18.745084+00:00",
+ "generated": "2026-12-27T09:37:55.303566+00:00",
  "dials": {
   "accesso": {
    "level": "good",
@@ -8,8 +8,8 @@
   },
   "fernetti": {
    "level": "warning",
-   "value": "204 mezzi fermi",
-   "note": "172 con semaforo rosso; diretti a PLT 148, Samer (Molo VI) 52, TIMT (Molo VI) 4"
+   "value": "198 mezzi fermi",
+   "note": "173 con semaforo rosso; diretti a PLT 146, Samer (Molo VI) 48, TIMT (Molo VI) 4"
   },
   "meteo": {
    "level": "good",
@@ -33,11 +33,24 @@
   },
   "navi": {
    "level": "info",
-   "value": "13 navi",
+   "value": "12 navi",
    "note": "In porto o in arrivo (Sinfomar); 3 segnali AIS nel Golfo"
   }
  },
  "items": [
+  {
+   "id": "e946d4c68115",
+   "source": "AdriaPorts",
+   "title": "Porti, al via il rinnovo del contratto nazionale",
+   "sub": "Salario, sicurezza e qualità dell’occupazione al centro della piattaforma sindacale per oltre 20 mila lavoratori",
+   "link": "https://www.adriaports.com/it/shipping/porti-al-via-il-rinnovo-del-contratto-nazionale/",
+   "date": "Sun, 27 Dec 2026 08:56:51 +0000",
+   "kind": "news",
+   "relevant": true,
+   "severity": "bassa",
+   "category": null,
+   "ai": false
+  },
   {
    "id": "7663d904ab21",
    "source": "AdriaPorts",
@@ -149,19 +162,6 @@
    "sub": "Investimenti in quattro regioni italiane, tra le quali il Friuli Venezia Giulia, entro il 2030",
    "link": "https://www.adriaports.com/it/cantieri/fincantieri-dalla-bei-40-milioni-per-le-navi-intelligenti/",
    "date": "Wed, 23 Dec 2026 14:47:56 +0000",
-   "kind": "news",
-   "relevant": true,
-   "severity": "bassa",
-   "category": null,
-   "ai": false
-  },
-  {
-   "id": "689af6773820",
-   "source": "AdriaPorts",
-   "title": "Porto di Capodistria, inaugurata la Banchina 12 da 42,9 milioni",
-   "sub": "La nuova infrastruttura aggiunge 200 metri, una rampa Ro-Ro e due binari ferroviari. Ottenuti 16 milioni dalla Ue",
-   "link": "https://www.adriaports.com/it/shipping/porto-di-capodistria-inaugurata-la-banchina-12-da-429-milioni/",
-   "date": "Wed, 23 Dec 2026 08:36:02 +0000",
    "kind": "news",
    "relevant": true,
    "severity": "bassa",
@@ -369,15 +369,6 @@
     "to": "Piraeus"
    },
    {
-    "name": "SOHO SQUARE",
-    "type": "TANKER",
-    "agent": "GFC SHIPPING",
-    "terminal": "SIOT",
-    "berth": "SIOT",
-    "from": "Sidi Kerir Terminal",
-    "to": "Malta (Valletta)"
-   },
-   {
     "name": "ARK FUTURA",
     "type": "RORO",
     "agent": "SAMER & CO SHIPPING",
@@ -438,12 +429,12 @@
    "PLT": "green"
   },
   "fernetti": {
-   "total": 204,
-   "red": 172,
-   "green": 32,
+   "total": 198,
+   "red": 173,
+   "green": 25,
    "by_terminal": {
-    "PLT": 148,
-    "SAMER SEAPORTS TERMINALS": 52,
+    "PLT": 146,
+    "SAMER SEAPORTS TERMINALS": 48,
     "T.I.M.T. - MOLO VI": 4
    }
   },
@@ -524,7 +515,7 @@
    }
   ],
   "skipped_sources": 61,
-  "at": "2026-12-27T08:42+00:00",
+  "at": "2026-12-27T09:37+00:00",
   "attribution": "Open Waters AIS (https://openwaters.io/ais/); Open Waters AIS (https://openwaters.io/ais/). aisstream.io",
   "note": "Open Waters AIS, fotografia oraria dell'Adriatico"
  },
@@ -533,13 +524,6 @@
   "note": "Chiave TomTom non configurata"
  },
  "history": [
-  {
-   "ts": "2026-12-20T09:34:50.808050+00:00",
-   "fernetti": 199,
-   "fernetti_red": 157,
-   "preavvisi": 1899,
-   "ships": 16
-  },
   {
    "ts": "2026-12-20T10:31:50.480094+00:00",
    "fernetti": 199,
@@ -1617,6 +1601,13 @@
    "fernetti_red": 172,
    "preavvisi": 715,
    "ships": 13
+  },
+  {
+   "ts": "2026-12-27T09:37:55.303566+00:00",
+   "fernetti": 198,
+   "fernetti_red": 173,
+   "preavvisi": 715,
+   "ships": 12
   }
  ],
  "stats": {
