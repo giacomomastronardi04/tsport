@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T13:45:41.253737+00:00",
+ "generated": "2026-12-27T14:32:43.116274+00:00",
  "dials": {
   "accesso": {
    "level": "good",
@@ -8,8 +8,8 @@
   },
   "fernetti": {
    "level": "warning",
-   "value": "181 mezzi fermi",
-   "note": "164 con semaforo rosso; diretti a PLT 138, Samer (Molo VI) 39, TIMT (Molo VI) 4"
+   "value": "179 mezzi fermi",
+   "note": "164 con semaforo rosso; diretti a PLT 138, Samer (Molo VI) 37, TIMT (Molo VI) 4"
   },
   "meteo": {
    "level": "good",
@@ -333,15 +333,6 @@
     "to": "Rotterdam"
    },
    {
-    "name": "INCRA",
-    "type": "GENERAL CARGO",
-    "agent": "DE PALO",
-    "terminal": "ADRIATERMINAL",
-    "berth": "12",
-    "from": "St Nicolas",
-    "to": "Split"
-   },
-   {
     "name": "KRITI SAMARIA",
     "type": "TANKER",
     "agent": "ISS TOSITTI",
@@ -349,6 +340,15 @@
     "berth": "",
     "from": "Mersa El Hamra",
     "to": "Piraeus"
+   },
+   {
+    "name": "INCRA",
+    "type": "GENERAL CARGO",
+    "agent": "DE PALO",
+    "terminal": "ADRIATERMINAL",
+    "berth": "12",
+    "from": "St Nicolas",
+    "to": "Split"
    },
    {
     "name": "ARCTIC STAR",
@@ -447,24 +447,24 @@
    "PLT": "green"
   },
   "fernetti": {
-   "total": 181,
+   "total": 179,
    "red": 164,
-   "green": 17,
+   "green": 15,
    "by_terminal": {
     "PLT": 138,
-    "SAMER SEAPORTS TERMINALS": 39,
+    "SAMER SEAPORTS TERMINALS": 37,
     "T.I.M.T. - MOLO VI": 4
    }
   },
   "preavvisi": {
-   "total": 714,
+   "total": 715,
    "states": {
-    "PREAVVISO DOGANALE DA FARE": 670,
+    "PREAVVISO DOGANALE DA FARE": 671,
     "ACCETTATO DALLA DOGANA": 44
    },
    "by_terminal": {
     "TRIESTE MARINE TERMINAL": 538,
-    "PLT": 90,
+    "PLT": 91,
     "AREA DI FREEESTE": 44,
     "SAMER SEAPORTS TERMINALS": 26,
     "T.I.M.T. - MOLO VI": 6,
@@ -492,7 +492,7 @@
     "source": "station",
     "lat": 45.6536,
     "lon": 13.7693,
-    "seen": "2026-12-27T13:42:48Z",
+    "seen": "2026-12-27T14:31:11Z",
     "flag": "IT"
    },
    {
@@ -550,8 +550,8 @@
     "flag": "AT"
    }
   ],
-  "skipped_sources": 60,
-  "at": "2026-12-27T13:45+00:00",
+  "skipped_sources": 59,
+  "at": "2026-12-27T14:32+00:00",
   "attribution": "Open Waters AIS (https://openwaters.io/ais/); Open Waters AIS (https://openwaters.io/ais/). aisstream.io",
   "note": "Open Waters AIS, fotografia oraria dell'Adriatico"
  },
@@ -560,13 +560,6 @@
   "note": "Chiave TomTom non configurata"
  },
  "history": [
-  {
-   "ts": "2026-12-20T13:51:35.529103+00:00",
-   "fernetti": 184,
-   "fernetti_red": 152,
-   "preavvisi": 1899,
-   "ships": 16
-  },
   {
    "ts": "2026-12-20T14:47:07.661608+00:00",
    "fernetti": 184,
@@ -1650,6 +1643,13 @@
    "fernetti": 181,
    "fernetti_red": 164,
    "preavvisi": 714,
+   "ships": 14
+  },
+  {
+   "ts": "2026-12-27T14:32:43.116274+00:00",
+   "fernetti": 179,
+   "fernetti_red": 164,
+   "preavvisi": 715,
    "ships": 14
   }
  ],
