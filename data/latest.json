@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T09:37:55.303566+00:00",
+ "generated": "2026-12-27T10:33:46.695561+00:00",
  "dials": {
   "accesso": {
    "level": "good",
@@ -8,8 +8,8 @@
   },
   "fernetti": {
    "level": "warning",
-   "value": "198 mezzi fermi",
-   "note": "173 con semaforo rosso; diretti a PLT 146, Samer (Molo VI) 48, TIMT (Molo VI) 4"
+   "value": "192 mezzi fermi",
+   "note": "172 con semaforo rosso; diretti a PLT 143, Samer (Molo VI) 45, TIMT (Molo VI) 4"
   },
   "meteo": {
    "level": "good",
@@ -33,11 +33,24 @@
   },
   "navi": {
    "level": "info",
-   "value": "12 navi",
-   "note": "In porto o in arrivo (Sinfomar); 3 segnali AIS nel Golfo"
+   "value": "13 navi",
+   "note": "In porto o in arrivo (Sinfomar); 4 segnali AIS nel Golfo"
   }
  },
  "items": [
+  {
+   "id": "753b703bc978",
+   "source": "AdriaPorts",
+   "title": "Hormuz, nuovi attacchi alle navi e traffico ancora ridotto dell’80%L’",
+   "sub": "Iran denuncia altre petroliere in fiamme, a causa delle mine navali. Baghdad stima perdite per oltre 700 milioni di dollari",
+   "link": "https://www.adriaports.com/it/news/hormuz-nuovi-attacchi-alle-navi-e-traffico-ancora-ridotto-dell80/",
+   "date": "Sun, 27 Dec 2026 10:14:52 +0000",
+   "kind": "news",
+   "relevant": true,
+   "severity": "bassa",
+   "category": null,
+   "ai": false
+  },
   {
    "id": "e946d4c68115",
    "source": "AdriaPorts",
@@ -149,19 +162,6 @@
    "sub": "Dal 1 gennaio 2027 aumentano del 60% le frequenze del servizio intermodale con prosecuzioni verso la Scandinavia",
    "link": "https://www.adriaports.com/it/logistica/kombiverkehr-potenzia-collegamenti-ferroviari-tra-verona-e-lubecca/",
    "date": "Wed, 23 Dec 2026 22:39:41 +0000",
-   "kind": "news",
-   "relevant": true,
-   "severity": "bassa",
-   "category": null,
-   "ai": false
-  },
-  {
-   "id": "6a3b21a198a3",
-   "source": "AdriaPorts",
-   "title": "Fincantieri, dalla BEI 40 milioni per le navi intelligenti",
-   "sub": "Investimenti in quattro regioni italiane, tra le quali il Friuli Venezia Giulia, entro il 2030",
-   "link": "https://www.adriaports.com/it/cantieri/fincantieri-dalla-bei-40-milioni-per-le-navi-intelligenti/",
-   "date": "Wed, 23 Dec 2026 14:47:56 +0000",
    "kind": "news",
    "relevant": true,
    "severity": "bassa",
@@ -342,6 +342,15 @@
     "to": "Piraeus"
    },
    {
+    "name": "INCRA",
+    "type": "GENERAL CARGO",
+    "agent": "DE PALO",
+    "terminal": "ADRIATERMINAL",
+    "berth": "12",
+    "from": "St Nicolas",
+    "to": "Split"
+   },
+   {
     "name": "OLYMPOS SEAWAYS",
     "type": "RORO",
     "agent": "SAMER & CO SHIPPING",
@@ -429,12 +438,12 @@
    "PLT": "green"
   },
   "fernetti": {
-   "total": 198,
-   "red": 173,
-   "green": 25,
+   "total": 192,
+   "red": 172,
+   "green": 20,
    "by_terminal": {
-    "PLT": 146,
-    "SAMER SEAPORTS TERMINALS": 48,
+    "PLT": 143,
+    "SAMER SEAPORTS TERMINALS": 45,
     "T.I.M.T. - MOLO VI": 4
    }
   },
@@ -459,6 +468,24 @@
  },
  "ais": {
   "ships": [
+   {
+    "name": "10^ MRSC TRIESTE",
+    "mmsi": 992476137,
+    "type": 1,
+    "length": null,
+    "beam": null,
+    "heading": null,
+    "cog": null,
+    "sog": null,
+    "status": null,
+    "destination": "",
+    "eta": "",
+    "source": "station",
+    "lat": 45.6536,
+    "lon": 13.7693,
+    "seen": "2026-12-27T10:32:43Z",
+    "flag": "IT"
+   },
    {
     "name": "BINA II",
     "mmsi": 247393520,
@@ -514,8 +541,8 @@
     "flag": "AT"
    }
   ],
-  "skipped_sources": 61,
-  "at": "2026-12-27T09:37+00:00",
+  "skipped_sources": 58,
+  "at": "2026-12-27T10:33+00:00",
   "attribution": "Open Waters AIS (https://openwaters.io/ais/); Open Waters AIS (https://openwaters.io/ais/). aisstream.io",
   "note": "Open Waters AIS, fotografia oraria dell'Adriatico"
  },
@@ -524,13 +551,6 @@
   "note": "Chiave TomTom non configurata"
  },
  "history": [
-  {
-   "ts": "2026-12-20T10:31:50.480094+00:00",
-   "fernetti": 199,
-   "fernetti_red": 158,
-   "preavvisi": 1899,
-   "ships": 16
-  },
   {
    "ts": "2026-12-20T11:30:49.897053+00:00",
    "fernetti": 194,
@@ -1608,6 +1628,13 @@
    "fernetti_red": 173,
    "preavvisi": 715,
    "ships": 12
+  },
+  {
+   "ts": "2026-12-27T10:33:46.695561+00:00",
+   "fernetti": 192,
+   "fernetti_red": 172,
+   "preavvisi": 715,
+   "ships": 13
   }
  ],
  "stats": {
