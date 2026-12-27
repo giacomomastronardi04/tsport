@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T17:30:35.513154+00:00",
+ "generated": "2026-12-27T18:39:51.792871+00:00",
  "dials": {
   "accesso": {
    "level": "good",
@@ -8,8 +8,8 @@
   },
   "fernetti": {
    "level": "warning",
-   "value": "176 mezzi fermi",
-   "note": "162 con semaforo rosso; diretti a PLT 135, Samer (Molo VI) 37, TIMT (Molo VI) 4"
+   "value": "175 mezzi fermi",
+   "note": "162 con semaforo rosso; diretti a PLT 134, Samer (Molo VI) 37, TIMT (Molo VI) 4"
   },
   "meteo": {
    "level": "good",
@@ -33,7 +33,7 @@
   },
   "navi": {
    "level": "info",
-   "value": "14 navi",
+   "value": "13 navi",
    "note": "In porto o in arrivo (Sinfomar); 3 segnali AIS nel Golfo"
   }
  },
@@ -360,15 +360,6 @@
     "to": "Piraeus"
    },
    {
-    "name": "OLYMPOS SEAWAYS",
-    "type": "RORO",
-    "agent": "SAMER & CO SHIPPING",
-    "terminal": "SST - SAMER SEAPORT",
-    "berth": "31",
-    "from": "Mersin",
-    "to": "Mersin"
-   },
-   {
     "name": "ECO MEDITERRANEA",
     "type": "RORO",
     "agent": "PARISI",
@@ -447,11 +438,11 @@
    "PLT": "green"
   },
   "fernetti": {
-   "total": 176,
+   "total": 175,
    "red": 162,
-   "green": 14,
+   "green": 13,
    "by_terminal": {
-    "PLT": 135,
+    "PLT": 134,
     "SAMER SEAPORTS TERMINALS": 37,
     "T.I.M.T. - MOLO VI": 4
    }
@@ -532,8 +523,8 @@
     "flag": "AT"
    }
   ],
-  "skipped_sources": 61,
-  "at": "2026-12-27T17:30+00:00",
+  "skipped_sources": 60,
+  "at": "2026-12-27T18:39+00:00",
   "attribution": "Open Waters AIS (https://openwaters.io/ais/); Open Waters AIS (https://openwaters.io/ais/). aisstream.io",
   "note": "Open Waters AIS, fotografia oraria dell'Adriatico"
  },
@@ -542,13 +533,6 @@
   "note": "Chiave TomTom non configurata"
  },
  "history": [
-  {
-   "ts": "2026-12-20T17:50:11.719691+00:00",
-   "fernetti": 174,
-   "fernetti_red": 147,
-   "preavvisi": 1899,
-   "ships": 14
-  },
   {
    "ts": "2026-12-20T19:39:39.653226+00:00",
    "fernetti": 173,
@@ -1633,6 +1617,13 @@
    "fernetti_red": 162,
    "preavvisi": 715,
    "ships": 14
+  },
+  {
+   "ts": "2026-12-27T18:39:51.792871+00:00",
+   "fernetti": 175,
+   "fernetti_red": 162,
+   "preavvisi": 715,
+   "ships": 13
   }
  ],
  "stats": {
