@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T03:48:32.174495+00:00",
+ "generated": "2026-12-27T04:48:40.472853+00:00",
  "dials": {
   "accesso": {
    "level": "good",
@@ -34,7 +34,7 @@
   "navi": {
    "level": "info",
    "value": "10 navi",
-   "note": "In porto o in arrivo (Sinfomar); 4 segnali AIS nel Golfo"
+   "note": "In porto o in arrivo (Sinfomar); 5 segnali AIS nel Golfo"
   }
  },
  "items": [
@@ -442,6 +442,24 @@
  "ais": {
   "ships": [
    {
+    "name": "ARCHELAOS",
+    "mmsi": 538012582,
+    "type": 80,
+    "length": 274,
+    "beam": 48,
+    "heading": 307,
+    "cog": 308.6,
+    "sog": 13,
+    "status": 0,
+    "destination": "EXXON TRIESTE",
+    "eta": "12-27 23:59",
+    "source": "station",
+    "lat": 42.64932666666667,
+    "lon": 15.660801666666666,
+    "seen": "2026-12-27T04:48:28Z",
+    "flag": "MH"
+   },
+   {
     "name": "10^ MRSC TRIESTE",
     "mmsi": 992476137,
     "type": 1,
@@ -456,7 +474,7 @@
     "source": "station",
     "lat": 45.6536,
     "lon": 13.7693,
-    "seen": "2026-12-27T03:35:12Z",
+    "seen": "2026-12-27T04:48:32Z",
     "flag": "IT"
    },
    {
@@ -514,8 +532,8 @@
     "flag": "AT"
    }
   ],
-  "skipped_sources": 60,
-  "at": "2026-12-27T03:48+00:00",
+  "skipped_sources": 59,
+  "at": "2026-12-27T04:48+00:00",
   "attribution": "Open Waters AIS (https://openwaters.io/ais/); Open Waters AIS (https://openwaters.io/ais/). aisstream.io",
   "note": "Open Waters AIS, fotografia oraria dell'Adriatico"
  },
@@ -524,13 +542,6 @@
   "note": "Chiave TomTom non configurata"
  },
  "history": [
-  {
-   "ts": "2026-12-20T04:39:07.517847+00:00",
-   "fernetti": 206,
-   "fernetti_red": 174,
-   "preavvisi": 1899,
-   "ships": 16
-  },
   {
    "ts": "2026-12-20T05:34:19.060784+00:00",
    "fernetti": 206,
@@ -1608,6 +1619,13 @@
    "fernetti_red": 181,
    "preavvisi": 714,
    "ships": 10
+  },
+  {
+   "ts": "2026-12-27T04:48:40.472853+00:00",
+   "fernetti": 209,
+   "fernetti_red": 181,
+   "preavvisi": 714,
+   "ships": 10
   }
  ],
  "stats": {
@@ -1616,6 +1634,7 @@
   "sources": 9
  },
  "errors": [
-  "scioperi: 404 Client Error: Not Found for url: https://scioperi.mit.gov.it:443/mit2/public/scioperi/rss"
+  "scioperi: 404 Client Error: Not Found for url: https://scioperi.mit.gov.it:443/mit2/public/scioperi/rss",
+  "ferrovia: 403 Client Error: Forbidden for url: https://www.rfi.it/it/news-e-media/infomobilita.html"
  ]
 }
