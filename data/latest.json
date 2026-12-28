@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T21:38:27.531054+00:00",
+ "generated": "2026-12-28T22:42:08.079914+00:00",
  "dials": {
   "accesso": {
    "level": "good",
@@ -463,14 +463,14 @@
    }
   },
   "preavvisi": {
-   "total": 652,
+   "total": 654,
    "states": {
-    "PREAVVISO DOGANALE DA FARE": 610,
+    "PREAVVISO DOGANALE DA FARE": 612,
     "ACCETTATO DALLA DOGANA": 42
    },
    "by_terminal": {
     "TRIESTE MARINE TERMINAL": 482,
-    "PLT": 78,
+    "PLT": 80,
     "AREA DI FREEESTE": 40,
     "SAMER SEAPORTS TERMINALS": 21,
     "T.I.M.T. - MOLO VI": 20,
@@ -504,7 +504,7 @@
    }
   ],
   "skipped_sources": 59,
-  "at": "2026-12-28T21:38+00:00",
+  "at": "2026-12-28T22:42+00:00",
   "attribution": "Open Waters AIS (https://openwaters.io/ais/); Open Waters AIS (https://openwaters.io/ais/). aisstream.io",
   "note": "Open Waters AIS, fotografia oraria dell'Adriatico"
  },
@@ -513,20 +513,6 @@
   "note": "Chiave TomTom non configurata"
  },
  "history": [
-  {
-   "ts": "2026-12-21T21:39:19.433371+00:00",
-   "fernetti": 237,
-   "fernetti_red": 216,
-   "preavvisi": 1981,
-   "ships": 14
-  },
-  {
-   "ts": "2026-12-21T22:38:53.228505+00:00",
-   "fernetti": 237,
-   "fernetti_red": 173,
-   "preavvisi": 1980,
-   "ships": 14
-  },
   {
    "ts": "2026-12-21T23:35:01.705224+00:00",
    "fernetti": 237,
@@ -1652,6 +1638,13 @@
    "fernetti": 187,
    "fernetti_red": 165,
    "preavvisi": 652,
+   "ships": 12
+  },
+  {
+   "ts": "2026-12-28T22:42:08.079914+00:00",
+   "fernetti": 187,
+   "fernetti_red": 165,
+   "preavvisi": 654,
    "ships": 12
   }
  ],
