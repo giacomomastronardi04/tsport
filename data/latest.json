@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T23:31:04.430399+00:00",
+ "generated": "2026-12-28T00:59:57.937322+00:00",
  "dials": {
   "accesso": {
    "level": "good",
@@ -38,6 +38,32 @@
   }
  },
  "items": [
+  {
+   "id": "8d415bcfa92e",
+   "source": "AdriaPorts",
+   "title": "Capodistria, 30 milioni per le infrastrutture del terminal container",
+   "sub": "Nuove officine, parcheggi per i mezzi operativi e stazioni di ricarica per veicoli elettrici. Investimento interamente a carico di Luka Koper",
+   "link": "https://www.adriaports.com/it/shipping/capodistria-30-milioni-per-le-infrastrutture-del-terminal-container/",
+   "date": "Sun, 27 Dec 2026 23:59:19 +0000",
+   "kind": "news",
+   "relevant": true,
+   "severity": "bassa",
+   "category": null,
+   "ai": false
+  },
+  {
+   "id": "1d2a679f4d57",
+   "source": "AdriaPorts",
+   "title": "Container, traffici verso il record di 200 milioni di Teu nel ’26",
+   "sub": "A ottobre 17,89 milioni, nuovo massimo mensile. HMM e COSCO crescono più del mercato, ritorno delle navi a Suez",
+   "link": "https://www.adriaports.com/it/news/container-traffici-verso-il-record-di-200-milioni-di-teu-nel-26/",
+   "date": "Sun, 27 Dec 2026 23:53:11 +0000",
+   "kind": "news",
+   "relevant": true,
+   "severity": "bassa",
+   "category": null,
+   "ai": false
+  },
   {
    "id": "753b703bc978",
    "source": "AdriaPorts",
@@ -136,32 +162,6 @@
    "sub": "Dal 28 al 30 dicembre stop alla circolazione ferroviaria fino a Bivio d’Aurisina",
    "link": "https://www.adriaports.com/it/ferrovie/porto-di-trieste-lavori-rfi-a-campo-marzio-e-al-futuro-varco-5/",
    "date": "Thu, 24 Dec 2026 10:12:23 +0000",
-   "kind": "news",
-   "relevant": true,
-   "severity": "bassa",
-   "category": null,
-   "ai": false
-  },
-  {
-   "id": "25d43ad27a73",
-   "source": "AdriaPorts",
-   "title": "Mezzi pesanti, nel 2027 previsti 81 giorni di divieto",
-   "sub": "Il Ministero introduce due giornate di stop in più rispetto al '26. Più restrizioni in autunno, nuove regole per merci pericolose",
-   "link": "https://www.adriaports.com/it/logistica/mezzi-pesanti-nel-2027-previsti-81-giorni-di-divieto/",
-   "date": "Thu, 24 Dec 2026 09:59:22 +0000",
-   "kind": "news",
-   "relevant": true,
-   "severity": "bassa",
-   "category": null,
-   "ai": false
-  },
-  {
-   "id": "0ddb06c4c1a1",
-   "source": "AdriaPorts",
-   "title": "Kombiverkehr potenzia collegamenti ferroviari tra Verona e Lubecca",
-   "sub": "Dal 1 gennaio 2027 aumentano del 60% le frequenze del servizio intermodale con prosecuzioni verso la Scandinavia",
-   "link": "https://www.adriaports.com/it/logistica/kombiverkehr-potenzia-collegamenti-ferroviari-tra-verona-e-lubecca/",
-   "date": "Wed, 23 Dec 2026 22:39:41 +0000",
    "kind": "news",
    "relevant": true,
    "severity": "bassa",
@@ -439,15 +439,15 @@
    }
   },
   "preavvisi": {
-   "total": 510,
+   "total": 511,
    "states": {
     "PREAVVISO DOGANALE DA FARE": 491,
-    "ACCETTATO DALLA DOGANA": 19
+    "ACCETTATO DALLA DOGANA": 20
    },
    "by_terminal": {
     "TRIESTE MARINE TERMINAL": 393,
     "PLT": 67,
-    "SAMER SEAPORTS TERMINALS": 22,
+    "SAMER SEAPORTS TERMINALS": 23,
     "AREA DI FREEESTE": 18,
     "T.I.M.T. - MOLO VI": 4,
     "GOKBORA ADSP ABA 008": 3,
@@ -459,22 +459,22 @@
  "ais": {
   "ships": [
    {
-    "name": "10^ MRSC TRIESTE",
-    "mmsi": 992476137,
-    "type": 1,
-    "length": null,
-    "beam": null,
-    "heading": null,
-    "cog": null,
-    "sog": null,
-    "status": null,
-    "destination": "",
-    "eta": "",
+    "name": "AMADES",
+    "mmsi": 538009211,
+    "type": 80,
+    "length": 250,
+    "beam": 44,
+    "heading": 312,
+    "cog": 311.5,
+    "sog": 13.3,
+    "status": 0,
+    "destination": "ITTRS",
+    "eta": "12-28 16:00",
     "source": "station",
-    "lat": 45.6536,
-    "lon": 13.7693,
-    "seen": "2026-12-27T23:28:02Z",
-    "flag": "IT"
+    "lat": 42.86032,
+    "lon": 15.324115,
+    "seen": "2026-12-28T00:59:25Z",
+    "flag": "MH"
    },
    {
     "name": "BINA II",
@@ -531,8 +531,8 @@
     "flag": "AT"
    }
   ],
-  "skipped_sources": 56,
-  "at": "2026-12-27T23:31+00:00",
+  "skipped_sources": 57,
+  "at": "2026-12-28T00:59+00:00",
   "attribution": "Open Waters AIS (https://openwaters.io/ais/); Open Waters AIS (https://openwaters.io/ais/). aisstream.io",
   "note": "Open Waters AIS, fotografia oraria dell'Adriatico"
  },
@@ -541,13 +541,6 @@
   "note": "Chiave TomTom non configurata"
  },
  "history": [
-  {
-   "ts": "2026-12-20T23:40:09.251838+00:00",
-   "fernetti": 173,
-   "fernetti_red": 148,
-   "preavvisi": 1536,
-   "ships": 14
-  },
   {
    "ts": "2026-12-21T01:20:54.184046+00:00",
    "fernetti": 173,
@@ -1638,6 +1631,13 @@
    "fernetti": 176,
    "fernetti_red": 160,
    "preavvisi": 510,
+   "ships": 12
+  },
+  {
+   "ts": "2026-12-28T00:59:57.937322+00:00",
+   "fernetti": 176,
+   "fernetti_red": 160,
+   "preavvisi": 511,
    "ships": 12
   }
  ],
