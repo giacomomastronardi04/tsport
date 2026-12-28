@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-28T09:57:54.202807+00:00",
+ "generated": "2026-12-28T10:52:31.427742+00:00",
  "dials": {
   "accesso": {
-   "level": "good",
-   "value": "Aperto",
-   "note": "Semafori Sinfomar: Porto (AdSP) verde, Punto Franco Nuovo verde, PLT verde"
+   "level": "critical",
+   "value": "Limitato",
+   "note": "Semafori Sinfomar: Porto (AdSP) verde, Punto Franco Nuovo rosso, PLT verde"
   },
   "fernetti": {
    "level": "warning",
-   "value": "200 mezzi fermi",
-   "note": "168 con semaforo rosso; diretti a PLT 152, Samer (Molo VI) 42, TIMT (Molo VI) 6"
+   "value": "206 mezzi fermi",
+   "note": "179 con semaforo rosso; diretti a PLT 153, Samer (Molo VI) 43, TIMT (Molo VI) 10"
   },
   "meteo": {
    "level": "good",
@@ -34,7 +34,7 @@
   "navi": {
    "level": "info",
    "value": "13 navi",
-   "note": "In porto o in arrivo (Sinfomar); 2 segnali AIS nel Golfo"
+   "note": "In porto o in arrivo (Sinfomar); 1 segnali AIS nel Golfo"
   }
  },
  "items": [
@@ -386,9 +386,9 @@
    {
     "name": "INCRA",
     "type": "GENERAL CARGO",
-    "agent": "DE PALO",
+    "agent": "GASTALDI",
     "terminal": "ADRIATERMINAL",
-    "berth": "12",
+    "berth": "RADA",
     "from": "St Nicolas",
     "to": "Split"
    },
@@ -399,7 +399,7 @@
     "terminal": "SIOT",
     "berth": "SIOT",
     "from": "Az Zawiyah",
-    "to": "Piraeus"
+    "to": "Ras Lanuf"
    },
    {
     "name": "ARK FUTURA",
@@ -458,34 +458,35 @@
   ],
   "lights": {
    "Porto (AdSP)": "green",
-   "Punto Franco Nuovo": "green",
+   "Punto Franco Nuovo": "red",
    "PLT": "green"
   },
   "fernetti": {
-   "total": 200,
-   "red": 168,
-   "green": 32,
+   "total": 206,
+   "red": 179,
+   "green": 27,
    "by_terminal": {
-    "PLT": 152,
-    "SAMER SEAPORTS TERMINALS": 42,
-    "T.I.M.T. - MOLO VI": 6
+    "PLT": 153,
+    "SAMER SEAPORTS TERMINALS": 43,
+    "T.I.M.T. - MOLO VI": 10
    }
   },
   "preavvisi": {
-   "total": 617,
+   "total": 625,
    "states": {
-    "PREAVVISO DOGANALE DA FARE": 595,
+    "PREAVVISO DOGANALE DA FARE": 603,
     "ACCETTATO DALLA DOGANA": 22
    },
    "by_terminal": {
-    "TRIESTE MARINE TERMINAL": 440,
-    "PLT": 95,
-    "SAMER SEAPORTS TERMINALS": 29,
+    "TRIESTE MARINE TERMINAL": 453,
+    "PLT": 96,
+    "T.I.M.T. - MOLO VI": 26,
     "AREA DI FREEESTE": 20,
-    "T.I.M.T. - MOLO VI": 20,
-    "DONELLI MAG.57bis": 8,
+    "SAMER SEAPORTS TERMINALS": 19,
+    "DONELLI MAG.57bis": 5,
     "GOKBORA ADSP ABA 008": 3,
-    "KORMAN MAG. 55": 2
+    "KORMAN MAG. 55": 2,
+    "DOTAZIONI IMBARCATE IN PFN": 1
    }
   }
  },
@@ -508,28 +509,10 @@
     "lon": 13.753335,
     "seen": "2026-12-22T14:11:04Z",
     "flag": "IT"
-   },
-   {
-    "name": "",
-    "mmsi": 563213808,
-    "type": null,
-    "length": null,
-    "beam": null,
-    "heading": null,
-    "cog": 46,
-    "sog": 2.6,
-    "status": 5,
-    "destination": "",
-    "eta": "",
-    "source": "aisstream",
-    "lat": 45.648651666666666,
-    "lon": 13.746478333333332,
-    "seen": "2026-12-21T10:05:16Z",
-    "flag": "SG"
    }
   ],
-  "skipped_sources": 59,
-  "at": "2026-12-28T09:57+00:00",
+  "skipped_sources": 57,
+  "at": "2026-12-28T10:52+00:00",
   "attribution": "Open Waters AIS (https://openwaters.io/ais/); Open Waters AIS (https://openwaters.io/ais/). aisstream.io",
   "note": "Open Waters AIS, fotografia oraria dell'Adriatico"
  },
@@ -538,13 +521,6 @@
   "note": "Chiave TomTom non configurata"
  },
  "history": [
-  {
-   "ts": "2026-12-21T10:52:06.282719+00:00",
-   "fernetti": 190,
-   "fernetti_red": 166,
-   "preavvisi": 1680,
-   "ships": 17
-  },
   {
    "ts": "2026-12-21T11:46:39.710747+00:00",
    "fernetti": 205,
@@ -1656,6 +1632,13 @@
    "fernetti": 200,
    "fernetti_red": 168,
    "preavvisi": 617,
+   "ships": 13
+  },
+  {
+   "ts": "2026-12-28T10:52:31.427742+00:00",
+   "fernetti": 206,
+   "fernetti_red": 179,
+   "preavvisi": 625,
    "ships": 13
   }
  ],
