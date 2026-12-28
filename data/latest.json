@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T07:23:41.433156+00:00",
+ "generated": "2026-12-28T08:59:22.345040+00:00",
  "dials": {
   "accesso": {
    "level": "good",
@@ -8,8 +8,8 @@
   },
   "fernetti": {
    "level": "warning",
-   "value": "186 mezzi fermi",
-   "note": "169 con semaforo rosso; diretti a PLT 141, Samer (Molo VI) 41, TIMT (Molo VI) 4"
+   "value": "189 mezzi fermi",
+   "note": "158 con semaforo rosso; diretti a PLT 149, Samer (Molo VI) 36, TIMT (Molo VI) 4"
   },
   "meteo": {
    "level": "good",
@@ -27,14 +27,14 @@
    "note": "RFI Infomobilità, linee di Trieste, Udine, Tarvisio, Gorizia"
   },
   "strade": {
-   "level": "good",
-   "value": "Nessuna criticità",
+   "level": "warning",
+   "value": "2 criticità",
    "note": "Comunicati viabilità A4 e A23"
   },
   "navi": {
    "level": "info",
    "value": "12 navi",
-   "note": "In porto o in arrivo (Sinfomar); 5 segnali AIS nel Golfo"
+   "note": "In porto o in arrivo (Sinfomar); 4 segnali AIS nel Golfo"
   }
  },
  "items": [
@@ -310,6 +310,30 @@
    "severity": "bassa",
    "category": null,
    "ai": false
+  },
+  {
+   "id": "46040dca5c92",
+   "source": "Autostrade per l'Italia",
+   "title": "A14 BOLOGNA-TARANTO: CHIUSO PER CINQUE ORE NOTTURNE IL TRATTO ALLACCIAMENTO A1-ALLACCIAMENTO RACCORDO DI CASALECCHIO VERSO ANCONA",
+   "link": "https://www.autostrade.it/it/comunicazione-e-media/comunicati-stampa-viabilita/-/bulletin/view/a1d2badd-e5cd-423a-8665-68de04a119a9",
+   "date": "",
+   "kind": "strada",
+   "relevant": true,
+   "severity": "bassa",
+   "category": null,
+   "ai": false
+  },
+  {
+   "id": "d588b8d8d761",
+   "source": "Autostrade per l'Italia",
+   "title": "R5 RACCORDO A1/PIAZZALE CORVETTO: CHIUSA STANOTTE L'IMMISSIONE SULL'R6",
+   "link": "https://www.autostrade.it/it/comunicazione-e-media/comunicati-stampa-viabilita/-/bulletin/view/c5922c4d-5565-4edd-a159-7bc431484def",
+   "date": "",
+   "kind": "strada",
+   "relevant": true,
+   "severity": "bassa",
+   "category": null,
+   "ai": false
   }
  ],
  "sinfomar": {
@@ -429,30 +453,30 @@
    "PLT": "green"
   },
   "fernetti": {
-   "total": 186,
-   "red": 169,
-   "green": 17,
+   "total": 189,
+   "red": 158,
+   "green": 31,
    "by_terminal": {
-    "PLT": 141,
-    "SAMER SEAPORTS TERMINALS": 41,
+    "PLT": 149,
+    "SAMER SEAPORTS TERMINALS": 36,
     "T.I.M.T. - MOLO VI": 4
    }
   },
   "preavvisi": {
-   "total": 540,
+   "total": 588,
    "states": {
-    "PREAVVISO DOGANALE DA FARE": 520,
-    "ACCETTATO DALLA DOGANA": 20
+    "PREAVVISO DOGANALE DA FARE": 567,
+    "ACCETTATO DALLA DOGANA": 21
    },
    "by_terminal": {
-    "TRIESTE MARINE TERMINAL": 424,
-    "PLT": 68,
-    "SAMER SEAPORTS TERMINALS": 20,
-    "AREA DI FREEESTE": 18,
-    "T.I.M.T. - MOLO VI": 4,
+    "TRIESTE MARINE TERMINAL": 429,
+    "PLT": 93,
+    "SAMER SEAPORTS TERMINALS": 22,
+    "AREA DI FREEESTE": 19,
+    "T.I.M.T. - MOLO VI": 17,
     "GOKBORA ADSP ABA 008": 3,
-    "KORMAN MAG. 55": 2,
-    "DONELLI MAG.57bis": 1
+    "DONELLI MAG.57bis": 3,
+    "KORMAN MAG. 55": 2
    }
   }
  },
@@ -464,35 +488,17 @@
     "type": 80,
     "length": 250,
     "beam": 44,
-    "heading": 325,
-    "cog": 322.6,
-    "sog": 12.3,
+    "heading": 315,
+    "cog": 314.3,
+    "sog": 12.5,
     "status": 0,
     "destination": "IT TRS",
     "eta": "12-29 00:01",
     "source": "station",
-    "lat": 43.072768333333336,
-    "lon": 15.295539999999999,
-    "seen": "2026-12-28T07:21:19Z",
+    "lat": 43.27632833333333,
+    "lon": 15.058205,
+    "seen": "2026-12-28T08:38:57Z",
     "flag": "MH"
-   },
-   {
-    "name": "10^ MRSC TRIESTE",
-    "mmsi": 992476137,
-    "type": 1,
-    "length": null,
-    "beam": null,
-    "heading": null,
-    "cog": null,
-    "sog": null,
-    "status": null,
-    "destination": "",
-    "eta": "",
-    "source": "station",
-    "lat": 45.6536,
-    "lon": 13.7693,
-    "seen": "2026-12-28T07:16:28Z",
-    "flag": "IT"
    },
    {
     "name": "BINA II",
@@ -549,8 +555,8 @@
     "flag": "AT"
    }
   ],
-  "skipped_sources": 63,
-  "at": "2026-12-28T07:23+00:00",
+  "skipped_sources": 61,
+  "at": "2026-12-28T08:59+00:00",
   "attribution": "Open Waters AIS (https://openwaters.io/ais/); Open Waters AIS (https://openwaters.io/ais/). aisstream.io",
   "note": "Open Waters AIS, fotografia oraria dell'Adriatico"
  },
@@ -559,13 +565,6 @@
   "note": "Chiave TomTom non configurata"
  },
  "history": [
-  {
-   "ts": "2026-12-21T08:57:34.227735+00:00",
-   "fernetti": 179,
-   "fernetti_red": 164,
-   "preavvisi": 1581,
-   "ships": 16
-  },
   {
    "ts": "2026-12-21T10:52:06.282719+00:00",
    "fernetti": 190,
@@ -1671,11 +1670,18 @@
    "fernetti_red": 169,
    "preavvisi": 540,
    "ships": 12
+  },
+  {
+   "ts": "2026-12-28T08:59:22.345040+00:00",
+   "fernetti": 189,
+   "fernetti_red": 158,
+   "preavvisi": 588,
+   "ships": 12
   }
  ],
  "stats": {
-  "checked": 32,
-  "kept": 21,
+  "checked": 34,
+  "kept": 23,
   "sources": 9
  },
  "errors": [
