@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-28T12:55:37.960085+00:00",
+ "generated": "2026-12-28T14:02:48.566336+00:00",
  "dials": {
   "accesso": {
-   "level": "good",
-   "value": "Aperto",
-   "note": "Semafori Sinfomar: Porto (AdSP) verde, Punto Franco Nuovo verde, PLT verde"
+   "level": "critical",
+   "value": "Limitato",
+   "note": "Semafori Sinfomar: Porto (AdSP) verde, Punto Franco Nuovo rosso, PLT verde"
   },
   "fernetti": {
    "level": "warning",
-   "value": "213 mezzi fermi",
-   "note": "177 con semaforo rosso; diretti a PLT 153, Samer (Molo VI) 47, TIMT (Molo VI) 13"
+   "value": "214 mezzi fermi",
+   "note": "176 con semaforo rosso; diretti a PLT 154, Samer (Molo VI) 47, TIMT (Molo VI) 13"
   },
   "meteo": {
    "level": "good",
@@ -34,7 +34,7 @@
   "navi": {
    "level": "info",
    "value": "13 navi",
-   "note": "In porto o in arrivo (Sinfomar); 1 segnali AIS nel Golfo"
+   "note": "In porto o in arrivo (Sinfomar); 2 segnali AIS nel Golfo"
   }
  },
  "items": [
@@ -169,12 +169,12 @@
    "ai": false
   },
   {
-   "id": "3e6d7796c601",
+   "id": "002a8501a74f",
    "source": "Shipping Italy",
-   "title": "Novità per due linee di Msc e One fra Far East e Mediterraneo",
+   "title": "Dhl Global Forwarding e Sinotrans si alleano nel project cargo per le imprese cinesi",
    "sub": "",
-   "link": "https://www.shippingitaly.it/2026/12/25/novita-per-due-linee-di-msc-e-one-fra-far-east-e-mediterraneo/",
-   "date": "Thu, 24 Dec 2026 23:27:29 +0000",
+   "link": "https://www.shippingitaly.it/2026/12/27/dhl-global-forwarding-e-sinotrans-si-alleano-nel-project-cargo-per-le-imprese-cinesi/",
+   "date": "Sun, 27 Dec 2026 09:00:07 +0000",
    "kind": "news",
    "relevant": true,
    "severity": "bassa",
@@ -182,12 +182,12 @@
    "ai": false
   },
   {
-   "id": "71de451f083a",
+   "id": "3406bd80e41e",
    "source": "Shipping Italy",
-   "title": "Nel 2026 ordinate navi container per 5,37 milioni di Teu, il massimo almeno dal 2000",
+   "title": "Suez torna a correre: ricavi attesi a 6,4 miliardi di dollari nel 2026",
    "sub": "",
-   "link": "https://www.shippingitaly.it/2026/12/24/nel-2026-ordinate-navi-container-per-537-milioni-di-teu-il-massimo-almeno-dal-2000/",
-   "date": "Thu, 24 Dec 2026 09:00:07 +0000",
+   "link": "https://www.shippingitaly.it/2026/12/27/suez-torna-a-correre-ricavi-attesi-a-64-miliardi-di-dollari-nel-2026/",
+   "date": "Sun, 27 Dec 2026 08:45:35 +0000",
    "kind": "news",
    "relevant": true,
    "severity": "bassa",
@@ -458,32 +458,32 @@
   ],
   "lights": {
    "Porto (AdSP)": "green",
-   "Punto Franco Nuovo": "green",
+   "Punto Franco Nuovo": "red",
    "PLT": "green"
   },
   "fernetti": {
-   "total": 213,
-   "red": 177,
-   "green": 36,
+   "total": 214,
+   "red": 176,
+   "green": 38,
    "by_terminal": {
-    "PLT": 153,
+    "PLT": 154,
     "SAMER SEAPORTS TERMINALS": 47,
     "T.I.M.T. - MOLO VI": 13
    }
   },
   "preavvisi": {
-   "total": 640,
+   "total": 641,
    "states": {
-    "PREAVVISO DOGANALE DA FARE": 609,
-    "ACCETTATO DALLA DOGANA": 31
+    "PREAVVISO DOGANALE DA FARE": 603,
+    "ACCETTATO DALLA DOGANA": 38
    },
    "by_terminal": {
-    "TRIESTE MARINE TERMINAL": 470,
-    "PLT": 89,
-    "AREA DI FREEESTE": 29,
-    "SAMER SEAPORTS TERMINALS": 21,
-    "T.I.M.T. - MOLO VI": 19,
-    "DONELLI MAG.57bis": 5,
+    "TRIESTE MARINE TERMINAL": 472,
+    "PLT": 84,
+    "AREA DI FREEESTE": 36,
+    "SAMER SEAPORTS TERMINALS": 23,
+    "T.I.M.T. - MOLO VI": 16,
+    "DONELLI MAG.57bis": 3,
     "GOKBORA ADSP ABA 008": 3,
     "KORMAN MAG. 55": 2,
     "DOTAZIONI IMBARCATE IN PFN": 1,
@@ -493,6 +493,24 @@
  },
  "ais": {
   "ships": [
+   {
+    "name": "10^ MRSC TRIESTE",
+    "mmsi": 992476137,
+    "type": 1,
+    "length": null,
+    "beam": null,
+    "heading": null,
+    "cog": null,
+    "sog": null,
+    "status": null,
+    "destination": "",
+    "eta": "",
+    "source": "station",
+    "lat": 45.6536,
+    "lon": 13.7693,
+    "seen": "2026-12-28T13:57:11Z",
+    "flag": "IT"
+   },
    {
     "name": "BINA II",
     "mmsi": 247393520,
@@ -512,8 +530,8 @@
     "flag": "IT"
    }
   ],
-  "skipped_sources": 60,
-  "at": "2026-12-28T12:55+00:00",
+  "skipped_sources": 58,
+  "at": "2026-12-28T14:02+00:00",
   "attribution": "Open Waters AIS (https://openwaters.io/ais/); Open Waters AIS (https://openwaters.io/ais/). aisstream.io",
   "note": "Open Waters AIS, fotografia oraria dell'Adriatico"
  },
@@ -522,20 +540,6 @@
   "note": "Chiave TomTom non configurata"
  },
  "history": [
-  {
-   "ts": "2026-12-21T12:55:50.243117+00:00",
-   "fernetti": 218,
-   "fernetti_red": 196,
-   "preavvisi": 1707,
-   "ships": 16
-  },
-  {
-   "ts": "2026-12-21T13:59:29.572109+00:00",
-   "fernetti": 221,
-   "fernetti_red": 202,
-   "preavvisi": 1779,
-   "ships": 16
-  },
   {
    "ts": "2026-12-21T14:51:43.322388+00:00",
    "fernetti": 240,
@@ -1647,6 +1651,13 @@
    "fernetti": 213,
    "fernetti_red": 177,
    "preavvisi": 640,
+   "ships": 13
+  },
+  {
+   "ts": "2026-12-28T14:02:48.566336+00:00",
+   "fernetti": 214,
+   "fernetti_red": 176,
+   "preavvisi": 641,
    "ships": 13
   }
  ],
