@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T20:39:24.489230+00:00",
+ "generated": "2026-12-28T21:38:27.531054+00:00",
  "dials": {
   "accesso": {
    "level": "good",
@@ -8,8 +8,8 @@
   },
   "fernetti": {
    "level": "warning",
-   "value": "190 mezzi fermi",
-   "note": "141 con semaforo rosso; diretti a PLT 129, Samer (Molo VI) 52, TIMT (Molo VI) 9"
+   "value": "187 mezzi fermi",
+   "note": "165 con semaforo rosso; diretti a PLT 128, Samer (Molo VI) 50, TIMT (Molo VI) 9"
   },
   "meteo": {
    "level": "good",
@@ -33,7 +33,7 @@
   },
   "navi": {
    "level": "info",
-   "value": "13 navi",
+   "value": "12 navi",
    "note": "In porto o in arrivo (Sinfomar); 1 segnali AIS nel Golfo"
   }
  },
@@ -366,15 +366,6 @@
     "to": "Piraeus"
    },
    {
-    "name": "GALLIPOLI SEAWAYS",
-    "type": "RORO",
-    "agent": "SAMER & CO SHIPPING",
-    "terminal": "SST - SAMER SEAPORT",
-    "berth": "32",
-    "from": "Dumyat",
-    "to": "Dumyat"
-   },
-   {
     "name": "ROLLDOCK SUN",
     "type": "OTHER",
     "agent": "GFC SHIPPING",
@@ -462,27 +453,27 @@
    "PLT": "green"
   },
   "fernetti": {
-   "total": 190,
-   "red": 141,
-   "green": 49,
+   "total": 187,
+   "red": 165,
+   "green": 22,
    "by_terminal": {
-    "PLT": 129,
-    "SAMER SEAPORTS TERMINALS": 52,
+    "PLT": 128,
+    "SAMER SEAPORTS TERMINALS": 50,
     "T.I.M.T. - MOLO VI": 9
    }
   },
   "preavvisi": {
-   "total": 646,
+   "total": 652,
    "states": {
-    "PREAVVISO DOGANALE DA FARE": 604,
+    "PREAVVISO DOGANALE DA FARE": 610,
     "ACCETTATO DALLA DOGANA": 42
    },
    "by_terminal": {
     "TRIESTE MARINE TERMINAL": 482,
-    "PLT": 75,
+    "PLT": 78,
     "AREA DI FREEESTE": 40,
+    "SAMER SEAPORTS TERMINALS": 21,
     "T.I.M.T. - MOLO VI": 20,
-    "SAMER SEAPORTS TERMINALS": 18,
     "DONELLI MAG.57bis": 3,
     "GOKBORA ADSP ABA 008": 3,
     "DOTAZIONI IMBARCATE IN PFN": 2,
@@ -512,8 +503,8 @@
     "flag": "IT"
    }
   ],
-  "skipped_sources": 61,
-  "at": "2026-12-28T20:39+00:00",
+  "skipped_sources": 59,
+  "at": "2026-12-28T21:38+00:00",
   "attribution": "Open Waters AIS (https://openwaters.io/ais/); Open Waters AIS (https://openwaters.io/ais/). aisstream.io",
   "note": "Open Waters AIS, fotografia oraria dell'Adriatico"
  },
@@ -1655,6 +1646,13 @@
    "fernetti_red": 141,
    "preavvisi": 646,
    "ships": 13
+  },
+  {
+   "ts": "2026-12-28T21:38:27.531054+00:00",
+   "fernetti": 187,
+   "fernetti_red": 165,
+   "preavvisi": 652,
+   "ships": 12
   }
  ],
  "stats": {
