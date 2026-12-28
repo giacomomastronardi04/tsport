@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T02:53:48.291089+00:00",
+ "generated": "2026-12-28T03:56:17.996497+00:00",
  "dials": {
   "accesso": {
    "level": "good",
@@ -34,7 +34,7 @@
   "navi": {
    "level": "info",
    "value": "12 navi",
-   "note": "In porto o in arrivo (Sinfomar); 5 segnali AIS nel Golfo"
+   "note": "In porto o in arrivo (Sinfomar); 3 segnali AIS nel Golfo"
   }
  },
  "items": [
@@ -342,42 +342,6 @@
  "ais": {
   "ships": [
    {
-    "name": "AMADES",
-    "mmsi": 538009211,
-    "type": 80,
-    "length": 250,
-    "beam": 44,
-    "heading": 324,
-    "cog": 323.1,
-    "sog": 13.3,
-    "status": 0,
-    "destination": "ITTRS",
-    "eta": "12-28 17:00",
-    "source": "station",
-    "lat": 43.16299,
-    "lon": 15.001481666666667,
-    "seen": "2026-12-28T02:44:45Z",
-    "flag": "MH"
-   },
-   {
-    "name": "10^ MRSC TRIESTE",
-    "mmsi": 992476137,
-    "type": 1,
-    "length": null,
-    "beam": null,
-    "heading": null,
-    "cog": null,
-    "sog": null,
-    "status": null,
-    "destination": "",
-    "eta": "",
-    "source": "station",
-    "lat": 45.6536,
-    "lon": 13.7693,
-    "seen": "2026-12-28T02:49:21Z",
-    "flag": "IT"
-   },
-   {
     "name": "BINA II",
     "mmsi": 247393520,
     "type": 37,
@@ -432,8 +396,8 @@
     "flag": "AT"
    }
   ],
-  "skipped_sources": 58,
-  "at": "2026-12-28T02:53+00:00",
+  "skipped_sources": 59,
+  "at": "2026-12-28T03:56+00:00",
   "attribution": "Open Waters AIS (https://openwaters.io/ais/); Open Waters AIS (https://openwaters.io/ais/). aisstream.io",
   "note": "Open Waters AIS, fotografia oraria dell'Adriatico"
  },
@@ -1536,6 +1500,13 @@
   },
   {
    "ts": "2026-12-28T02:53:48.291089+00:00",
+   "fernetti": 175,
+   "fernetti_red": 158,
+   "preavvisi": 511,
+   "ships": 12
+  },
+  {
+   "ts": "2026-12-28T03:56:17.996497+00:00",
    "fernetti": 175,
    "fernetti_red": 158,
    "preavvisi": 511,
