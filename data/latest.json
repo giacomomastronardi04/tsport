@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T14:55:08.118818+00:00",
+ "generated": "2026-12-28T15:49:11.193083+00:00",
  "dials": {
   "accesso": {
    "level": "critical",
@@ -8,8 +8,8 @@
   },
   "fernetti": {
    "level": "warning",
-   "value": "211 mezzi fermi",
-   "note": "173 con semaforo rosso; diretti a PLT 148, Samer (Molo VI) 50, TIMT (Molo VI) 13"
+   "value": "210 mezzi fermi",
+   "note": "177 con semaforo rosso; diretti a PLT 146, Samer (Molo VI) 52, TIMT (Molo VI) 12"
   },
   "meteo": {
    "level": "good",
@@ -38,6 +38,19 @@
   }
  },
  "items": [
+  {
+   "id": "342056768f90",
+   "source": "AdriaPorts",
+   "title": "Incendio su una nave in costruzione a Fincantieri Marghera, due intossicati",
+   "sub": "Il rogo è divampato nella notte a bordo di un'imbarcazione in costruzione. I sindacati chiedono verifiche sulla sicurezza",
+   "link": "https://www.adriaports.com/it/cantieri/incendio-su-una-nave-in-costruzione-a-fincantieri-marghera-due-intossicati/",
+   "date": "Mon, 28 Dec 2026 15:43:09 +0000",
+   "kind": "news",
+   "relevant": true,
+   "severity": "bassa",
+   "category": null,
+   "ai": false
+  },
   {
    "id": "8d415bcfa92e",
    "source": "AdriaPorts",
@@ -149,19 +162,6 @@
    "sub": "L’obiettivo è rafforzare i rapporti con i Paesi rappresentati in città e sviluppare opportunità per traffici, investimenti e collegamenti",
    "link": "https://www.adriaports.com/it/shipping/porto-di-trieste-protocollo-con-il-corpo-consolare/",
    "date": "Thu, 24 Dec 2026 16:38:44 +0000",
-   "kind": "news",
-   "relevant": true,
-   "severity": "bassa",
-   "category": null,
-   "ai": false
-  },
-  {
-   "id": "5c6e77f39664",
-   "source": "AdriaPorts",
-   "title": "Porto di Trieste, lavori RFI a Campo Marzio e al futuro Varco 5",
-   "sub": "Dal 28 al 30 dicembre stop alla circolazione ferroviaria fino a Bivio d’Aurisina",
-   "link": "https://www.adriaports.com/it/ferrovie/porto-di-trieste-lavori-rfi-a-campo-marzio-e-al-futuro-varco-5/",
-   "date": "Thu, 24 Dec 2026 10:12:23 +0000",
    "kind": "news",
    "relevant": true,
    "severity": "bassa",
@@ -357,6 +357,15 @@
     "to": "Rotterdam"
    },
    {
+    "name": "AMADES",
+    "type": "TANKER",
+    "agent": "GFC SHIPPING",
+    "terminal": "SIOT",
+    "berth": "SIOT",
+    "from": "Ceyhan",
+    "to": "Piraeus"
+   },
+   {
     "name": "GALLIPOLI SEAWAYS",
     "type": "RORO",
     "agent": "SAMER & CO SHIPPING",
@@ -391,15 +400,6 @@
     "berth": "RADA",
     "from": "St Nicolas",
     "to": "Split"
-   },
-   {
-    "name": "ARCTIC STAR",
-    "type": "TANKER",
-    "agent": "GFC SHIPPING",
-    "terminal": "SIOT",
-    "berth": "SIOT",
-    "from": "Az Zawiyah",
-    "to": "Ras Lanuf"
    },
    {
     "name": "ARK FUTURA",
@@ -462,28 +462,28 @@
    "PLT": "green"
   },
   "fernetti": {
-   "total": 211,
-   "red": 173,
-   "green": 38,
+   "total": 210,
+   "red": 177,
+   "green": 33,
    "by_terminal": {
-    "PLT": 148,
-    "SAMER SEAPORTS TERMINALS": 50,
-    "T.I.M.T. - MOLO VI": 13
+    "PLT": 146,
+    "SAMER SEAPORTS TERMINALS": 52,
+    "T.I.M.T. - MOLO VI": 12
    }
   },
   "preavvisi": {
-   "total": 641,
+   "total": 644,
    "states": {
-    "PREAVVISO DOGANALE DA FARE": 603,
-    "ACCETTATO DALLA DOGANA": 38
+    "PREAVVISO DOGANALE DA FARE": 604,
+    "ACCETTATO DALLA DOGANA": 40
    },
    "by_terminal": {
-    "TRIESTE MARINE TERMINAL": 472,
-    "PLT": 84,
-    "AREA DI FREEESTE": 36,
-    "SAMER SEAPORTS TERMINALS": 23,
-    "T.I.M.T. - MOLO VI": 16,
-    "DONELLI MAG.57bis": 3,
+    "TRIESTE MARINE TERMINAL": 473,
+    "PLT": 79,
+    "AREA DI FREEESTE": 38,
+    "SAMER SEAPORTS TERMINALS": 24,
+    "T.I.M.T. - MOLO VI": 18,
+    "DONELLI MAG.57bis": 5,
     "GOKBORA ADSP ABA 008": 3,
     "KORMAN MAG. 55": 2,
     "DOTAZIONI IMBARCATE IN PFN": 1,
@@ -512,8 +512,8 @@
     "flag": "IT"
    }
   ],
-  "skipped_sources": 60,
-  "at": "2026-12-28T14:55+00:00",
+  "skipped_sources": 61,
+  "at": "2026-12-28T15:49+00:00",
   "attribution": "Open Waters AIS (https://openwaters.io/ais/); Open Waters AIS (https://openwaters.io/ais/). aisstream.io",
   "note": "Open Waters AIS, fotografia oraria dell'Adriatico"
  },
@@ -522,13 +522,6 @@
   "note": "Chiave TomTom non configurata"
  },
  "history": [
-  {
-   "ts": "2026-12-21T15:47:56.581211+00:00",
-   "fernetti": 236,
-   "fernetti_red": 212,
-   "preavvisi": 1819,
-   "ships": 16
-  },
   {
    "ts": "2026-12-21T16:46:15.759857+00:00",
    "fernetti": 230,
@@ -1640,6 +1633,13 @@
    "fernetti": 211,
    "fernetti_red": 173,
    "preavvisi": 641,
+   "ships": 13
+  },
+  {
+   "ts": "2026-12-28T15:49:11.193083+00:00",
+   "fernetti": 210,
+   "fernetti_red": 177,
+   "preavvisi": 644,
    "ships": 13
   }
  ],
