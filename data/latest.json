@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T07:16:41.382952+00:00",
+ "generated": "2026-12-29T08:55:07.158292+00:00",
  "dials": {
   "accesso": {
    "level": "good",
@@ -8,8 +8,8 @@
   },
   "fernetti": {
    "level": "warning",
-   "value": "187 mezzi fermi",
-   "note": "156 con semaforo rosso; diretti a PLT 127, Samer (Molo VI) 51, TIMT (Molo VI) 9"
+   "value": "195 mezzi fermi",
+   "note": "161 con semaforo rosso; diretti a PLT 133, Samer (Molo VI) 51, TIMT (Molo VI) 11"
   },
   "meteo": {
    "level": "good",
@@ -33,8 +33,8 @@
   },
   "navi": {
    "level": "info",
-   "value": "16 navi",
-   "note": "In porto o in arrivo (Sinfomar); 2 segnali AIS nel Golfo"
+   "value": "18 navi",
+   "note": "In porto o in arrivo (Sinfomar); 3 segnali AIS nel Golfo"
   }
  },
  "items": [
@@ -357,6 +357,24 @@
     "to": "Rotterdam"
    },
    {
+    "name": "ASSOS SEAWAYS",
+    "type": "RORO",
+    "agent": "SAMER & CO SHIPPING",
+    "terminal": "SCALO LEGNAMI - PLT",
+    "berth": "P.L.T.",
+    "from": "Mersin",
+    "to": "Mersin"
+   },
+   {
+    "name": "ULUSOY-15",
+    "type": "RORO",
+    "agent": "SAMER & CO SHIPPING",
+    "terminal": "T.I.M.T. - MOLO VI",
+    "berth": "43",
+    "from": "Cesme",
+    "to": "Cesme"
+   },
+   {
     "name": "MSC RACHEL F",
     "type": "FULL CONTAINER",
     "agent": "NCS",
@@ -489,32 +507,32 @@
    "PLT": "green"
   },
   "fernetti": {
-   "total": 187,
-   "red": 156,
-   "green": 31,
+   "total": 195,
+   "red": 161,
+   "green": 34,
    "by_terminal": {
-    "PLT": 127,
+    "PLT": 133,
     "SAMER SEAPORTS TERMINALS": 51,
-    "T.I.M.T. - MOLO VI": 9
+    "T.I.M.T. - MOLO VI": 11
    }
   },
   "preavvisi": {
-   "total": 313,
+   "total": 332,
    "states": {
-    "PREAVVISO DOGANALE DA FARE": 289,
-    "ACCETTATO DALLA DOGANA": 23,
+    "PREAVVISO DOGANALE DA FARE": 305,
+    "ACCETTATO DALLA DOGANA": 26,
     "ALTRO": 1
    },
    "by_terminal": {
-    "TRIESTE MARINE TERMINAL": 181,
-    "PLT": 61,
-    "AREA DI FREEESTE": 21,
-    "T.I.M.T. - MOLO VI": 20,
-    "SAMER SEAPORTS TERMINALS": 19,
-    "DONELLI MAG.57bis": 3,
+    "TRIESTE MARINE TERMINAL": 191,
+    "PLT": 68,
+    "AREA DI FREEESTE": 24,
+    "T.I.M.T. - MOLO VI": 22,
+    "SAMER SEAPORTS TERMINALS": 18,
     "GOKBORA ADSP ABA 008": 3,
-    "DOTAZIONI IMBARCATE IN PFN": 2,
+    "DONELLI MAG.57bis": 2,
     "KORMAN MAG. 55": 2,
+    "DOTAZIONI IMBARCATE IN PFN": 1,
     "TTP TRAGHETTI ORM.57": 1
    }
   }
@@ -527,17 +545,35 @@
     "type": 80,
     "length": 229,
     "beam": 42,
-    "heading": 316,
-    "cog": 314.9,
-    "sog": 12.7,
+    "heading": 314,
+    "cog": 315.7,
+    "sog": 13,
     "status": 0,
     "destination": "EGSKT>ITTRS",
     "eta": "12-30 04:00",
     "source": "station",
-    "lat": 42.37190666666667,
-    "lon": 16.111038333333333,
-    "seen": "2026-12-29T07:04:10Z",
+    "lat": 42.62357166666666,
+    "lon": 15.785065,
+    "seen": "2026-12-29T08:40:29Z",
     "flag": "PT"
+   },
+   {
+    "name": "10^ MRSC TRIESTE",
+    "mmsi": 992476137,
+    "type": 1,
+    "length": null,
+    "beam": null,
+    "heading": null,
+    "cog": null,
+    "sog": null,
+    "status": null,
+    "destination": "",
+    "eta": "",
+    "source": "station",
+    "lat": 45.6536,
+    "lon": 13.7693,
+    "seen": "2026-12-29T08:45:47Z",
+    "flag": "IT"
    },
    {
     "name": "BINA II",
@@ -558,8 +594,8 @@
     "flag": "IT"
    }
   ],
-  "skipped_sources": 65,
-  "at": "2026-12-29T07:16+00:00",
+  "skipped_sources": 61,
+  "at": "2026-12-29T08:55+00:00",
   "attribution": "Open Waters AIS (https://openwaters.io/ais/); Open Waters AIS (https://openwaters.io/ais/). aisstream.io",
   "note": "Open Waters AIS, fotografia oraria dell'Adriatico"
  },
@@ -568,13 +604,6 @@
   "note": "Chiave TomTom non configurata"
  },
  "history": [
-  {
-   "ts": "2026-12-22T08:04:06.566358+00:00",
-   "fernetti": 242,
-   "fernetti_red": 217,
-   "preavvisi": 1592,
-   "ships": 17
-  },
   {
    "ts": "2026-12-22T08:55:25.645731+00:00",
    "fernetti": 247,
@@ -1680,6 +1709,13 @@
    "fernetti_red": 156,
    "preavvisi": 313,
    "ships": 16
+  },
+  {
+   "ts": "2026-12-29T08:55:07.158292+00:00",
+   "fernetti": 195,
+   "fernetti_red": 161,
+   "preavvisi": 332,
+   "ships": 18
   }
  ],
  "stats": {
