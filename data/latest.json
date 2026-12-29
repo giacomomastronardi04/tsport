@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T12:53:39.083166+00:00",
+ "generated": "2026-12-29T13:58:23.996552+00:00",
  "dials": {
   "accesso": {
    "level": "good",
@@ -8,8 +8,8 @@
   },
   "fernetti": {
    "level": "warning",
-   "value": "179 mezzi fermi",
-   "note": "134 con semaforo rosso; diretti a PLT 130, Samer (Molo VI) 44, TIMT (Molo VI) 5"
+   "value": "167 mezzi fermi",
+   "note": "122 con semaforo rosso; diretti a PLT 119, Samer (Molo VI) 37, TIMT (Molo VI) 11"
   },
   "meteo": {
    "level": "good",
@@ -33,7 +33,7 @@
   },
   "navi": {
    "level": "info",
-   "value": "18 navi",
+   "value": "17 navi",
    "note": "In porto o in arrivo (Sinfomar); 1 segnali AIS nel Golfo"
   }
  },
@@ -169,25 +169,12 @@
    "ai": false
   },
   {
-   "id": "002a8501a74f",
+   "id": "bc22f8cef861",
    "source": "Shipping Italy",
-   "title": "Dhl Global Forwarding e Sinotrans si alleano nel project cargo per le imprese cinesi",
+   "title": "Gnv potenzia la flotta con la nave ro-ro ex Eurocargo Catania",
    "sub": "",
-   "link": "https://www.shippingitaly.it/2026/12/27/dhl-global-forwarding-e-sinotrans-si-alleano-nel-project-cargo-per-le-imprese-cinesi/",
-   "date": "Sun, 27 Dec 2026 09:00:07 +0000",
-   "kind": "news",
-   "relevant": true,
-   "severity": "bassa",
-   "category": null,
-   "ai": false
-  },
-  {
-   "id": "3406bd80e41e",
-   "source": "Shipping Italy",
-   "title": "Suez torna a correre: ricavi attesi a 6,4 miliardi di dollari nel 2026",
-   "sub": "",
-   "link": "https://www.shippingitaly.it/2026/12/27/suez-torna-a-correre-ricavi-attesi-a-64-miliardi-di-dollari-nel-2026/",
-   "date": "Sun, 27 Dec 2026 08:45:35 +0000",
+   "link": "https://www.shippingitaly.it/2026/12/28/gnv-potenzia-la-flotta-con-la-nave-ro-ro-ex-eurocargo-catania/",
+   "date": "Mon, 28 Dec 2026 13:56:47 +0000",
    "kind": "news",
    "relevant": true,
    "severity": "bassa",
@@ -405,15 +392,6 @@
     "to": "Rotterdam"
    },
    {
-    "name": "ARCHELAOS",
-    "type": "TANKER",
-    "agent": "ISS TOSITTI",
-    "terminal": "SIOT",
-    "berth": "",
-    "from": "Novorossiysk",
-    "to": "Piraeus"
-   },
-   {
     "name": "INCRA",
     "type": "GENERAL CARGO",
     "agent": "GASTALDI",
@@ -483,32 +461,32 @@
    "PLT": "green"
   },
   "fernetti": {
-   "total": 179,
-   "red": 134,
+   "total": 167,
+   "red": 122,
    "green": 45,
    "by_terminal": {
-    "PLT": 130,
-    "SAMER SEAPORTS TERMINALS": 44,
-    "T.I.M.T. - MOLO VI": 5
+    "PLT": 119,
+    "SAMER SEAPORTS TERMINALS": 37,
+    "T.I.M.T. - MOLO VI": 11
    }
   },
   "preavvisi": {
-   "total": 419,
+   "total": 409,
    "states": {
-    "PREAVVISO DOGANALE DA FARE": 372,
-    "ACCETTATO DALLA DOGANA": 46,
+    "PREAVVISO DOGANALE DA FARE": 358,
+    "ACCETTATO DALLA DOGANA": 50,
     "ALTRO": 1
    },
    "by_terminal": {
-    "TRIESTE MARINE TERMINAL": 229,
+    "TRIESTE MARINE TERMINAL": 228,
     "PLT": 77,
-    "AREA DI FREEESTE": 44,
-    "T.I.M.T. - MOLO VI": 31,
-    "SAMER SEAPORTS TERMINALS": 27,
+    "AREA DI FREEESTE": 48,
+    "SAMER SEAPORTS TERMINALS": 24,
+    "T.I.M.T. - MOLO VI": 20,
     "GOKBORA ADSP ABA 008": 6,
+    "DONELLI MAG.57bis": 2,
     "KORMAN MAG. 55": 2,
     "DOTAZIONI IMBARCATE IN PFN": 1,
-    "DONELLI MAG.57bis": 1,
     "TTP TRAGHETTI ORM.57": 1
    }
   }
@@ -535,7 +513,7 @@
    }
   ],
   "skipped_sources": 62,
-  "at": "2026-12-29T12:53+00:00",
+  "at": "2026-12-29T13:58+00:00",
   "attribution": "Open Waters AIS (https://openwaters.io/ais/); Open Waters AIS (https://openwaters.io/ais/). aisstream.io",
   "note": "Open Waters AIS, fotografia oraria dell'Adriatico"
  },
@@ -1656,11 +1634,18 @@
    "fernetti_red": 134,
    "preavvisi": 419,
    "ships": 18
+  },
+  {
+   "ts": "2026-12-29T13:58:23.996552+00:00",
+   "fernetti": 167,
+   "fernetti_red": 122,
+   "preavvisi": 409,
+   "ships": 17
   }
  ],
  "stats": {
   "checked": 32,
-  "kept": 21,
+  "kept": 20,
   "sources": 9
  },
  "errors": [
