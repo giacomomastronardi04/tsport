@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T11:44:40.548865+00:00",
+ "generated": "2026-12-29T12:53:39.083166+00:00",
  "dials": {
   "accesso": {
    "level": "good",
@@ -8,8 +8,8 @@
   },
   "fernetti": {
    "level": "warning",
-   "value": "185 mezzi fermi",
-   "note": "157 con semaforo rosso; diretti a PLT 133, Samer (Molo VI) 46, TIMT (Molo VI) 6"
+   "value": "179 mezzi fermi",
+   "note": "134 con semaforo rosso; diretti a PLT 130, Samer (Molo VI) 44, TIMT (Molo VI) 5"
   },
   "meteo": {
    "level": "good",
@@ -27,8 +27,8 @@
    "note": "RFI Infomobilità, linee di Trieste, Udine, Tarvisio, Gorizia"
   },
   "strade": {
-   "level": "warning",
-   "value": "1 criticità",
+   "level": "good",
+   "value": "Nessuna criticità",
    "note": "Comunicati viabilità A4 e A23"
   },
   "navi": {
@@ -310,18 +310,6 @@
    "severity": "bassa",
    "category": null,
    "ai": false
-  },
-  {
-   "id": "46040dca5c92",
-   "source": "Autostrade per l'Italia",
-   "title": "A14 BOLOGNA-TARANTO: CHIUSO PER CINQUE ORE NOTTURNE IL TRATTO ALLACCIAMENTO A1-ALLACCIAMENTO RACCORDO DI CASALECCHIO VERSO ANCONA",
-   "link": "https://www.autostrade.it/it/comunicazione-e-media/comunicati-stampa-viabilita/-/bulletin/view/a1d2badd-e5cd-423a-8665-68de04a119a9",
-   "date": "",
-   "kind": "strada",
-   "relevant": true,
-   "severity": "bassa",
-   "category": null,
-   "ai": false
   }
  ],
  "sinfomar": {
@@ -495,31 +483,32 @@
    "PLT": "green"
   },
   "fernetti": {
-   "total": 185,
-   "red": 157,
-   "green": 28,
+   "total": 179,
+   "red": 134,
+   "green": 45,
    "by_terminal": {
-    "PLT": 133,
-    "SAMER SEAPORTS TERMINALS": 46,
-    "T.I.M.T. - MOLO VI": 6
+    "PLT": 130,
+    "SAMER SEAPORTS TERMINALS": 44,
+    "T.I.M.T. - MOLO VI": 5
    }
   },
   "preavvisi": {
-   "total": 412,
+   "total": 419,
    "states": {
-    "PREAVVISO DOGANALE DA FARE": 373,
-    "ACCETTATO DALLA DOGANA": 37,
-    "ALTRO": 2
+    "PREAVVISO DOGANALE DA FARE": 372,
+    "ACCETTATO DALLA DOGANA": 46,
+    "ALTRO": 1
    },
    "by_terminal": {
-    "TRIESTE MARINE TERMINAL": 226,
-    "PLT": 76,
-    "T.I.M.T. - MOLO VI": 37,
-    "AREA DI FREEESTE": 35,
-    "SAMER SEAPORTS TERMINALS": 24,
+    "TRIESTE MARINE TERMINAL": 229,
+    "PLT": 77,
+    "AREA DI FREEESTE": 44,
+    "T.I.M.T. - MOLO VI": 31,
+    "SAMER SEAPORTS TERMINALS": 27,
     "GOKBORA ADSP ABA 008": 6,
-    "DONELLI MAG.57bis": 5,
     "KORMAN MAG. 55": 2,
+    "DOTAZIONI IMBARCATE IN PFN": 1,
+    "DONELLI MAG.57bis": 1,
     "TTP TRAGHETTI ORM.57": 1
    }
   }
@@ -545,8 +534,8 @@
     "flag": "IT"
    }
   ],
-  "skipped_sources": 61,
-  "at": "2026-12-29T11:44+00:00",
+  "skipped_sources": 62,
+  "at": "2026-12-29T12:53+00:00",
   "attribution": "Open Waters AIS (https://openwaters.io/ais/); Open Waters AIS (https://openwaters.io/ais/). aisstream.io",
   "note": "Open Waters AIS, fotografia oraria dell'Adriatico"
  },
@@ -1660,11 +1649,18 @@
    "fernetti_red": 157,
    "preavvisi": 412,
    "ships": 18
+  },
+  {
+   "ts": "2026-12-29T12:53:39.083166+00:00",
+   "fernetti": 179,
+   "fernetti_red": 134,
+   "preavvisi": 419,
+   "ships": 18
   }
  ],
  "stats": {
-  "checked": 33,
-  "kept": 22,
+  "checked": 32,
+  "kept": 21,
   "sources": 9
  },
  "errors": [
