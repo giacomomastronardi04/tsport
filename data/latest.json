@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T19:49:37.775249+00:00",
+ "generated": "2026-12-29T20:42:41.580655+00:00",
  "dials": {
   "accesso": {
    "level": "good",
@@ -8,8 +8,8 @@
   },
   "fernetti": {
    "level": "good",
-   "value": "135 mezzi fermi",
-   "note": "106 con semaforo rosso; diretti a PLT 105, Samer (Molo VI) 24, TIMT (Molo VI) 6"
+   "value": "131 mezzi fermi",
+   "note": "108 con semaforo rosso; diretti a PLT 102, Samer (Molo VI) 23, TIMT (Molo VI) 6"
   },
   "meteo": {
    "level": "good",
@@ -34,7 +34,7 @@
   "navi": {
    "level": "info",
    "value": "14 navi",
-   "note": "In porto o in arrivo (Sinfomar); 1 segnali AIS nel Golfo"
+   "note": "In porto o in arrivo (Sinfomar); 3 segnali AIS nel Golfo"
   }
  },
  "items": [
@@ -434,12 +434,12 @@
    "PLT": "green"
   },
   "fernetti": {
-   "total": 135,
-   "red": 106,
-   "green": 29,
+   "total": 131,
+   "red": 108,
+   "green": 23,
    "by_terminal": {
-    "PLT": 105,
-    "SAMER SEAPORTS TERMINALS": 24,
+    "PLT": 102,
+    "SAMER SEAPORTS TERMINALS": 23,
     "T.I.M.T. - MOLO VI": 6
    }
   },
@@ -467,26 +467,62 @@
  "ais": {
   "ships": [
    {
+    "name": "ECO SALERNO",
+    "mmsi": 247453500,
+    "type": 71,
+    "length": 238,
+    "beam": 34,
+    "heading": 324,
+    "cog": 325.6,
+    "sog": 20.9,
+    "status": 0,
+    "destination": "ITBRI>ITTRS",
+    "eta": "12-30 09:00",
+    "source": "station",
+    "lat": 42.60989666666667,
+    "lon": 15.66767,
+    "seen": "2026-12-29T20:42:32Z",
+    "flag": "IT"
+   },
+   {
     "name": "FWN SEA",
     "mmsi": 244770273,
     "type": 70,
     "length": 123,
     "beam": 18,
     "heading": 322,
-    "cog": 321.4,
-    "sog": 11.5,
+    "cog": 321.7,
+    "sog": 12,
     "status": 0,
     "destination": "ITTRS",
     "eta": "12-30 15:00",
     "source": "station",
-    "lat": 42.889066666666665,
-    "lon": 15.517833333333334,
-    "seen": "2026-12-29T19:48:34Z",
+    "lat": 43.008383333333335,
+    "lon": 15.3907,
+    "seen": "2026-12-29T20:34:54Z",
     "flag": "NL"
+   },
+   {
+    "name": "10^ MRSC TRIESTE",
+    "mmsi": 992476137,
+    "type": 1,
+    "length": null,
+    "beam": null,
+    "heading": null,
+    "cog": null,
+    "sog": null,
+    "status": null,
+    "destination": "",
+    "eta": "",
+    "source": "station",
+    "lat": 45.6536,
+    "lon": 13.7693,
+    "seen": "2026-12-29T20:41:28Z",
+    "flag": "IT"
    }
   ],
-  "skipped_sources": 59,
-  "at": "2026-12-29T19:49+00:00",
+  "skipped_sources": 58,
+  "at": "2026-12-29T20:42+00:00",
   "attribution": "Open Waters AIS (https://openwaters.io/ais/)",
   "note": "Open Waters AIS, fotografia oraria dell'Adriatico"
  },
@@ -1605,6 +1641,13 @@
    "ts": "2026-12-29T19:49:37.775249+00:00",
    "fernetti": 135,
    "fernetti_red": 106,
+   "preavvisi": 428,
+   "ships": 14
+  },
+  {
+   "ts": "2026-12-29T20:42:41.580655+00:00",
+   "fernetti": 131,
+   "fernetti_red": 108,
    "preavvisi": 428,
    "ships": 14
   }
