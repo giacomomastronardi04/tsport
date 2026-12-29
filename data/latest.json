@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T04:01:42.142821+00:00",
+ "generated": "2026-12-29T05:50:32.131076+00:00",
  "dials": {
   "accesso": {
    "level": "good",
@@ -8,8 +8,8 @@
   },
   "fernetti": {
    "level": "warning",
-   "value": "186 mezzi fermi",
-   "note": "167 con semaforo rosso; diretti a PLT 126, Samer (Molo VI) 51, TIMT (Molo VI) 9"
+   "value": "188 mezzi fermi",
+   "note": "169 con semaforo rosso; diretti a PLT 128, Samer (Molo VI) 51, TIMT (Molo VI) 9"
   },
   "meteo": {
    "level": "good",
@@ -33,8 +33,8 @@
   },
   "navi": {
    "level": "info",
-   "value": "13 navi",
-   "note": "In porto o in arrivo (Sinfomar); 3 segnali AIS nel Golfo"
+   "value": "16 navi",
+   "note": "In porto o in arrivo (Sinfomar); 2 segnali AIS nel Golfo"
   }
  },
  "items": [
@@ -357,6 +357,33 @@
     "to": "Rotterdam"
    },
    {
+    "name": "MSC MONICA CRISTINA",
+    "type": "FULL CONTAINER",
+    "agent": "NCS",
+    "terminal": "T.M.T.-MOLO VII",
+    "berth": "",
+    "from": "Haifa",
+    "to": "Malaga"
+   },
+   {
+    "name": "MSC RACHEL F",
+    "type": "FULL CONTAINER",
+    "agent": "NCS",
+    "terminal": "T.M.T.-MOLO VII",
+    "berth": "",
+    "from": "Aliaga",
+    "to": "Venezia"
+   },
+   {
+    "name": "TROY SEAWAYS",
+    "type": "RORO",
+    "agent": "SAMER & CO SHIPPING",
+    "terminal": "SST - SAMER SEAPORT",
+    "berth": "32",
+    "from": "Pendik",
+    "to": "Pendik"
+   },
+   {
     "name": "PROMETHEUS ENERGY",
     "type": "TANKER",
     "agent": "INTERADRIA",
@@ -462,11 +489,11 @@
    "PLT": "green"
   },
   "fernetti": {
-   "total": 186,
-   "red": 167,
+   "total": 188,
+   "red": 169,
    "green": 19,
    "by_terminal": {
-    "PLT": 126,
+    "PLT": 128,
     "SAMER SEAPORTS TERMINALS": 51,
     "T.I.M.T. - MOLO VI": 9
    }
@@ -495,24 +522,6 @@
  "ais": {
   "ships": [
    {
-    "name": "NISSOS TIGANI",
-    "mmsi": 538012203,
-    "type": 80,
-    "length": 274,
-    "beam": 48,
-    "heading": 323,
-    "cog": 324.3,
-    "sog": 13.6,
-    "status": 0,
-    "destination": "TRIESTE ITALY",
-    "eta": "12-29 22:00",
-    "source": "station",
-    "lat": 43.2272,
-    "lon": 14.977856666666666,
-    "seen": "2026-12-29T03:34:48Z",
-    "flag": "MH"
-   },
-   {
     "name": "10^ MRSC TRIESTE",
     "mmsi": 992476137,
     "type": 1,
@@ -527,7 +536,7 @@
     "source": "station",
     "lat": 45.6536,
     "lon": 13.7693,
-    "seen": "2026-12-29T03:48:15Z",
+    "seen": "2026-12-29T05:47:00Z",
     "flag": "IT"
    },
    {
@@ -549,8 +558,8 @@
     "flag": "IT"
    }
   ],
-  "skipped_sources": 61,
-  "at": "2026-12-29T04:01+00:00",
+  "skipped_sources": 63,
+  "at": "2026-12-29T05:50+00:00",
   "attribution": "Open Waters AIS (https://openwaters.io/ais/); Open Waters AIS (https://openwaters.io/ais/). aisstream.io",
   "note": "Open Waters AIS, fotografia oraria dell'Adriatico"
  },
@@ -559,20 +568,6 @@
   "note": "Chiave TomTom non configurata"
  },
  "history": [
-  {
-   "ts": "2026-12-22T04:50:22.210578+00:00",
-   "fernetti": 237,
-   "fernetti_red": 168,
-   "preavvisi": 1561,
-   "ships": 12
-  },
-  {
-   "ts": "2026-12-22T05:48:00.971529+00:00",
-   "fernetti": 237,
-   "fernetti_red": 212,
-   "preavvisi": 1561,
-   "ships": 12
-  },
   {
    "ts": "2026-12-22T06:59:22.868158+00:00",
    "fernetti": 239,
@@ -1678,6 +1673,13 @@
    "fernetti_red": 167,
    "preavvisi": 312,
    "ships": 13
+  },
+  {
+   "ts": "2026-12-29T05:50:32.131076+00:00",
+   "fernetti": 188,
+   "fernetti_red": 169,
+   "preavvisi": 312,
+   "ships": 16
   }
  ],
  "stats": {
