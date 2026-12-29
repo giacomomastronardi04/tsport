@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T01:42:05.049716+00:00",
+ "generated": "2026-12-29T04:01:42.142821+00:00",
  "dials": {
   "accesso": {
    "level": "good",
@@ -8,8 +8,8 @@
   },
   "fernetti": {
    "level": "warning",
-   "value": "187 mezzi fermi",
-   "note": "166 con semaforo rosso; diretti a PLT 128, Samer (Molo VI) 50, TIMT (Molo VI) 9"
+   "value": "186 mezzi fermi",
+   "note": "167 con semaforo rosso; diretti a PLT 126, Samer (Molo VI) 51, TIMT (Molo VI) 9"
   },
   "meteo": {
    "level": "good",
@@ -33,7 +33,7 @@
   },
   "navi": {
    "level": "info",
-   "value": "12 navi",
+   "value": "13 navi",
    "note": "In porto o in arrivo (Sinfomar); 3 segnali AIS nel Golfo"
   }
  },
@@ -357,6 +357,15 @@
     "to": "Rotterdam"
    },
    {
+    "name": "PROMETHEUS ENERGY",
+    "type": "TANKER",
+    "agent": "INTERADRIA",
+    "terminal": "SIOT",
+    "berth": "SIOT",
+    "from": "As Sidr",
+    "to": "Piraeus"
+   },
+   {
     "name": "AMADES",
     "type": "TANKER",
     "agent": "GFC SHIPPING",
@@ -453,24 +462,25 @@
    "PLT": "green"
   },
   "fernetti": {
-   "total": 187,
-   "red": 166,
-   "green": 21,
+   "total": 186,
+   "red": 167,
+   "green": 19,
    "by_terminal": {
-    "PLT": 128,
-    "SAMER SEAPORTS TERMINALS": 50,
+    "PLT": 126,
+    "SAMER SEAPORTS TERMINALS": 51,
     "T.I.M.T. - MOLO VI": 9
    }
   },
   "preavvisi": {
-   "total": 311,
+   "total": 312,
    "states": {
     "PREAVVISO DOGANALE DA FARE": 288,
-    "ACCETTATO DALLA DOGANA": 23
+    "ACCETTATO DALLA DOGANA": 23,
+    "ALTRO": 1
    },
    "by_terminal": {
     "TRIESTE MARINE TERMINAL": 181,
-    "PLT": 59,
+    "PLT": 60,
     "AREA DI FREEESTE": 21,
     "T.I.M.T. - MOLO VI": 20,
     "SAMER SEAPORTS TERMINALS": 19,
@@ -490,16 +500,16 @@
     "type": 80,
     "length": 274,
     "beam": 48,
-    "heading": 314,
-    "cog": 314.4,
-    "sog": 13.1,
+    "heading": 323,
+    "cog": 324.3,
+    "sog": 13.6,
     "status": 0,
     "destination": "TRIESTE ITALY",
     "eta": "12-29 22:00",
     "source": "station",
-    "lat": 42.899786666666664,
-    "lon": 15.340606666666668,
-    "seen": "2026-12-29T01:39:18Z",
+    "lat": 43.2272,
+    "lon": 14.977856666666666,
+    "seen": "2026-12-29T03:34:48Z",
     "flag": "MH"
    },
    {
@@ -517,7 +527,7 @@
     "source": "station",
     "lat": 45.6536,
     "lon": 13.7693,
-    "seen": "2026-12-29T01:34:42Z",
+    "seen": "2026-12-29T03:48:15Z",
     "flag": "IT"
    },
    {
@@ -539,8 +549,8 @@
     "flag": "IT"
    }
   ],
-  "skipped_sources": 58,
-  "at": "2026-12-29T01:42+00:00",
+  "skipped_sources": 61,
+  "at": "2026-12-29T04:01+00:00",
   "attribution": "Open Waters AIS (https://openwaters.io/ais/); Open Waters AIS (https://openwaters.io/ais/). aisstream.io",
   "note": "Open Waters AIS, fotografia oraria dell'Adriatico"
  },
@@ -549,27 +559,6 @@
   "note": "Chiave TomTom non configurata"
  },
  "history": [
-  {
-   "ts": "2026-12-22T02:00:12.649707+00:00",
-   "fernetti": 236,
-   "fernetti_red": 173,
-   "preavvisi": 1560,
-   "ships": 12
-  },
-  {
-   "ts": "2026-12-22T02:50:46.449325+00:00",
-   "fernetti": 237,
-   "fernetti_red": 173,
-   "preavvisi": 1560,
-   "ships": 12
-  },
-  {
-   "ts": "2026-12-22T03:49:03.132138+00:00",
-   "fernetti": 237,
-   "fernetti_red": 173,
-   "preavvisi": 1561,
-   "ships": 12
-  },
   {
    "ts": "2026-12-22T04:50:22.210578+00:00",
    "fernetti": 237,
@@ -1682,6 +1671,13 @@
    "fernetti_red": 166,
    "preavvisi": 311,
    "ships": 12
+  },
+  {
+   "ts": "2026-12-29T04:01:42.142821+00:00",
+   "fernetti": 186,
+   "fernetti_red": 167,
+   "preavvisi": 312,
+   "ships": 13
   }
  ],
  "stats": {
