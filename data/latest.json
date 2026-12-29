@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T05:50:32.131076+00:00",
+ "generated": "2026-12-29T07:16:41.382952+00:00",
  "dials": {
   "accesso": {
    "level": "good",
@@ -8,8 +8,8 @@
   },
   "fernetti": {
    "level": "warning",
-   "value": "188 mezzi fermi",
-   "note": "169 con semaforo rosso; diretti a PLT 128, Samer (Molo VI) 51, TIMT (Molo VI) 9"
+   "value": "187 mezzi fermi",
+   "note": "156 con semaforo rosso; diretti a PLT 127, Samer (Molo VI) 51, TIMT (Molo VI) 9"
   },
   "meteo": {
    "level": "good",
@@ -357,15 +357,6 @@
     "to": "Rotterdam"
    },
    {
-    "name": "MSC MONICA CRISTINA",
-    "type": "FULL CONTAINER",
-    "agent": "NCS",
-    "terminal": "T.M.T.-MOLO VII",
-    "berth": "",
-    "from": "Haifa",
-    "to": "Malaga"
-   },
-   {
     "name": "MSC RACHEL F",
     "type": "FULL CONTAINER",
     "agent": "NCS",
@@ -382,6 +373,15 @@
     "berth": "32",
     "from": "Pendik",
     "to": "Pendik"
+   },
+   {
+    "name": "MSC MONICA CRISTINA",
+    "type": "FULL CONTAINER",
+    "agent": "NCS",
+    "terminal": "T.M.T.-MOLO VII",
+    "berth": "",
+    "from": "Haifa",
+    "to": "Malaga"
    },
    {
     "name": "PROMETHEUS ENERGY",
@@ -489,25 +489,25 @@
    "PLT": "green"
   },
   "fernetti": {
-   "total": 188,
-   "red": 169,
-   "green": 19,
+   "total": 187,
+   "red": 156,
+   "green": 31,
    "by_terminal": {
-    "PLT": 128,
+    "PLT": 127,
     "SAMER SEAPORTS TERMINALS": 51,
     "T.I.M.T. - MOLO VI": 9
    }
   },
   "preavvisi": {
-   "total": 312,
+   "total": 313,
    "states": {
-    "PREAVVISO DOGANALE DA FARE": 288,
+    "PREAVVISO DOGANALE DA FARE": 289,
     "ACCETTATO DALLA DOGANA": 23,
     "ALTRO": 1
    },
    "by_terminal": {
     "TRIESTE MARINE TERMINAL": 181,
-    "PLT": 60,
+    "PLT": 61,
     "AREA DI FREEESTE": 21,
     "T.I.M.T. - MOLO VI": 20,
     "SAMER SEAPORTS TERMINALS": 19,
@@ -522,22 +522,22 @@
  "ais": {
   "ships": [
    {
-    "name": "10^ MRSC TRIESTE",
-    "mmsi": 992476137,
-    "type": 1,
-    "length": null,
-    "beam": null,
-    "heading": null,
-    "cog": null,
-    "sog": null,
-    "status": null,
-    "destination": "",
-    "eta": "",
+    "name": "NORDROSE",
+    "mmsi": 255806155,
+    "type": 80,
+    "length": 229,
+    "beam": 42,
+    "heading": 316,
+    "cog": 314.9,
+    "sog": 12.7,
+    "status": 0,
+    "destination": "EGSKT>ITTRS",
+    "eta": "12-30 04:00",
     "source": "station",
-    "lat": 45.6536,
-    "lon": 13.7693,
-    "seen": "2026-12-29T05:47:00Z",
-    "flag": "IT"
+    "lat": 42.37190666666667,
+    "lon": 16.111038333333333,
+    "seen": "2026-12-29T07:04:10Z",
+    "flag": "PT"
    },
    {
     "name": "BINA II",
@@ -558,8 +558,8 @@
     "flag": "IT"
    }
   ],
-  "skipped_sources": 63,
-  "at": "2026-12-29T05:50+00:00",
+  "skipped_sources": 65,
+  "at": "2026-12-29T07:16+00:00",
   "attribution": "Open Waters AIS (https://openwaters.io/ais/); Open Waters AIS (https://openwaters.io/ais/). aisstream.io",
   "note": "Open Waters AIS, fotografia oraria dell'Adriatico"
  },
@@ -568,13 +568,6 @@
   "note": "Chiave TomTom non configurata"
  },
  "history": [
-  {
-   "ts": "2026-12-22T06:59:22.868158+00:00",
-   "fernetti": 239,
-   "fernetti_red": 214,
-   "preavvisi": 1561,
-   "ships": 16
-  },
   {
    "ts": "2026-12-22T08:04:06.566358+00:00",
    "fernetti": 242,
@@ -1679,6 +1672,13 @@
    "fernetti": 188,
    "fernetti_red": 169,
    "preavvisi": 312,
+   "ships": 16
+  },
+  {
+   "ts": "2026-12-29T07:16:41.382952+00:00",
+   "fernetti": 187,
+   "fernetti_red": 156,
+   "preavvisi": 313,
    "ships": 16
   }
  ],
