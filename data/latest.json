@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T18:49:09.550610+00:00",
+ "generated": "2026-12-29T19:49:37.775249+00:00",
  "dials": {
   "accesso": {
    "level": "good",
@@ -8,8 +8,8 @@
   },
   "fernetti": {
    "level": "good",
-   "value": "141 mezzi fermi",
-   "note": "106 con semaforo rosso; diretti a PLT 109, Samer (Molo VI) 25, TIMT (Molo VI) 7"
+   "value": "135 mezzi fermi",
+   "note": "106 con semaforo rosso; diretti a PLT 105, Samer (Molo VI) 24, TIMT (Molo VI) 6"
   },
   "meteo": {
    "level": "good",
@@ -33,11 +33,37 @@
   },
   "navi": {
    "level": "info",
-   "value": "15 navi",
+   "value": "14 navi",
    "note": "In porto o in arrivo (Sinfomar); 1 segnali AIS nel Golfo"
   }
  },
  "items": [
+  {
+   "id": "cffd7c9fd623",
+   "source": "AdriaPorts",
+   "title": "Trieste, FAI chiede apertura parcheggio per Tir alle Noghere",
+   "sub": "Vista la saturazione di Fernetti, la Federazione autotrasportatori chiede di rendere operativo il nuovo piazzale di Muggia",
+   "link": "https://www.adriaports.com/it/logistica/trieste-fai-chiede-apertura-parcheggio-per-tir-alle-noghere/",
+   "date": "Tue, 29 Dec 2026 19:08:02 +0000",
+   "kind": "news",
+   "relevant": true,
+   "severity": "bassa",
+   "category": null,
+   "ai": false
+  },
+  {
+   "id": "e21b336b7a04",
+   "source": "AdriaPorts",
+   "title": "Porto Marghera, FHP chiede una concessione di 25 anni",
+   "sub": "Canone demaniale di 2,29 milioni di euro all’anno per l’ex terminal Multi Service. Entro il 12 febbraio eventuali concorrenti",
+   "link": "https://www.adriaports.com/it/shipping/porto-marghera-fhp-chiede-una-concessione-di-25-anni/",
+   "date": "Tue, 29 Dec 2026 19:04:01 +0000",
+   "kind": "news",
+   "relevant": true,
+   "severity": "bassa",
+   "category": null,
+   "ai": false
+  },
   {
    "id": "342056768f90",
    "source": "AdriaPorts",
@@ -136,32 +162,6 @@
    "sub": "Il sindaco del capoluogo marchigiano annuncia una permanenza di circa sei mesi prima del trasferimento in Liguria per manutenzione straordinaria",
    "link": "https://www.adriaports.com/it/yachting/sailing-yacht-a-da-trieste-ad-ancona-e-poi-a-genova/",
    "date": "Fri, 25 Dec 2026 22:55:19 +0000",
-   "kind": "news",
-   "relevant": true,
-   "severity": "bassa",
-   "category": null,
-   "ai": false
-  },
-  {
-   "id": "74ab6a6ad2e7",
-   "source": "AdriaPorts",
-   "title": "Interporto Padova, dividendo straordinario da quasi 20 milioni",
-   "sub": "La distribuzione nell’anno della cessione del70% del terminal a PSA e Logtainer e della fusione con Padova Hall",
-   "link": "https://www.adriaports.com/it/logistica/interporto-padova-dividendo-straordinario-da-quasi-20-milioni/",
-   "date": "Fri, 25 Dec 2026 21:51:25 +0000",
-   "kind": "news",
-   "relevant": true,
-   "severity": "bassa",
-   "category": null,
-   "ai": false
-  },
-  {
-   "id": "b141de4546ac",
-   "source": "AdriaPorts",
-   "title": "Porto di Trieste, protocollo con il Corpo consolare",
-   "sub": "L’obiettivo è rafforzare i rapporti con i Paesi rappresentati in città e sviluppare opportunità per traffici, investimenti e collegamenti",
-   "link": "https://www.adriaports.com/it/shipping/porto-di-trieste-protocollo-con-il-corpo-consolare/",
-   "date": "Thu, 24 Dec 2026 16:38:44 +0000",
    "kind": "news",
    "relevant": true,
    "severity": "bassa",
@@ -302,15 +302,6 @@
  "sinfomar": {
   "ships": [
    {
-    "name": "ASLIHAN",
-    "type": "GENERAL CARGO",
-    "agent": "A.M.R.",
-    "terminal": "TERMINAL CEREALI - PROMOLOG",
-    "berth": "",
-    "from": "Porto Nogaro",
-    "to": "Cartagena"
-   },
-   {
     "name": "PATRIA",
     "type": "GENERAL CARGO",
     "agent": "DE PALO",
@@ -320,13 +311,13 @@
     "to": "Rotterdam"
    },
    {
-    "name": "ASSOS SEAWAYS",
-    "type": "RORO",
-    "agent": "SAMER & CO SHIPPING",
-    "terminal": "SCALO LEGNAMI - PLT",
-    "berth": "P.L.T.",
-    "from": "Mersin",
-    "to": "Mersin"
+    "name": "ASLIHAN",
+    "type": "GENERAL CARGO",
+    "agent": "A.M.R.",
+    "terminal": "TERMINAL CEREALI - PROMOLOG",
+    "berth": "",
+    "from": "Porto Nogaro",
+    "to": "Cartagena"
    },
    {
     "name": "ULUSOY-15",
@@ -443,13 +434,13 @@
    "PLT": "green"
   },
   "fernetti": {
-   "total": 141,
+   "total": 135,
    "red": 106,
-   "green": 35,
+   "green": 29,
    "by_terminal": {
-    "PLT": 109,
-    "SAMER SEAPORTS TERMINALS": 25,
-    "T.I.M.T. - MOLO VI": 7
+    "PLT": 105,
+    "SAMER SEAPORTS TERMINALS": 24,
+    "T.I.M.T. - MOLO VI": 6
    }
   },
   "preavvisi": {
@@ -481,21 +472,21 @@
     "type": 70,
     "length": 123,
     "beam": 18,
-    "heading": 320,
-    "cog": 319.2,
-    "sog": 11.1,
+    "heading": 322,
+    "cog": 321.4,
+    "sog": 11.5,
     "status": 0,
     "destination": "ITTRS",
     "eta": "12-30 15:00",
     "source": "station",
-    "lat": 42.72915,
-    "lon": 15.701933333333333,
-    "seen": "2026-12-29T18:41:44Z",
+    "lat": 42.889066666666665,
+    "lon": 15.517833333333334,
+    "seen": "2026-12-29T19:48:34Z",
     "flag": "NL"
    }
   ],
-  "skipped_sources": 61,
-  "at": "2026-12-29T18:49+00:00",
+  "skipped_sources": 59,
+  "at": "2026-12-29T19:49+00:00",
   "attribution": "Open Waters AIS (https://openwaters.io/ais/)",
   "note": "Open Waters AIS, fotografia oraria dell'Adriatico"
  },
@@ -504,13 +495,6 @@
   "note": "Chiave TomTom non configurata"
  },
  "history": [
-  {
-   "ts": "2026-12-22T19:49:18.376291+00:00",
-   "fernetti": 240,
-   "fernetti_red": 224,
-   "preavvisi": 1766,
-   "ships": 14
-  },
   {
    "ts": "2026-12-22T20:42:44.488021+00:00",
    "fernetti": 238,
@@ -1616,6 +1600,13 @@
    "fernetti_red": 106,
    "preavvisi": 428,
    "ships": 15
+  },
+  {
+   "ts": "2026-12-29T19:49:37.775249+00:00",
+   "fernetti": 135,
+   "fernetti_red": 106,
+   "preavvisi": 428,
+   "ships": 14
   }
  ],
  "stats": {
