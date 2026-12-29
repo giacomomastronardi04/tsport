@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-29T17:43:36.535504+00:00",
+ "generated": "2026-12-29T18:49:09.550610+00:00",
  "dials": {
   "accesso": {
-   "level": "critical",
-   "value": "Limitato",
-   "note": "Semafori Sinfomar: Porto (AdSP) verde, Punto Franco Nuovo rosso, PLT verde"
+   "level": "good",
+   "value": "Aperto",
+   "note": "Semafori Sinfomar: Porto (AdSP) verde, Punto Franco Nuovo verde, PLT verde"
   },
   "fernetti": {
    "level": "good",
-   "value": "149 mezzi fermi",
-   "note": "118 con semaforo rosso; diretti a PLT 113, Samer (Molo VI) 27, TIMT (Molo VI) 9"
+   "value": "141 mezzi fermi",
+   "note": "106 con semaforo rosso; diretti a PLT 109, Samer (Molo VI) 25, TIMT (Molo VI) 7"
   },
   "meteo": {
    "level": "good",
@@ -33,7 +33,7 @@
   },
   "navi": {
    "level": "info",
-   "value": "17 navi",
+   "value": "15 navi",
    "note": "In porto o in arrivo (Sinfomar); 1 segnali AIS nel Golfo"
   }
  },
@@ -383,15 +383,6 @@
     "to": "Ceyhan"
    },
    {
-    "name": "ROLLDOCK SUN",
-    "type": "OTHER",
-    "agent": "GFC SHIPPING",
-    "terminal": "PORTO INDUSTRIALE",
-    "berth": "ARS. H",
-    "from": "Vlissingen",
-    "to": "Rotterdam"
-   },
-   {
     "name": "INCRA",
     "type": "GENERAL CARGO",
     "agent": "GASTALDI",
@@ -437,15 +428,6 @@
     "to": "Pula"
    },
    {
-    "name": "RIZE",
-    "type": "GENERAL CARGO",
-    "agent": "A.M.R.",
-    "terminal": "TERMINAL CEREALI - PROMOLOG",
-    "berth": "",
-    "from": "Volos",
-    "to": "Rijeka"
-   },
-   {
     "name": "COBRA",
     "type": "OTHER",
     "agent": "GFC SHIPPING",
@@ -457,17 +439,17 @@
   ],
   "lights": {
    "Porto (AdSP)": "green",
-   "Punto Franco Nuovo": "red",
+   "Punto Franco Nuovo": "green",
    "PLT": "green"
   },
   "fernetti": {
-   "total": 149,
-   "red": 118,
-   "green": 31,
+   "total": 141,
+   "red": 106,
+   "green": 35,
    "by_terminal": {
-    "PLT": 113,
-    "SAMER SEAPORTS TERMINALS": 27,
-    "T.I.M.T. - MOLO VI": 9
+    "PLT": 109,
+    "SAMER SEAPORTS TERMINALS": 25,
+    "T.I.M.T. - MOLO VI": 7
    }
   },
   "preavvisi": {
@@ -479,13 +461,13 @@
    },
    "by_terminal": {
     "TRIESTE MARINE TERMINAL": 259,
-    "PLT": 71,
+    "PLT": 69,
     "AREA DI FREEESTE": 59,
     "T.I.M.T. - MOLO VI": 14,
     "SAMER SEAPORTS TERMINALS": 13,
     "GOKBORA ADSP ABA 008": 5,
+    "DONELLI MAG.57bis": 4,
     "DOTAZIONI IMBARCATE IN PFN": 2,
-    "DONELLI MAG.57bis": 2,
     "KORMAN MAG. 55": 2,
     "TTP TRAGHETTI ORM.57": 1
    }
@@ -494,26 +476,26 @@
  "ais": {
   "ships": [
    {
-    "name": "10^ MRSC TRIESTE",
-    "mmsi": 992476137,
-    "type": 1,
-    "length": null,
-    "beam": null,
-    "heading": null,
-    "cog": null,
-    "sog": null,
-    "status": null,
-    "destination": "",
-    "eta": "",
+    "name": "FWN SEA",
+    "mmsi": 244770273,
+    "type": 70,
+    "length": 123,
+    "beam": 18,
+    "heading": 320,
+    "cog": 319.2,
+    "sog": 11.1,
+    "status": 0,
+    "destination": "ITTRS",
+    "eta": "12-30 15:00",
     "source": "station",
-    "lat": 45.6536,
-    "lon": 13.7693,
-    "seen": "2026-12-29T17:42:39Z",
-    "flag": "IT"
+    "lat": 42.72915,
+    "lon": 15.701933333333333,
+    "seen": "2026-12-29T18:41:44Z",
+    "flag": "NL"
    }
   ],
-  "skipped_sources": 59,
-  "at": "2026-12-29T17:43+00:00",
+  "skipped_sources": 61,
+  "at": "2026-12-29T18:49+00:00",
   "attribution": "Open Waters AIS (https://openwaters.io/ais/)",
   "note": "Open Waters AIS, fotografia oraria dell'Adriatico"
  },
@@ -522,13 +504,6 @@
   "note": "Chiave TomTom non configurata"
  },
  "history": [
-  {
-   "ts": "2026-12-22T18:47:42.163464+00:00",
-   "fernetti": 243,
-   "fernetti_red": 225,
-   "preavvisi": 1767,
-   "ships": 15
-  },
   {
    "ts": "2026-12-22T19:49:18.376291+00:00",
    "fernetti": 240,
@@ -1634,6 +1609,13 @@
    "fernetti_red": 118,
    "preavvisi": 428,
    "ships": 17
+  },
+  {
+   "ts": "2026-12-29T18:49:09.550610+00:00",
+   "fernetti": 141,
+   "fernetti_red": 106,
+   "preavvisi": 428,
+   "ships": 15
   }
  ],
  "stats": {
