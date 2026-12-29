@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T23:39:22.987027+00:00",
+ "generated": "2026-12-29T01:42:05.049716+00:00",
  "dials": {
   "accesso": {
    "level": "good",
@@ -8,8 +8,8 @@
   },
   "fernetti": {
    "level": "warning",
-   "value": "188 mezzi fermi",
-   "note": "166 con semaforo rosso; diretti a PLT 129, Samer (Molo VI) 50, TIMT (Molo VI) 9"
+   "value": "187 mezzi fermi",
+   "note": "166 con semaforo rosso; diretti a PLT 128, Samer (Molo VI) 50, TIMT (Molo VI) 9"
   },
   "meteo": {
    "level": "good",
@@ -34,7 +34,7 @@
   "navi": {
    "level": "info",
    "value": "12 navi",
-   "note": "In porto o in arrivo (Sinfomar); 2 segnali AIS nel Golfo"
+   "note": "In porto o in arrivo (Sinfomar); 3 segnali AIS nel Golfo"
   }
  },
  "items": [
@@ -453,11 +453,11 @@
    "PLT": "green"
   },
   "fernetti": {
-   "total": 188,
+   "total": 187,
    "red": 166,
-   "green": 22,
+   "green": 21,
    "by_terminal": {
-    "PLT": 129,
+    "PLT": 128,
     "SAMER SEAPORTS TERMINALS": 50,
     "T.I.M.T. - MOLO VI": 9
    }
@@ -485,6 +485,24 @@
  "ais": {
   "ships": [
    {
+    "name": "NISSOS TIGANI",
+    "mmsi": 538012203,
+    "type": 80,
+    "length": 274,
+    "beam": 48,
+    "heading": 314,
+    "cog": 314.4,
+    "sog": 13.1,
+    "status": 0,
+    "destination": "TRIESTE ITALY",
+    "eta": "12-29 22:00",
+    "source": "station",
+    "lat": 42.899786666666664,
+    "lon": 15.340606666666668,
+    "seen": "2026-12-29T01:39:18Z",
+    "flag": "MH"
+   },
+   {
     "name": "10^ MRSC TRIESTE",
     "mmsi": 992476137,
     "type": 1,
@@ -499,7 +517,7 @@
     "source": "station",
     "lat": 45.6536,
     "lon": 13.7693,
-    "seen": "2026-12-28T23:35:58Z",
+    "seen": "2026-12-29T01:34:42Z",
     "flag": "IT"
    },
    {
@@ -521,8 +539,8 @@
     "flag": "IT"
    }
   ],
-  "skipped_sources": 59,
-  "at": "2026-12-28T23:39+00:00",
+  "skipped_sources": 58,
+  "at": "2026-12-29T01:42+00:00",
   "attribution": "Open Waters AIS (https://openwaters.io/ais/); Open Waters AIS (https://openwaters.io/ais/). aisstream.io",
   "note": "Open Waters AIS, fotografia oraria dell'Adriatico"
  },
@@ -531,13 +549,6 @@
   "note": "Chiave TomTom non configurata"
  },
  "history": [
-  {
-   "ts": "2026-12-22T00:56:49.589827+00:00",
-   "fernetti": 237,
-   "fernetti_red": 173,
-   "preavvisi": 1560,
-   "ships": 12
-  },
   {
    "ts": "2026-12-22T02:00:12.649707+00:00",
    "fernetti": 236,
@@ -1661,6 +1672,13 @@
   {
    "ts": "2026-12-28T23:39:22.987027+00:00",
    "fernetti": 188,
+   "fernetti_red": 166,
+   "preavvisi": 311,
+   "ships": 12
+  },
+  {
+   "ts": "2026-12-29T01:42:05.049716+00:00",
+   "fernetti": 187,
    "fernetti_red": 166,
    "preavvisi": 311,
    "ships": 12
