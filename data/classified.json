@@ -1405,5 +1405,41 @@
 "severity": "bassa",
 "category": null,
 "ai": false
+},
+"0bae92b182f3": {
+"relevant": false
+},
+"0bad96e1be73": {
+"relevant": false
+},
+"e9af646bd479": {
+"relevant": false
+},
+"6d54da62f135": {
+"relevant": false
+},
+"849b15868789": {
+"relevant": false
+},
+"373e0fb27ff0": {
+"relevant": false
+},
+"f4860a5c5a22": {
+"relevant": true,
+"severity": "bassa",
+"category": null,
+"ai": false
+},
+"6eb029ddc9d1": {
+"relevant": true,
+"severity": "bassa",
+"category": null,
+"ai": false
+},
+"8c378ff59a8e": {
+"relevant": true,
+"severity": "bassa",
+"category": null,
+"ai": false
 }
 }

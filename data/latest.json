@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T12:51:58.451221+00:00",
+ "generated": "2026-12-30T13:57:49.534646+00:00",
  "dials": {
   "accesso": {
    "level": "good",
@@ -8,8 +8,8 @@
   },
   "fernetti": {
    "level": "good",
-   "value": "133 mezzi fermi",
-   "note": "95 con semaforo rosso; diretti a PLT 98, Samer (Molo VI) 33, TIMT (Molo VI) 2"
+   "value": "125 mezzi fermi",
+   "note": "94 con semaforo rosso; diretti a PLT 94, Samer (Molo VI) 30, TIMT (Molo VI) 1"
   },
   "meteo": {
    "level": "warning",
@@ -38,6 +38,32 @@
   }
  },
  "items": [
+  {
+   "id": "f4860a5c5a22",
+   "source": "AdriaPorts",
+   "title": "Trieste capofila di tre progetti europei da 6,7 milioni di euro",
+   "sub": "Da dividere col porto di Monfalcone quasi 1,1 milioni per energie rinnovabili, digitalizzazione e sicurezza delle infrastrutture",
+   "link": "https://www.adriaports.com/it/shipping/trieste-capofila-di-tre-progetti-europei-da-67-milioni-di-euro/",
+   "date": "Wed, 30 Dec 2026 13:31:39 +0000",
+   "kind": "news",
+   "relevant": true,
+   "severity": "bassa",
+   "category": null,
+   "ai": false
+  },
+  {
+   "id": "6eb029ddc9d1",
+   "source": "AdriaPorts",
+   "title": "Ravenna, autorizzazione decennale per la Cooperativa Portuale",
+   "sub": "Oltre 400 lavoratori coinvolti nel servizio di fornitura di manodopera temporanea alle imprese terminaliste",
+   "link": "https://www.adriaports.com/it/shipping/ravenna-autorizzazione-decennale-per-la-cooperativa-portuale/",
+   "date": "Wed, 30 Dec 2026 13:17:06 +0000",
+   "kind": "news",
+   "relevant": true,
+   "severity": "bassa",
+   "category": null,
+   "ai": false
+  },
   {
    "id": "0db9409fb244",
    "source": "AdriaPorts",
@@ -143,38 +169,12 @@
    "ai": false
   },
   {
-   "id": "7663d904ab21",
-   "source": "AdriaPorts",
-   "title": "Porto di Capodistria congestionato: treni in ritardo fino a 48 ore",
-   "sub": "Livello critico di occupazione al terminal container. Restrizioni sulla rete ferroviaria slovena aggravano le difficoltà",
-   "link": "https://www.adriaports.com/it/logistica/porto-di-capodistria-congestionato-treni-in-ritardo-fino-a-48-ore/",
-   "date": "Sat, 26 Dec 2026 10:16:21 +0000",
-   "kind": "news",
-   "relevant": true,
-   "severity": "bassa",
-   "category": null,
-   "ai": false
-  },
-  {
-   "id": "cc6c594a7b24",
-   "source": "AdriaPorts",
-   "title": "Ue, nuove regole ambientali per le navi: si parte dal 2028",
-   "sub": "Ampliate le attività marittime includendo rimorchiatori, pilotine e navi di servizio portuale. Rivisti anche altri requisiti",
-   "link": "https://www.adriaports.com/it/shipping/ue-nuove-regole-ambientali-per-le-navi-si-parte-dal-2028/",
-   "date": "Sat, 26 Dec 2026 10:00:11 +0000",
-   "kind": "news",
-   "relevant": true,
-   "severity": "bassa",
-   "category": null,
-   "ai": false
-  },
-  {
-   "id": "bc22f8cef861",
+   "id": "8c378ff59a8e",
    "source": "Shipping Italy",
-   "title": "Gnv potenzia la flotta con la nave ro-ro ex Eurocargo Catania",
+   "title": "Avviato a Trieste il progetto per proteggere il porto da rischi fisici e cyber",
    "sub": "",
-   "link": "https://www.shippingitaly.it/2026/12/28/gnv-potenzia-la-flotta-con-la-nave-ro-ro-ex-eurocargo-catania/",
-   "date": "Mon, 28 Dec 2026 13:56:47 +0000",
+   "link": "https://www.shippingitaly.it/2026/12/30/avviato-a-trieste-il-progetto-per-proteggere-il-porto-da-rischi-fisici-e-cyber/",
+   "date": "Wed, 30 Dec 2026 08:30:23 +0000",
    "kind": "news",
    "relevant": true,
    "severity": "bassa",
@@ -455,28 +455,28 @@
    "PLT": "green"
   },
   "fernetti": {
-   "total": 133,
-   "red": 95,
-   "green": 38,
+   "total": 125,
+   "red": 94,
+   "green": 31,
    "by_terminal": {
-    "PLT": 98,
-    "SAMER SEAPORTS TERMINALS": 33,
-    "T.I.M.T. - MOLO VI": 2
+    "PLT": 94,
+    "SAMER SEAPORTS TERMINALS": 30,
+    "T.I.M.T. - MOLO VI": 1
    }
   },
   "preavvisi": {
-   "total": 447,
+   "total": 464,
    "states": {
-    "PREAVVISO DOGANALE DA FARE": 363,
-    "ACCETTATO DALLA DOGANA": 82,
+    "PREAVVISO DOGANALE DA FARE": 379,
+    "ACCETTATO DALLA DOGANA": 83,
     "ALTRO": 2
    },
    "by_terminal": {
-    "TRIESTE MARINE TERMINAL": 260,
-    "AREA DI FREEESTE": 80,
-    "PLT": 68,
-    "SAMER SEAPORTS TERMINALS": 22,
-    "T.I.M.T. - MOLO VI": 13,
+    "TRIESTE MARINE TERMINAL": 276,
+    "AREA DI FREEESTE": 81,
+    "PLT": 71,
+    "SAMER SEAPORTS TERMINALS": 21,
+    "T.I.M.T. - MOLO VI": 11,
     "GOKBORA ADSP ABA 008": 2,
     "DONELLI MAG.57bis": 1,
     "TTP TRAGHETTI ORM.57": 1
@@ -486,40 +486,40 @@
  "ais": {
   "ships": [
    {
+    "name": "VIKING YIDUN",
+    "mmsi": 258234000,
+    "type": 69,
+    "length": 228,
+    "beam": 32,
+    "heading": 319,
+    "cog": 321,
+    "sog": 13.7,
+    "status": 0,
+    "destination": "IT TRS",
+    "eta": "12-31 07:00",
+    "source": "station",
+    "lat": 42.71575666666667,
+    "lon": 15.750665,
+    "seen": "2026-12-30T13:57:31Z",
+    "flag": "NO"
+   },
+   {
     "name": "NS EVE",
     "mmsi": 314733000,
     "type": 70,
     "length": 92,
     "beam": 15,
     "heading": 90,
-    "cog": 90.3,
-    "sog": 10.1,
+    "cog": 90.1,
+    "sog": 10.3,
     "status": 0,
     "destination": "TRSSX",
     "eta": "01-05 08:00",
     "source": "station",
-    "lat": 42.042375,
-    "lon": 15.569236666666665,
-    "seen": "2026-12-30T12:51:35Z",
+    "lat": 42.04235166666667,
+    "lon": 15.740368333333333,
+    "seen": "2026-12-30T13:36:06Z",
     "flag": "BB"
-   },
-   {
-    "name": "VIKING YIDUN",
-    "mmsi": 258234000,
-    "type": 69,
-    "length": 228,
-    "beam": 32,
-    "heading": 321,
-    "cog": 320.8,
-    "sog": 13.6,
-    "status": 0,
-    "destination": "IT TRS",
-    "eta": "12-31 07:00",
-    "source": "station",
-    "lat": 42.519969999999994,
-    "lon": 15.964981666666667,
-    "seen": "2026-12-30T12:51:01Z",
-    "flag": "NO"
    },
    {
     "name": "10^ MRSC TRIESTE",
@@ -536,12 +536,12 @@
     "source": "station",
     "lat": 45.6536,
     "lon": 13.7693,
-    "seen": "2026-12-30T12:42:14Z",
+    "seen": "2026-12-30T13:56:22Z",
     "flag": "IT"
    }
   ],
-  "skipped_sources": 53,
-  "at": "2026-12-30T12:51+00:00",
+  "skipped_sources": 54,
+  "at": "2026-12-30T13:57+00:00",
   "attribution": "Open Waters AIS (https://openwaters.io/ais/)",
   "note": "Open Waters AIS, fotografia oraria dell'Adriatico"
  },
@@ -550,13 +550,6 @@
   "note": "Chiave TomTom non configurata"
  },
  "history": [
-  {
-   "ts": "2026-12-23T12:54:03.893795+00:00",
-   "fernetti": 266,
-   "fernetti_red": 238,
-   "preavvisi": 1613,
-   "ships": 15
-  },
   {
    "ts": "2026-12-23T13:58:03.656083+00:00",
    "fernetti": 278,
@@ -1675,6 +1668,13 @@
    "fernetti": 133,
    "fernetti_red": 95,
    "preavvisi": 447,
+   "ships": 15
+  },
+  {
+   "ts": "2026-12-30T13:57:49.534646+00:00",
+   "fernetti": 125,
+   "fernetti_red": 94,
+   "preavvisi": 464,
    "ships": 15
   }
  ],
