@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T22:39:04.444823+00:00",
+ "generated": "2026-12-30T23:36:00.784131+00:00",
  "dials": {
   "accesso": {
    "level": "good",
@@ -8,8 +8,8 @@
   },
   "fernetti": {
    "level": "good",
-   "value": "107 mezzi fermi",
-   "note": "92 con semaforo rosso; diretti a PLT 84, Samer (Molo VI) 22, TIMT (Molo VI) 1"
+   "value": "112 mezzi fermi",
+   "note": "97 con semaforo rosso; diretti a PLT 89, Samer (Molo VI) 22, TIMT (Molo VI) 1"
   },
   "meteo": {
    "level": "warning",
@@ -419,27 +419,27 @@
    "PLT": "green"
   },
   "fernetti": {
-   "total": 107,
-   "red": 92,
+   "total": 112,
+   "red": 97,
    "green": 15,
    "by_terminal": {
-    "PLT": 84,
+    "PLT": 89,
     "SAMER SEAPORTS TERMINALS": 22,
     "T.I.M.T. - MOLO VI": 1
    }
   },
   "preavvisi": {
-   "total": 635,
+   "total": 634,
    "states": {
     "PREAVVISO DOGANALE DA FARE": 545,
-    "ACCETTATO DALLA DOGANA": 88,
+    "ACCETTATO DALLA DOGANA": 87,
     "ALTRO": 2
    },
    "by_terminal": {
     "TRIESTE MARINE TERMINAL": 435,
     "AREA DI FREEESTE": 86,
     "PLT": 76,
-    "SAMER SEAPORTS TERMINALS": 27,
+    "SAMER SEAPORTS TERMINALS": 26,
     "T.I.M.T. - MOLO VI": 8,
     "GOKBORA ADSP ABA 008": 2,
     "TTP TRAGHETTI ORM.57": 1
@@ -449,7 +449,7 @@
  "ais": {
   "ships": [],
   "skipped_sources": 49,
-  "at": "2026-12-30T22:39+00:00",
+  "at": "2026-12-30T23:36+00:00",
   "attribution": "Open Waters AIS (https://openwaters.io/ais/)",
   "note": "Open Waters AIS, fotografia oraria dell'Adriatico"
  },
@@ -1576,6 +1576,13 @@
    "fernetti": 107,
    "fernetti_red": 92,
    "preavvisi": 635,
+   "ships": 11
+  },
+  {
+   "ts": "2026-12-30T23:36:00.784131+00:00",
+   "fernetti": 112,
+   "fernetti_red": 97,
+   "preavvisi": 634,
    "ships": 11
   }
  ],
