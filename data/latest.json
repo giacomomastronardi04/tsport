@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T02:50:15.522201+00:00",
+ "generated": "2026-12-30T03:52:25.503637+00:00",
  "dials": {
   "accesso": {
    "level": "good",
@@ -9,7 +9,7 @@
   "fernetti": {
    "level": "good",
    "value": "130 mezzi fermi",
-   "note": "103 con semaforo rosso; diretti a PLT 104, Samer (Molo VI) 23, TIMT (Molo VI) 3"
+   "note": "104 con semaforo rosso; diretti a PLT 104, Samer (Molo VI) 23, TIMT (Molo VI) 3"
   },
   "meteo": {
    "level": "good",
@@ -417,8 +417,8 @@
   },
   "fernetti": {
    "total": 130,
-   "red": 103,
-   "green": 27,
+   "red": 104,
+   "green": 26,
    "by_terminal": {
     "PLT": 104,
     "SAMER SEAPORTS TERMINALS": 23,
@@ -426,16 +426,16 @@
    }
   },
   "preavvisi": {
-   "total": 330,
+   "total": 331,
    "states": {
     "PREAVVISO DOGANALE DA FARE": 268,
     "ACCETTATO DALLA DOGANA": 61,
-    "ALTRO": 1
+    "ALTRO": 2
    },
    "by_terminal": {
     "TRIESTE MARINE TERMINAL": 176,
+    "PLT": 59,
     "AREA DI FREEESTE": 59,
-    "PLT": 58,
     "T.I.M.T. - MOLO VI": 14,
     "SAMER SEAPORTS TERMINALS": 13,
     "DONELLI MAG.57bis": 4,
@@ -462,12 +462,12 @@
     "source": "station",
     "lat": 45.6536,
     "lon": 13.7693,
-    "seen": "2026-12-30T02:48:27Z",
+    "seen": "2026-12-30T03:47:49Z",
     "flag": "IT"
    }
   ],
-  "skipped_sources": 58,
-  "at": "2026-12-30T02:50+00:00",
+  "skipped_sources": 59,
+  "at": "2026-12-30T03:52+00:00",
   "attribution": "Open Waters AIS (https://openwaters.io/ais/)",
   "note": "Open Waters AIS, fotografia oraria dell'Adriatico"
  },
@@ -476,13 +476,6 @@
   "note": "Chiave TomTom non configurata"
  },
  "history": [
-  {
-   "ts": "2026-12-23T03:50:11.385099+00:00",
-   "fernetti": 232,
-   "fernetti_red": 204,
-   "preavvisi": 1332,
-   "ships": 11
-  },
   {
    "ts": "2026-12-23T04:51:58.178227+00:00",
    "fernetti": 232,
@@ -1594,6 +1587,13 @@
    "fernetti": 130,
    "fernetti_red": 103,
    "preavvisi": 330,
+   "ships": 12
+  },
+  {
+   "ts": "2026-12-30T03:52:25.503637+00:00",
+   "fernetti": 130,
+   "fernetti_red": 104,
+   "preavvisi": 331,
    "ships": 12
   }
  ],
