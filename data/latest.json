@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T20:42:34.460221+00:00",
+ "generated": "2026-12-30T21:38:59.630476+00:00",
  "dials": {
   "accesso": {
    "level": "good",
@@ -8,8 +8,8 @@
   },
   "fernetti": {
    "level": "good",
-   "value": "108 mezzi fermi",
-   "note": "91 con semaforo rosso; diretti a PLT 84, Samer (Molo VI) 23, TIMT (Molo VI) 1"
+   "value": "106 mezzi fermi",
+   "note": "91 con semaforo rosso; diretti a PLT 83, Samer (Molo VI) 22, TIMT (Molo VI) 1"
   },
   "meteo": {
    "level": "warning",
@@ -33,8 +33,8 @@
   },
   "navi": {
    "level": "info",
-   "value": "13 navi",
-   "note": "In porto o in arrivo (Sinfomar); 2 segnali AIS nel Golfo"
+   "value": "11 navi",
+   "note": "In porto o in arrivo (Sinfomar); 1 segnali AIS nel Golfo"
   }
  },
  "items": [
@@ -350,15 +350,6 @@
     "to": "Malta (Valletta)"
    },
    {
-    "name": "DARDANELLES SEAWAYS",
-    "type": "RORO",
-    "agent": "SAMER & CO SHIPPING",
-    "terminal": "SST - SAMER SEAPORT",
-    "berth": "31",
-    "from": "Bari",
-    "to": "Pendik"
-   },
-   {
     "name": "ECO SALERNO",
     "type": "RORO",
     "agent": "PARISI",
@@ -384,15 +375,6 @@
     "berth": "",
     "from": "Porto Nogaro",
     "to": "Cartagena"
-   },
-   {
-    "name": "ULUSOY-15",
-    "type": "RORO",
-    "agent": "SAMER & CO SHIPPING",
-    "terminal": "T.I.M.T. - MOLO VI",
-    "berth": "43",
-    "from": "Cesme",
-    "to": "Cesme"
    },
    {
     "name": "AMIRA LOULIA",
@@ -437,12 +419,12 @@
    "PLT": "green"
   },
   "fernetti": {
-   "total": 108,
+   "total": 106,
    "red": 91,
-   "green": 17,
+   "green": 15,
    "by_terminal": {
-    "PLT": 84,
-    "SAMER SEAPORTS TERMINALS": 23,
+    "PLT": 83,
+    "SAMER SEAPORTS TERMINALS": 22,
     "T.I.M.T. - MOLO VI": 1
    }
   },
@@ -467,24 +449,6 @@
  "ais": {
   "ships": [
    {
-    "name": "ASPENDOS SEAWAYS",
-    "mmsi": 271000792,
-    "type": 70,
-    "length": 193,
-    "beam": 26,
-    "heading": 318,
-    "cog": 315.7,
-    "sog": 20.3,
-    "status": 0,
-    "destination": "ITTRS",
-    "eta": "12-31 05:15",
-    "source": "station",
-    "lat": 43.36187666666667,
-    "lon": 14.97268,
-    "seen": "2026-12-30T20:27:44Z",
-    "flag": "TR"
-   },
-   {
     "name": "10^ MRSC TRIESTE",
     "mmsi": 992476137,
     "type": 1,
@@ -499,12 +463,12 @@
     "source": "station",
     "lat": 45.6536,
     "lon": 13.7693,
-    "seen": "2026-12-30T20:37:00Z",
+    "seen": "2026-12-30T21:36:20Z",
     "flag": "IT"
    }
   ],
   "skipped_sources": 47,
-  "at": "2026-12-30T20:42+00:00",
+  "at": "2026-12-30T21:38+00:00",
   "attribution": "Open Waters AIS (https://openwaters.io/ais/)",
   "note": "Open Waters AIS, fotografia oraria dell'Adriatico"
  },
@@ -513,13 +477,6 @@
   "note": "Chiave TomTom non configurata"
  },
  "history": [
-  {
-   "ts": "2026-12-23T21:37:24.833453+00:00",
-   "fernetti": 274,
-   "fernetti_red": 101,
-   "preavvisi": 1751,
-   "ships": 12
-  },
   {
    "ts": "2026-12-23T22:38:58.369810+00:00",
    "fernetti": 267,
@@ -1632,6 +1589,13 @@
    "fernetti_red": 91,
    "preavvisi": 635,
    "ships": 13
+  },
+  {
+   "ts": "2026-12-30T21:38:59.630476+00:00",
+   "fernetti": 106,
+   "fernetti_red": 91,
+   "preavvisi": 635,
+   "ships": 11
   }
  ],
  "stats": {
