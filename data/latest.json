@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T13:57:49.534646+00:00",
+ "generated": "2026-12-30T14:51:45.363838+00:00",
  "dials": {
   "accesso": {
    "level": "good",
@@ -8,8 +8,8 @@
   },
   "fernetti": {
    "level": "good",
-   "value": "125 mezzi fermi",
-   "note": "94 con semaforo rosso; diretti a PLT 94, Samer (Molo VI) 30, TIMT (Molo VI) 1"
+   "value": "124 mezzi fermi",
+   "note": "96 con semaforo rosso; diretti a PLT 92, Samer (Molo VI) 31, TIMT (Molo VI) 1"
   },
   "meteo": {
    "level": "warning",
@@ -33,8 +33,8 @@
   },
   "navi": {
    "level": "info",
-   "value": "15 navi",
-   "note": "In porto o in arrivo (Sinfomar); 3 segnali AIS nel Golfo"
+   "value": "14 navi",
+   "note": "In porto o in arrivo (Sinfomar); 2 segnali AIS nel Golfo"
   }
  },
  "items": [
@@ -395,15 +395,6 @@
     "to": "Malaga"
    },
    {
-    "name": "INCRA",
-    "type": "GENERAL CARGO",
-    "agent": "GASTALDI",
-    "terminal": "ADRIATERMINAL",
-    "berth": "RADA",
-    "from": "St Nicolas",
-    "to": "Split"
-   },
-   {
     "name": "ARK FUTURA",
     "type": "RORO",
     "agent": "SAMER & CO SHIPPING",
@@ -455,30 +446,29 @@
    "PLT": "green"
   },
   "fernetti": {
-   "total": 125,
-   "red": 94,
-   "green": 31,
+   "total": 124,
+   "red": 96,
+   "green": 28,
    "by_terminal": {
-    "PLT": 94,
-    "SAMER SEAPORTS TERMINALS": 30,
+    "PLT": 92,
+    "SAMER SEAPORTS TERMINALS": 31,
     "T.I.M.T. - MOLO VI": 1
    }
   },
   "preavvisi": {
-   "total": 464,
+   "total": 471,
    "states": {
-    "PREAVVISO DOGANALE DA FARE": 379,
-    "ACCETTATO DALLA DOGANA": 83,
+    "PREAVVISO DOGANALE DA FARE": 385,
+    "ACCETTATO DALLA DOGANA": 84,
     "ALTRO": 2
    },
    "by_terminal": {
-    "TRIESTE MARINE TERMINAL": 276,
-    "AREA DI FREEESTE": 81,
-    "PLT": 71,
-    "SAMER SEAPORTS TERMINALS": 21,
-    "T.I.M.T. - MOLO VI": 11,
+    "TRIESTE MARINE TERMINAL": 283,
+    "AREA DI FREEESTE": 82,
+    "PLT": 69,
+    "SAMER SEAPORTS TERMINALS": 25,
+    "T.I.M.T. - MOLO VI": 9,
     "GOKBORA ADSP ABA 008": 2,
-    "DONELLI MAG.57bis": 1,
     "TTP TRAGHETTI ORM.57": 1
    }
   }
@@ -492,34 +482,16 @@
     "length": 228,
     "beam": 32,
     "heading": 319,
-    "cog": 321,
-    "sog": 13.7,
+    "cog": 319.4,
+    "sog": 13.9,
     "status": 0,
     "destination": "IT TRS",
     "eta": "12-31 07:00",
     "source": "station",
-    "lat": 42.71575666666667,
-    "lon": 15.750665,
-    "seen": "2026-12-30T13:57:31Z",
+    "lat": 42.843266666666665,
+    "lon": 15.610323333333334,
+    "seen": "2026-12-30T14:40:14Z",
     "flag": "NO"
-   },
-   {
-    "name": "NS EVE",
-    "mmsi": 314733000,
-    "type": 70,
-    "length": 92,
-    "beam": 15,
-    "heading": 90,
-    "cog": 90.1,
-    "sog": 10.3,
-    "status": 0,
-    "destination": "TRSSX",
-    "eta": "01-05 08:00",
-    "source": "station",
-    "lat": 42.04235166666667,
-    "lon": 15.740368333333333,
-    "seen": "2026-12-30T13:36:06Z",
-    "flag": "BB"
    },
    {
     "name": "10^ MRSC TRIESTE",
@@ -536,12 +508,12 @@
     "source": "station",
     "lat": 45.6536,
     "lon": 13.7693,
-    "seen": "2026-12-30T13:56:22Z",
+    "seen": "2026-12-30T14:51:24Z",
     "flag": "IT"
    }
   ],
-  "skipped_sources": 54,
-  "at": "2026-12-30T13:57+00:00",
+  "skipped_sources": 50,
+  "at": "2026-12-30T14:51+00:00",
   "attribution": "Open Waters AIS (https://openwaters.io/ais/)",
   "note": "Open Waters AIS, fotografia oraria dell'Adriatico"
  },
@@ -550,20 +522,6 @@
   "note": "Chiave TomTom non configurata"
  },
  "history": [
-  {
-   "ts": "2026-12-23T13:58:03.656083+00:00",
-   "fernetti": 278,
-   "fernetti_red": 239,
-   "preavvisi": 1633,
-   "ships": 15
-  },
-  {
-   "ts": "2026-12-23T14:50:58.245330+00:00",
-   "fernetti": 282,
-   "fernetti_red": 246,
-   "preavvisi": 1671,
-   "ships": 15
-  },
   {
    "ts": "2026-12-23T15:47:05.559054+00:00",
    "fernetti": 290,
@@ -1676,6 +1634,13 @@
    "fernetti_red": 94,
    "preavvisi": 464,
    "ships": 15
+  },
+  {
+   "ts": "2026-12-30T14:51:45.363838+00:00",
+   "fernetti": 124,
+   "fernetti_red": 96,
+   "preavvisi": 471,
+   "ships": 14
   }
  ],
  "stats": {
