@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T14:51:45.363838+00:00",
+ "generated": "2026-12-30T15:47:58.129290+00:00",
  "dials": {
   "accesso": {
    "level": "good",
@@ -8,8 +8,8 @@
   },
   "fernetti": {
    "level": "good",
-   "value": "124 mezzi fermi",
-   "note": "96 con semaforo rosso; diretti a PLT 92, Samer (Molo VI) 31, TIMT (Molo VI) 1"
+   "value": "126 mezzi fermi",
+   "note": "103 con semaforo rosso; diretti a PLT 93, Samer (Molo VI) 32, TIMT (Molo VI) 1"
   },
   "meteo": {
    "level": "warning",
@@ -33,7 +33,7 @@
   },
   "navi": {
    "level": "info",
-   "value": "14 navi",
+   "value": "15 navi",
    "note": "In porto o in arrivo (Sinfomar); 2 segnali AIS nel Golfo"
   }
  },
@@ -332,6 +332,15 @@
     "to": "Malta (Valletta)"
    },
    {
+    "name": "FWN SEA",
+    "type": "GENERAL CARGO",
+    "agent": "MEDMAR TRAMP SRL",
+    "terminal": "ADRIATERMINAL",
+    "berth": "12",
+    "from": "Malta (Valletta)",
+    "to": "Split"
+   },
+   {
     "name": "NORDROSE",
     "type": "TANKER",
     "agent": "MEDMAR TRAMP SRL",
@@ -446,28 +455,28 @@
    "PLT": "green"
   },
   "fernetti": {
-   "total": 124,
-   "red": 96,
-   "green": 28,
+   "total": 126,
+   "red": 103,
+   "green": 23,
    "by_terminal": {
-    "PLT": 92,
-    "SAMER SEAPORTS TERMINALS": 31,
+    "PLT": 93,
+    "SAMER SEAPORTS TERMINALS": 32,
     "T.I.M.T. - MOLO VI": 1
    }
   },
   "preavvisi": {
-   "total": 471,
+   "total": 493,
    "states": {
-    "PREAVVISO DOGANALE DA FARE": 385,
-    "ACCETTATO DALLA DOGANA": 84,
+    "PREAVVISO DOGANALE DA FARE": 406,
+    "ACCETTATO DALLA DOGANA": 85,
     "ALTRO": 2
    },
    "by_terminal": {
-    "TRIESTE MARINE TERMINAL": 283,
-    "AREA DI FREEESTE": 82,
-    "PLT": 69,
-    "SAMER SEAPORTS TERMINALS": 25,
-    "T.I.M.T. - MOLO VI": 9,
+    "TRIESTE MARINE TERMINAL": 303,
+    "AREA DI FREEESTE": 83,
+    "PLT": 68,
+    "SAMER SEAPORTS TERMINALS": 28,
+    "T.I.M.T. - MOLO VI": 8,
     "GOKBORA ADSP ABA 008": 2,
     "TTP TRAGHETTI ORM.57": 1
    }
@@ -476,44 +485,44 @@
  "ais": {
   "ships": [
    {
+    "name": "ASPENDOS SEAWAYS",
+    "mmsi": 271000792,
+    "type": 70,
+    "length": 193,
+    "beam": 26,
+    "heading": 318,
+    "cog": 317,
+    "sog": 12.1,
+    "status": 0,
+    "destination": "ITTRS",
+    "eta": "12-31 05:15",
+    "source": "station",
+    "lat": 42.3328,
+    "lon": 16.139663333333335,
+    "seen": "2026-12-30T15:30:25Z",
+    "flag": "TR"
+   },
+   {
     "name": "VIKING YIDUN",
     "mmsi": 258234000,
     "type": 69,
     "length": 228,
     "beam": 32,
-    "heading": 319,
-    "cog": 319.4,
-    "sog": 13.9,
+    "heading": 317,
+    "cog": 318.1,
+    "sog": 13.1,
     "status": 0,
     "destination": "IT TRS",
     "eta": "12-31 07:00",
     "source": "station",
-    "lat": 42.843266666666665,
-    "lon": 15.610323333333334,
-    "seen": "2026-12-30T14:40:14Z",
+    "lat": 43.032936666666664,
+    "lon": 15.394931666666668,
+    "seen": "2026-12-30T15:46:05Z",
     "flag": "NO"
-   },
-   {
-    "name": "10^ MRSC TRIESTE",
-    "mmsi": 992476137,
-    "type": 1,
-    "length": null,
-    "beam": null,
-    "heading": null,
-    "cog": null,
-    "sog": null,
-    "status": null,
-    "destination": "",
-    "eta": "",
-    "source": "station",
-    "lat": 45.6536,
-    "lon": 13.7693,
-    "seen": "2026-12-30T14:51:24Z",
-    "flag": "IT"
    }
   ],
-  "skipped_sources": 50,
-  "at": "2026-12-30T14:51+00:00",
+  "skipped_sources": 52,
+  "at": "2026-12-30T15:47+00:00",
   "attribution": "Open Waters AIS (https://openwaters.io/ais/)",
   "note": "Open Waters AIS, fotografia oraria dell'Adriatico"
  },
@@ -522,13 +531,6 @@
   "note": "Chiave TomTom non configurata"
  },
  "history": [
-  {
-   "ts": "2026-12-23T15:47:05.559054+00:00",
-   "fernetti": 290,
-   "fernetti_red": 255,
-   "preavvisi": 1688,
-   "ships": 15
-  },
   {
    "ts": "2026-12-23T16:47:45.519623+00:00",
    "fernetti": 290,
@@ -1641,6 +1643,13 @@
    "fernetti_red": 96,
    "preavvisi": 471,
    "ships": 14
+  },
+  {
+   "ts": "2026-12-30T15:47:58.129290+00:00",
+   "fernetti": 126,
+   "fernetti_red": 103,
+   "preavvisi": 493,
+   "ships": 15
   }
  ],
  "stats": {
