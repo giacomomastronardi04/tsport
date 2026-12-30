@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T19:49:39.969109+00:00",
+ "generated": "2026-12-30T20:42:34.460221+00:00",
  "dials": {
   "accesso": {
    "level": "good",
@@ -8,8 +8,8 @@
   },
   "fernetti": {
    "level": "good",
-   "value": "110 mezzi fermi",
-   "note": "89 con semaforo rosso; diretti a PLT 85, Samer (Molo VI) 24, TIMT (Molo VI) 1"
+   "value": "108 mezzi fermi",
+   "note": "91 con semaforo rosso; diretti a PLT 84, Samer (Molo VI) 23, TIMT (Molo VI) 1"
   },
   "meteo": {
    "level": "warning",
@@ -437,26 +437,26 @@
    "PLT": "green"
   },
   "fernetti": {
-   "total": 110,
-   "red": 89,
-   "green": 21,
+   "total": 108,
+   "red": 91,
+   "green": 17,
    "by_terminal": {
-    "PLT": 85,
-    "SAMER SEAPORTS TERMINALS": 24,
+    "PLT": 84,
+    "SAMER SEAPORTS TERMINALS": 23,
     "T.I.M.T. - MOLO VI": 1
    }
   },
   "preavvisi": {
-   "total": 565,
+   "total": 635,
    "states": {
-    "PREAVVISO DOGANALE DA FARE": 475,
+    "PREAVVISO DOGANALE DA FARE": 545,
     "ACCETTATO DALLA DOGANA": 88,
     "ALTRO": 2
    },
    "by_terminal": {
-    "TRIESTE MARINE TERMINAL": 368,
+    "TRIESTE MARINE TERMINAL": 435,
     "AREA DI FREEESTE": 86,
-    "PLT": 73,
+    "PLT": 76,
     "SAMER SEAPORTS TERMINALS": 27,
     "T.I.M.T. - MOLO VI": 8,
     "GOKBORA ADSP ABA 008": 2,
@@ -472,16 +472,16 @@
     "type": 70,
     "length": 193,
     "beam": 26,
-    "heading": 323,
-    "cog": 321.2,
-    "sog": 20,
+    "heading": 318,
+    "cog": 315.7,
+    "sog": 20.3,
     "status": 0,
     "destination": "ITTRS",
     "eta": "12-31 05:15",
     "source": "station",
-    "lat": 43.19388166666667,
-    "lon": 15.160051666666668,
-    "seen": "2026-12-30T19:49:20Z",
+    "lat": 43.36187666666667,
+    "lon": 14.97268,
+    "seen": "2026-12-30T20:27:44Z",
     "flag": "TR"
    },
    {
@@ -499,12 +499,12 @@
     "source": "station",
     "lat": 45.6536,
     "lon": 13.7693,
-    "seen": "2026-12-30T19:49:33Z",
+    "seen": "2026-12-30T20:37:00Z",
     "flag": "IT"
    }
   ],
-  "skipped_sources": 48,
-  "at": "2026-12-30T19:49+00:00",
+  "skipped_sources": 47,
+  "at": "2026-12-30T20:42+00:00",
   "attribution": "Open Waters AIS (https://openwaters.io/ais/)",
   "note": "Open Waters AIS, fotografia oraria dell'Adriatico"
  },
@@ -513,13 +513,6 @@
   "note": "Chiave TomTom non configurata"
  },
  "history": [
-  {
-   "ts": "2026-12-23T20:39:36.510327+00:00",
-   "fernetti": 286,
-   "fernetti_red": 229,
-   "preavvisi": 1751,
-   "ships": 12
-  },
   {
    "ts": "2026-12-23T21:37:24.833453+00:00",
    "fernetti": 274,
@@ -1631,6 +1624,13 @@
    "fernetti": 110,
    "fernetti_red": 89,
    "preavvisi": 565,
+   "ships": 13
+  },
+  {
+   "ts": "2026-12-30T20:42:34.460221+00:00",
+   "fernetti": 108,
+   "fernetti_red": 91,
+   "preavvisi": 635,
    "ships": 13
   }
  ],
