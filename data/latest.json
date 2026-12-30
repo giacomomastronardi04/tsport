@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T10:45:36.567184+00:00",
+ "generated": "2026-12-30T11:41:06.515160+00:00",
  "dials": {
   "accesso": {
    "level": "good",
@@ -8,12 +8,12 @@
   },
   "fernetti": {
    "level": "warning",
-   "value": "158 mezzi fermi",
-   "note": "119 con semaforo rosso; diretti a PLT 108, Samer (Molo VI) 41, TIMT (Molo VI) 9"
+   "value": "155 mezzi fermi",
+   "note": "115 con semaforo rosso; diretti a PLT 107, Samer (Molo VI) 40, TIMT (Molo VI) 8"
   },
   "meteo": {
-   "level": "good",
-   "value": "Nessun avviso",
+   "level": "warning",
+   "value": "1 avvisi",
    "note": "MeteoAlarm, area Friuli Venezia Giulia"
   },
   "scioperi": {
@@ -34,7 +34,7 @@
   "navi": {
    "level": "info",
    "value": "13 navi",
-   "note": "In porto o in arrivo (Sinfomar); 1 segnali AIS nel Golfo"
+   "note": "In porto o in arrivo (Sinfomar); 2 segnali AIS nel Golfo"
   }
  },
  "items": [
@@ -297,6 +297,18 @@
    "severity": "bassa",
    "category": null,
    "ai": false
+  },
+  {
+   "id": "5c373b68a000",
+   "source": "MeteoAlarm",
+   "title": "Yellow Rain Warning issued for Italy - Friuli Venezia Giulia",
+   "link": "https://meteoalarm.org?geocode=EMMA_ID:IT020",
+   "date": "2026-12-31T06:00:00+00:00",
+   "severity": "bassa",
+   "kind": "meteo",
+   "relevant": true,
+   "category": null,
+   "ai": false
   }
  ],
  "sinfomar": {
@@ -425,30 +437,30 @@
    "PLT": "green"
   },
   "fernetti": {
-   "total": 158,
-   "red": 119,
-   "green": 39,
+   "total": 155,
+   "red": 115,
+   "green": 40,
    "by_terminal": {
-    "PLT": 108,
-    "SAMER SEAPORTS TERMINALS": 41,
-    "T.I.M.T. - MOLO VI": 9
+    "PLT": 107,
+    "SAMER SEAPORTS TERMINALS": 40,
+    "T.I.M.T. - MOLO VI": 8
    }
   },
   "preavvisi": {
-   "total": 414,
+   "total": 435,
    "states": {
-    "PREAVVISO DOGANALE DA FARE": 336,
-    "ACCETTATO DALLA DOGANA": 76,
+    "PREAVVISO DOGANALE DA FARE": 355,
+    "ACCETTATO DALLA DOGANA": 78,
     "ALTRO": 2
    },
    "by_terminal": {
-    "TRIESTE MARINE TERMINAL": 229,
-    "AREA DI FREEESTE": 74,
-    "PLT": 71,
-    "SAMER SEAPORTS TERMINALS": 19,
-    "T.I.M.T. - MOLO VI": 15,
-    "DONELLI MAG.57bis": 3,
+    "TRIESTE MARINE TERMINAL": 251,
+    "AREA DI FREEESTE": 76,
+    "PLT": 70,
+    "SAMER SEAPORTS TERMINALS": 20,
+    "T.I.M.T. - MOLO VI": 14,
     "GOKBORA ADSP ABA 008": 2,
+    "DONELLI MAG.57bis": 1,
     "TTP TRAGHETTI ORM.57": 1
    }
   }
@@ -461,21 +473,39 @@
     "type": 70,
     "length": 92,
     "beam": 15,
-    "heading": 102,
-    "cog": 103.1,
-    "sog": 10,
+    "heading": 105,
+    "cog": 104.6,
+    "sog": 10.1,
     "status": 0,
     "destination": "TRSSX",
     "eta": "01-05 08:00",
     "source": "station",
-    "lat": 42.111401666666666,
-    "lon": 15.10426,
-    "seen": "2026-12-30T10:45:16Z",
+    "lat": 42.074661666666664,
+    "lon": 15.308651666666666,
+    "seen": "2026-12-30T11:40:57Z",
     "flag": "BB"
+   },
+   {
+    "name": "VIKING YIDUN",
+    "mmsi": 258234000,
+    "type": 69,
+    "length": 228,
+    "beam": 32,
+    "heading": 312,
+    "cog": 314,
+    "sog": 13,
+    "status": 0,
+    "destination": "IT TRS",
+    "eta": "12-31 07:00",
+    "source": "station",
+    "lat": 42.31971166666666,
+    "lon": 16.194778333333332,
+    "seen": "2026-12-30T11:40:50Z",
+    "flag": "NO"
    }
   ],
-  "skipped_sources": 57,
-  "at": "2026-12-30T10:45+00:00",
+  "skipped_sources": 56,
+  "at": "2026-12-30T11:41+00:00",
   "attribution": "Open Waters AIS (https://openwaters.io/ais/)",
   "note": "Open Waters AIS, fotografia oraria dell'Adriatico"
  },
@@ -484,13 +514,6 @@
   "note": "Chiave TomTom non configurata"
  },
  "history": [
-  {
-   "ts": "2026-12-23T10:48:19.041196+00:00",
-   "fernetti": 259,
-   "fernetti_red": 230,
-   "preavvisi": 1534,
-   "ships": 15
-  },
   {
    "ts": "2026-12-23T11:42:06.402286+00:00",
    "fernetti": 257,
@@ -1610,11 +1633,18 @@
    "fernetti_red": 119,
    "preavvisi": 414,
    "ships": 13
+  },
+  {
+   "ts": "2026-12-30T11:41:06.515160+00:00",
+   "fernetti": 155,
+   "fernetti_red": 115,
+   "preavvisi": 435,
+   "ships": 13
   }
  ],
  "stats": {
-  "checked": 32,
-  "kept": 20,
+  "checked": 33,
+  "kept": 21,
   "sources": 9
  },
  "errors": [
