@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T15:47:58.129290+00:00",
+ "generated": "2026-12-30T16:45:16.660140+00:00",
  "dials": {
   "accesso": {
    "level": "good",
@@ -8,8 +8,8 @@
   },
   "fernetti": {
    "level": "good",
-   "value": "126 mezzi fermi",
-   "note": "103 con semaforo rosso; diretti a PLT 93, Samer (Molo VI) 32, TIMT (Molo VI) 1"
+   "value": "127 mezzi fermi",
+   "note": "103 con semaforo rosso; diretti a PLT 93, Samer (Molo VI) 33, TIMT (Molo VI) 1"
   },
   "meteo": {
    "level": "warning",
@@ -34,7 +34,7 @@
   "navi": {
    "level": "info",
    "value": "15 navi",
-   "note": "In porto o in arrivo (Sinfomar); 2 segnali AIS nel Golfo"
+   "note": "In porto o in arrivo (Sinfomar); 4 segnali AIS nel Golfo"
   }
  },
  "items": [
@@ -455,28 +455,28 @@
    "PLT": "green"
   },
   "fernetti": {
-   "total": 126,
+   "total": 127,
    "red": 103,
-   "green": 23,
+   "green": 24,
    "by_terminal": {
     "PLT": 93,
-    "SAMER SEAPORTS TERMINALS": 32,
+    "SAMER SEAPORTS TERMINALS": 33,
     "T.I.M.T. - MOLO VI": 1
    }
   },
   "preavvisi": {
-   "total": 493,
+   "total": 553,
    "states": {
-    "PREAVVISO DOGANALE DA FARE": 406,
-    "ACCETTATO DALLA DOGANA": 85,
+    "PREAVVISO DOGANALE DA FARE": 463,
+    "ACCETTATO DALLA DOGANA": 88,
     "ALTRO": 2
    },
    "by_terminal": {
-    "TRIESTE MARINE TERMINAL": 303,
-    "AREA DI FREEESTE": 83,
-    "PLT": 68,
-    "SAMER SEAPORTS TERMINALS": 28,
-    "T.I.M.T. - MOLO VI": 8,
+    "TRIESTE MARINE TERMINAL": 350,
+    "AREA DI FREEESTE": 86,
+    "PLT": 73,
+    "SAMER SEAPORTS TERMINALS": 31,
+    "T.I.M.T. - MOLO VI": 10,
     "GOKBORA ADSP ABA 008": 2,
     "TTP TRAGHETTI ORM.57": 1
    }
@@ -490,17 +490,35 @@
     "type": 70,
     "length": 193,
     "beam": 26,
-    "heading": 318,
-    "cog": 317,
-    "sog": 12.1,
+    "heading": 320,
+    "cog": 318.6,
+    "sog": 12.8,
     "status": 0,
     "destination": "ITTRS",
     "eta": "12-31 05:15",
     "source": "station",
-    "lat": 42.3328,
-    "lon": 16.139663333333335,
-    "seen": "2026-12-30T15:30:25Z",
+    "lat": 42.51663833333334,
+    "lon": 15.905043333333333,
+    "seen": "2026-12-30T16:42:13Z",
     "flag": "TR"
+   },
+   {
+    "name": "HAFNIA SEA",
+    "mmsi": 255815000,
+    "type": 71,
+    "length": 187,
+    "beam": 31,
+    "heading": 318,
+    "cog": 320.4,
+    "sog": 16,
+    "status": 0,
+    "destination": "TRIESTE",
+    "eta": "12-31 07:15",
+    "source": "station",
+    "lat": 42.689861666666665,
+    "lon": 15.755166666666666,
+    "seen": "2026-12-30T16:28:50Z",
+    "flag": "PT"
    },
    {
     "name": "VIKING YIDUN",
@@ -508,21 +526,39 @@
     "type": 69,
     "length": 228,
     "beam": 32,
-    "heading": 317,
-    "cog": 318.1,
-    "sog": 13.1,
+    "heading": 323,
+    "cog": 321.4,
+    "sog": 12.9,
     "status": 0,
     "destination": "IT TRS",
     "eta": "12-31 07:00",
     "source": "station",
-    "lat": 43.032936666666664,
-    "lon": 15.394931666666668,
-    "seen": "2026-12-30T15:46:05Z",
+    "lat": 43.17022166666666,
+    "lon": 15.241213333333333,
+    "seen": "2026-12-30T16:34:23Z",
     "flag": "NO"
+   },
+   {
+    "name": "10^ MRSC TRIESTE",
+    "mmsi": 992476137,
+    "type": 1,
+    "length": null,
+    "beam": null,
+    "heading": null,
+    "cog": null,
+    "sog": null,
+    "status": null,
+    "destination": "",
+    "eta": "",
+    "source": "station",
+    "lat": 45.6536,
+    "lon": 13.7693,
+    "seen": "2026-12-30T16:39:33Z",
+    "flag": "IT"
    }
   ],
-  "skipped_sources": 52,
-  "at": "2026-12-30T15:47+00:00",
+  "skipped_sources": 51,
+  "at": "2026-12-30T16:45+00:00",
   "attribution": "Open Waters AIS (https://openwaters.io/ais/)",
   "note": "Open Waters AIS, fotografia oraria dell'Adriatico"
  },
@@ -1649,6 +1685,13 @@
    "fernetti": 126,
    "fernetti_red": 103,
    "preavvisi": 493,
+   "ships": 15
+  },
+  {
+   "ts": "2026-12-30T16:45:16.660140+00:00",
+   "fernetti": 127,
+   "fernetti_red": 103,
+   "preavvisi": 553,
    "ships": 15
   }
  ],
