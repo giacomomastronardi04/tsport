@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T09:49:24.120615+00:00",
+ "generated": "2026-12-30T10:45:36.567184+00:00",
  "dials": {
   "accesso": {
    "level": "good",
@@ -8,8 +8,8 @@
   },
   "fernetti": {
    "level": "warning",
-   "value": "153 mezzi fermi",
-   "note": "125 con semaforo rosso; diretti a PLT 107, Samer (Molo VI) 40, TIMT (Molo VI) 6"
+   "value": "158 mezzi fermi",
+   "note": "119 con semaforo rosso; diretti a PLT 108, Samer (Molo VI) 41, TIMT (Molo VI) 9"
   },
   "meteo": {
    "level": "good",
@@ -320,6 +320,15 @@
     "to": "Malta (Valletta)"
    },
    {
+    "name": "DARDANELLES SEAWAYS",
+    "type": "RORO",
+    "agent": "SAMER & CO SHIPPING",
+    "terminal": "SST - SAMER SEAPORT",
+    "berth": "31",
+    "from": "Bari",
+    "to": "Pendik"
+   },
+   {
     "name": "ECO SALERNO",
     "type": "RORO",
     "agent": "PARISI",
@@ -354,15 +363,6 @@
     "berth": "",
     "from": "Haifa",
     "to": "Malaga"
-   },
-   {
-    "name": "PROMETHEUS ENERGY",
-    "type": "TANKER",
-    "agent": "INTERADRIA",
-    "terminal": "SIOT",
-    "berth": "SIOT 1",
-    "from": "As Sidr",
-    "to": "Piraeus"
    },
    {
     "name": "INCRA",
@@ -425,31 +425,30 @@
    "PLT": "green"
   },
   "fernetti": {
-   "total": 153,
-   "red": 125,
-   "green": 28,
+   "total": 158,
+   "red": 119,
+   "green": 39,
    "by_terminal": {
-    "PLT": 107,
-    "SAMER SEAPORTS TERMINALS": 40,
-    "T.I.M.T. - MOLO VI": 6
+    "PLT": 108,
+    "SAMER SEAPORTS TERMINALS": 41,
+    "T.I.M.T. - MOLO VI": 9
    }
   },
   "preavvisi": {
-   "total": 391,
+   "total": 414,
    "states": {
-    "PREAVVISO DOGANALE DA FARE": 316,
-    "ACCETTATO DALLA DOGANA": 73,
+    "PREAVVISO DOGANALE DA FARE": 336,
+    "ACCETTATO DALLA DOGANA": 76,
     "ALTRO": 2
    },
    "by_terminal": {
-    "TRIESTE MARINE TERMINAL": 192,
-    "PLT": 81,
-    "AREA DI FREEESTE": 71,
-    "SAMER SEAPORTS TERMINALS": 21,
-    "T.I.M.T. - MOLO VI": 21,
+    "TRIESTE MARINE TERMINAL": 229,
+    "AREA DI FREEESTE": 74,
+    "PLT": 71,
+    "SAMER SEAPORTS TERMINALS": 19,
+    "T.I.M.T. - MOLO VI": 15,
+    "DONELLI MAG.57bis": 3,
     "GOKBORA ADSP ABA 008": 2,
-    "DOTAZIONI IMBARCATE IN PFN": 1,
-    "DONELLI MAG.57bis": 1,
     "TTP TRAGHETTI ORM.57": 1
    }
   }
@@ -463,20 +462,20 @@
     "length": 92,
     "beam": 15,
     "heading": 102,
-    "cog": 103.8,
-    "sog": 10.2,
+    "cog": 103.1,
+    "sog": 10,
     "status": 0,
     "destination": "TRSSX",
     "eta": "01-05 08:00",
     "source": "station",
-    "lat": 42.14789666666666,
-    "lon": 14.898448333333333,
-    "seen": "2026-12-30T09:49:06Z",
+    "lat": 42.111401666666666,
+    "lon": 15.10426,
+    "seen": "2026-12-30T10:45:16Z",
     "flag": "BB"
    }
   ],
   "skipped_sources": 57,
-  "at": "2026-12-30T09:49+00:00",
+  "at": "2026-12-30T10:45+00:00",
   "attribution": "Open Waters AIS (https://openwaters.io/ais/)",
   "note": "Open Waters AIS, fotografia oraria dell'Adriatico"
  },
@@ -485,13 +484,6 @@
   "note": "Chiave TomTom non configurata"
  },
  "history": [
-  {
-   "ts": "2026-12-23T09:50:46.595477+00:00",
-   "fernetti": 261,
-   "fernetti_red": 227,
-   "preavvisi": 1478,
-   "ships": 15
-  },
   {
    "ts": "2026-12-23T10:48:19.041196+00:00",
    "fernetti": 259,
@@ -1610,6 +1602,13 @@
    "fernetti": 153,
    "fernetti_red": 125,
    "preavvisi": 391,
+   "ships": 13
+  },
+  {
+   "ts": "2026-12-30T10:45:36.567184+00:00",
+   "fernetti": 158,
+   "fernetti_red": 119,
+   "preavvisi": 414,
    "ships": 13
   }
  ],
