@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T03:52:25.503637+00:00",
+ "generated": "2026-12-30T04:54:24.757325+00:00",
  "dials": {
   "accesso": {
    "level": "good",
@@ -34,7 +34,7 @@
   "navi": {
    "level": "info",
    "value": "12 navi",
-   "note": "In porto o in arrivo (Sinfomar); 1 segnali AIS nel Golfo"
+   "note": "In porto o in arrivo (Sinfomar); 2 segnali AIS nel Golfo"
   }
  },
  "items": [
@@ -448,6 +448,24 @@
  "ais": {
   "ships": [
    {
+    "name": "ARCHELAOS",
+    "mmsi": 538012582,
+    "type": 80,
+    "length": 274,
+    "beam": 48,
+    "heading": 146,
+    "cog": 145.7,
+    "sog": 11.3,
+    "status": 0,
+    "destination": "EXXON TRIESTE",
+    "eta": "01-01 16:00",
+    "source": "station",
+    "lat": 43.09728,
+    "lon": 15.048303333333333,
+    "seen": "2026-12-30T04:49:04Z",
+    "flag": "MH"
+   },
+   {
     "name": "10^ MRSC TRIESTE",
     "mmsi": 992476137,
     "type": 1,
@@ -462,12 +480,12 @@
     "source": "station",
     "lat": 45.6536,
     "lon": 13.7693,
-    "seen": "2026-12-30T03:47:49Z",
+    "seen": "2026-12-30T04:47:10Z",
     "flag": "IT"
    }
   ],
-  "skipped_sources": 59,
-  "at": "2026-12-30T03:52+00:00",
+  "skipped_sources": 60,
+  "at": "2026-12-30T04:54+00:00",
   "attribution": "Open Waters AIS (https://openwaters.io/ais/)",
   "note": "Open Waters AIS, fotografia oraria dell'Adriatico"
  },
@@ -476,13 +494,6 @@
   "note": "Chiave TomTom non configurata"
  },
  "history": [
-  {
-   "ts": "2026-12-23T04:51:58.178227+00:00",
-   "fernetti": 232,
-   "fernetti_red": 204,
-   "preavvisi": 1332,
-   "ships": 11
-  },
   {
    "ts": "2026-12-23T05:48:35.732402+00:00",
    "fernetti": 232,
@@ -1591,6 +1602,13 @@
   },
   {
    "ts": "2026-12-30T03:52:25.503637+00:00",
+   "fernetti": 130,
+   "fernetti_red": 104,
+   "preavvisi": 331,
+   "ships": 12
+  },
+  {
+   "ts": "2026-12-30T04:54:24.757325+00:00",
    "fernetti": 130,
    "fernetti_red": 104,
    "preavvisi": 331,
