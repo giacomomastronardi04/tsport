@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T19:43:18.182389+00:00",
+ "generated": "2026-12-31T20:38:37.640501+00:00",
  "dials": {
   "accesso": {
    "level": "good",
@@ -8,8 +8,8 @@
   },
   "fernetti": {
    "level": "good",
-   "value": "144 mezzi fermi",
-   "note": "102 con semaforo rosso; diretti a PLT 130, Samer (Molo VI) 12, TIMT (Molo VI) 2"
+   "value": "146 mezzi fermi",
+   "note": "103 con semaforo rosso; diretti a PLT 130, Samer (Molo VI) 14, TIMT (Molo VI) 2"
   },
   "meteo": {
    "level": "warning",
@@ -33,7 +33,7 @@
   },
   "navi": {
    "level": "info",
-   "value": "8 navi",
+   "value": "7 navi",
    "note": "In porto o in arrivo (Sinfomar); 2 segnali AIS nel Golfo"
   }
  },
@@ -341,15 +341,6 @@
     "to": "Venezia"
    },
    {
-    "name": "NORDROSE",
-    "type": "TANKER",
-    "agent": "MEDMAR TRAMP SRL",
-    "terminal": "SIOT",
-    "berth": "SIOT",
-    "from": "Sidi Kerir Terminal",
-    "to": "Sidi Kerir Terminal"
-   },
-   {
     "name": "ASLIHAN",
     "type": "GENERAL CARGO",
     "agent": "A.M.R.",
@@ -392,12 +383,12 @@
    "PLT": "green"
   },
   "fernetti": {
-   "total": 144,
-   "red": 102,
-   "green": 42,
+   "total": 146,
+   "red": 103,
+   "green": 43,
    "by_terminal": {
     "PLT": 130,
-    "SAMER SEAPORTS TERMINALS": 12,
+    "SAMER SEAPORTS TERMINALS": 14,
     "T.I.M.T. - MOLO VI": 2
    }
   },
@@ -428,16 +419,16 @@
     "type": 80,
     "length": 250,
     "beam": 44,
-    "heading": 320,
-    "cog": 319.7,
+    "heading": 318,
+    "cog": 315.6,
     "sog": 13.3,
     "status": 0,
     "destination": "ITTRS",
     "eta": "01-01 11:00",
     "source": "station",
-    "lat": 42.77585166666667,
-    "lon": 15.640306666666667,
-    "seen": "2026-12-31T19:42:41Z",
+    "lat": 42.933795,
+    "lon": 15.461536666666666,
+    "seen": "2026-12-31T20:37:21Z",
     "flag": "MT"
    },
    {
@@ -455,12 +446,12 @@
     "source": "station",
     "lat": 45.6536,
     "lon": 13.7693,
-    "seen": "2026-12-31T19:40:46Z",
+    "seen": "2026-12-31T20:35:32Z",
     "flag": "IT"
    }
   ],
-  "skipped_sources": 51,
-  "at": "2026-12-31T19:43+00:00",
+  "skipped_sources": 50,
+  "at": "2026-12-31T20:38+00:00",
   "attribution": "Open Waters AIS (https://openwaters.io/ais/)",
   "note": "Open Waters AIS, fotografia oraria dell'Adriatico"
  },
@@ -1588,6 +1579,13 @@
    "fernetti_red": 102,
    "preavvisi": 879,
    "ships": 8
+  },
+  {
+   "ts": "2026-12-31T20:38:37.640501+00:00",
+   "fernetti": 146,
+   "fernetti_red": 103,
+   "preavvisi": 879,
+   "ships": 7
   }
  ],
  "stats": {
