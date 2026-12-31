@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T10:48:44.563651+00:00",
+ "generated": "2026-12-31T11:44:13.710440+00:00",
  "dials": {
   "accesso": {
    "level": "good",
@@ -8,8 +8,8 @@
   },
   "fernetti": {
    "level": "warning",
-   "value": "173 mezzi fermi",
-   "note": "158 con semaforo rosso; diretti a PLT 136, Samer (Molo VI) 35, TIMT (Molo VI) 2"
+   "value": "177 mezzi fermi",
+   "note": "169 con semaforo rosso; diretti a PLT 142, Samer (Molo VI) 33, TIMT (Molo VI) 2"
   },
   "meteo": {
    "level": "warning",
@@ -34,7 +34,7 @@
   "navi": {
    "level": "info",
    "value": "12 navi",
-   "note": "In porto o in arrivo (Sinfomar); 1 segnali AIS nel Golfo"
+   "note": "In porto o in arrivo (Sinfomar)"
   }
  },
  "items": [
@@ -299,11 +299,11 @@
    "ai": false
   },
   {
-   "id": "5c373b68a000",
+   "id": "a5a62308e51c",
    "source": "MeteoAlarm",
-   "title": "Yellow Rain Warning issued for Italy - Friuli Venezia Giulia",
+   "title": "Yellow Wind Warning issued for Italy - Friuli Venezia Giulia",
    "link": "https://meteoalarm.org?geocode=EMMA_ID:IT020",
-   "date": "2026-12-31T06:00:00+00:00",
+   "date": "2027-01-01T15:00:00+00:00",
    "severity": "bassa",
    "kind": "meteo",
    "relevant": true,
@@ -428,57 +428,37 @@
    "PLT": "green"
   },
   "fernetti": {
-   "total": 173,
-   "red": 158,
-   "green": 15,
+   "total": 177,
+   "red": 169,
+   "green": 8,
    "by_terminal": {
-    "PLT": 136,
-    "SAMER SEAPORTS TERMINALS": 35,
+    "PLT": 142,
+    "SAMER SEAPORTS TERMINALS": 33,
     "T.I.M.T. - MOLO VI": 2
    }
   },
   "preavvisi": {
-   "total": 681,
+   "total": 675,
    "states": {
-    "PREAVVISO DOGANALE DA FARE": 586,
-    "ACCETTATO DALLA DOGANA": 92,
-    "ALTRO": 3
+    "PREAVVISO DOGANALE DA FARE": 580,
+    "ACCETTATO DALLA DOGANA": 93,
+    "ALTRO": 2
    },
    "by_terminal": {
-    "TRIESTE MARINE TERMINAL": 459,
-    "PLT": 100,
-    "AREA DI FREEESTE": 91,
-    "SAMER SEAPORTS TERMINALS": 20,
-    "T.I.M.T. - MOLO VI": 7,
+    "TRIESTE MARINE TERMINAL": 485,
+    "AREA DI FREEESTE": 92,
+    "PLT": 75,
+    "SAMER SEAPORTS TERMINALS": 14,
+    "T.I.M.T. - MOLO VI": 6,
     "GOKBORA ADSP ABA 008": 2,
-    "DONELLI MAG.57bis": 1,
     "TTP TRAGHETTI ORM.57": 1
    }
   }
  },
  "ais": {
-  "ships": [
-   {
-    "name": "10^ MRSC TRIESTE",
-    "mmsi": 992476137,
-    "type": 1,
-    "length": null,
-    "beam": null,
-    "heading": null,
-    "cog": null,
-    "sog": null,
-    "status": null,
-    "destination": "",
-    "eta": "",
-    "source": "station",
-    "lat": 45.6536,
-    "lon": 13.7693,
-    "seen": "2026-12-31T10:44:09Z",
-    "flag": "IT"
-   }
-  ],
-  "skipped_sources": 51,
-  "at": "2026-12-31T10:48+00:00",
+  "ships": [],
+  "skipped_sources": 54,
+  "at": "2026-12-31T11:44+00:00",
   "attribution": "Open Waters AIS (https://openwaters.io/ais/)",
   "note": "Open Waters AIS, fotografia oraria dell'Adriatico"
  },
@@ -1605,6 +1585,13 @@
    "fernetti": 173,
    "fernetti_red": 158,
    "preavvisi": 681,
+   "ships": 12
+  },
+  {
+   "ts": "2026-12-31T11:44:13.710440+00:00",
+   "fernetti": 177,
+   "fernetti_red": 169,
+   "preavvisi": 675,
    "ships": 12
   }
  ],
