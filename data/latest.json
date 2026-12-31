@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T22:37:55.128424+00:00",
+ "generated": "2026-12-31T23:34:23.509269+00:00",
  "dials": {
   "accesso": {
    "level": "good",
@@ -13,7 +13,7 @@
   },
   "meteo": {
    "level": "warning",
-   "value": "1 avvisi",
+   "value": "2 avvisi",
    "note": "MeteoAlarm, area Friuli Venezia Giulia"
   },
   "scioperi": {
@@ -34,7 +34,7 @@
   "navi": {
    "level": "info",
    "value": "8 navi",
-   "note": "In porto o in arrivo (Sinfomar)"
+   "note": "In porto o in arrivo (Sinfomar); 2 segnali AIS nel Golfo"
   }
  },
  "items": [
@@ -299,6 +299,18 @@
    "ai": false
   },
   {
+   "id": "fe87c1ebccda",
+   "source": "MeteoAlarm",
+   "title": "Yellow Rain Warning issued for Italy - Friuli Venezia Giulia",
+   "link": "https://meteoalarm.org?geocode=EMMA_ID:IT020",
+   "date": "2027-01-02T18:00:00+00:00",
+   "severity": "bassa",
+   "kind": "meteo",
+   "relevant": true,
+   "category": null,
+   "ai": false
+  },
+  {
    "id": "a5a62308e51c",
    "source": "MeteoAlarm",
    "title": "Yellow Wind Warning issued for Italy - Friuli Venezia Giulia",
@@ -402,16 +414,16 @@
    }
   },
   "preavvisi": {
-   "total": 879,
+   "total": 878,
    "states": {
     "PREAVVISO DOGANALE DA FARE": 784,
     "ACCETTATO DALLA DOGANA": 93,
-    "ALTRO": 2
+    "ALTRO": 1
    },
    "by_terminal": {
     "TRIESTE MARINE TERMINAL": 694,
     "AREA DI FREEESTE": 92,
-    "PLT": 70,
+    "PLT": 69,
     "SAMER SEAPORTS TERMINALS": 13,
     "T.I.M.T. - MOLO VI": 6,
     "GOKBORA ADSP ABA 008": 2,
@@ -421,9 +433,46 @@
   }
  },
  "ais": {
-  "ships": [],
-  "skipped_sources": 50,
-  "at": "2026-12-31T22:37+00:00",
+  "ships": [
+   {
+    "name": "ETNA",
+    "mmsi": 538012403,
+    "type": 70,
+    "length": 190,
+    "beam": 32,
+    "heading": 319,
+    "cog": 319.7,
+    "sog": 12.2,
+    "status": 0,
+    "destination": "ITTRS",
+    "eta": "01-01 19:00",
+    "source": "station",
+    "lat": 42.583998333333334,
+    "lon": 15.865995,
+    "seen": "2026-12-31T23:24:16Z",
+    "flag": "MH"
+   },
+   {
+    "name": "10^ MRSC TRIESTE",
+    "mmsi": 992476137,
+    "type": 1,
+    "length": null,
+    "beam": null,
+    "heading": null,
+    "cog": null,
+    "sog": null,
+    "status": null,
+    "destination": "",
+    "eta": "",
+    "source": "station",
+    "lat": 45.6536,
+    "lon": 13.7693,
+    "seen": "2026-12-31T23:33:36Z",
+    "flag": "IT"
+   }
+  ],
+  "skipped_sources": 49,
+  "at": "2026-12-31T23:34+00:00",
   "attribution": "Open Waters AIS (https://openwaters.io/ais/)",
   "note": "Open Waters AIS, fotografia oraria dell'Adriatico"
  },
@@ -432,13 +481,6 @@
   "note": "Chiave TomTom non configurata"
  },
  "history": [
-  {
-   "ts": "2026-12-24T22:42:58.065449+00:00",
-   "fernetti": 271,
-   "fernetti_red": 250,
-   "preavvisi": 1163,
-   "ships": 12
-  },
   {
    "ts": "2026-12-24T23:39:02.070485+00:00",
    "fernetti": 271,
@@ -1558,11 +1600,18 @@
    "fernetti_red": 103,
    "preavvisi": 879,
    "ships": 8
+  },
+  {
+   "ts": "2026-12-31T23:34:23.509269+00:00",
+   "fernetti": 141,
+   "fernetti_red": 103,
+   "preavvisi": 878,
+   "ships": 8
   }
  ],
  "stats": {
-  "checked": 33,
-  "kept": 21,
+  "checked": 34,
+  "kept": 22,
   "sources": 9
  },
  "errors": [
