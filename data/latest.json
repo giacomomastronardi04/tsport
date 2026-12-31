@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T21:36:12.616512+00:00",
+ "generated": "2026-12-31T22:37:55.128424+00:00",
  "dials": {
   "accesso": {
    "level": "good",
@@ -8,8 +8,8 @@
   },
   "fernetti": {
    "level": "good",
-   "value": "142 mezzi fermi",
-   "note": "103 con semaforo rosso; diretti a PLT 128, Samer (Molo VI) 12, TIMT (Molo VI) 2"
+   "value": "141 mezzi fermi",
+   "note": "103 con semaforo rosso; diretti a PLT 127, Samer (Molo VI) 12, TIMT (Molo VI) 2"
   },
   "meteo": {
    "level": "warning",
@@ -33,8 +33,8 @@
   },
   "navi": {
    "level": "info",
-   "value": "7 navi",
-   "note": "In porto o in arrivo (Sinfomar); 2 segnali AIS nel Golfo"
+   "value": "8 navi",
+   "note": "In porto o in arrivo (Sinfomar)"
   }
  },
  "items": [
@@ -332,6 +332,15 @@
     "to": "Istanbul"
    },
    {
+    "name": "FRONT SPARTA",
+    "type": "TANKER",
+    "agent": "ISS TOSITTI",
+    "terminal": "SIOT",
+    "berth": "",
+    "from": "Georgetown",
+    "to": "Malta (Valletta)"
+   },
+   {
     "name": "VIKING YIDUN",
     "type": "PASSENGER SHIP",
     "agent": "SAMER & CO SHIPPING",
@@ -383,11 +392,11 @@
    "PLT": "green"
   },
   "fernetti": {
-   "total": 142,
+   "total": 141,
    "red": 103,
-   "green": 39,
+   "green": 38,
    "by_terminal": {
-    "PLT": 128,
+    "PLT": 127,
     "SAMER SEAPORTS TERMINALS": 12,
     "T.I.M.T. - MOLO VI": 2
    }
@@ -412,46 +421,9 @@
   }
  },
  "ais": {
-  "ships": [
-   {
-    "name": "SEARANGER",
-    "mmsi": 249981000,
-    "type": 80,
-    "length": 250,
-    "beam": 44,
-    "heading": 320,
-    "cog": 315.5,
-    "sog": 12.9,
-    "status": 0,
-    "destination": "ITTRS",
-    "eta": "01-01 11:00",
-    "source": "station",
-    "lat": 43.06795833333333,
-    "lon": 15.301006666666666,
-    "seen": "2026-12-31T21:25:22Z",
-    "flag": "MT"
-   },
-   {
-    "name": "10^ MRSC TRIESTE",
-    "mmsi": 992476137,
-    "type": 1,
-    "length": null,
-    "beam": null,
-    "heading": null,
-    "cog": null,
-    "sog": null,
-    "status": null,
-    "destination": "",
-    "eta": "",
-    "source": "station",
-    "lat": 45.6536,
-    "lon": 13.7693,
-    "seen": "2026-12-31T21:34:54Z",
-    "flag": "IT"
-   }
-  ],
-  "skipped_sources": 49,
-  "at": "2026-12-31T21:36+00:00",
+  "ships": [],
+  "skipped_sources": 50,
+  "at": "2026-12-31T22:37+00:00",
   "attribution": "Open Waters AIS (https://openwaters.io/ais/)",
   "note": "Open Waters AIS, fotografia oraria dell'Adriatico"
  },
@@ -1579,6 +1551,13 @@
    "fernetti_red": 103,
    "preavvisi": 879,
    "ships": 7
+  },
+  {
+   "ts": "2026-12-31T22:37:55.128424+00:00",
+   "fernetti": 141,
+   "fernetti_red": 103,
+   "preavvisi": 879,
+   "ships": 8
   }
  ],
  "stats": {
