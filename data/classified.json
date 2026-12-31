@@ -1459,5 +1459,29 @@
 "severity": "bassa",
 "category": null,
 "ai": false
+},
+"5d6f22ec1c8c": {
+"relevant": false
+},
+"3e7c1785fa20": {
+"relevant": false
+},
+"7b894f85a071": {
+"relevant": false
+},
+"eb893e42fe1b": {
+"relevant": false
+},
+"4a3f8801ad49": {
+"relevant": true,
+"severity": "bassa",
+"category": null,
+"ai": false
+},
+"0679dcbe2428": {
+"relevant": true,
+"severity": "bassa",
+"category": null,
+"ai": false
 }
 }

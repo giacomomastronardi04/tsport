@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T12:51:58.526779+00:00",
+ "generated": "2026-12-31T13:58:07.932504+00:00",
  "dials": {
   "accesso": {
    "level": "good",
@@ -8,8 +8,8 @@
   },
   "fernetti": {
    "level": "warning",
-   "value": "179 mezzi fermi",
-   "note": "134 con semaforo rosso; diretti a PLT 144, Samer (Molo VI) 33, TIMT (Molo VI) 2"
+   "value": "167 mezzi fermi",
+   "note": "125 con semaforo rosso; diretti a PLT 141, Samer (Molo VI) 24, TIMT (Molo VI) 2"
   },
   "meteo": {
    "level": "warning",
@@ -33,11 +33,37 @@
   },
   "navi": {
    "level": "info",
-   "value": "12 navi",
-   "note": "In porto o in arrivo (Sinfomar); 1 segnali AIS nel Golfo"
+   "value": "11 navi",
+   "note": "In porto o in arrivo (Sinfomar)"
   }
  },
  "items": [
+  {
+   "id": "4a3f8801ad49",
+   "source": "AdriaPorts",
+   "title": "Noghere, il nodo dei 60 milioni stanziati per il porto di Trieste",
+   "sub": "Finanziamento ministeriale destinato all'aumento della capacità portuale, ma accordi del 2023 escludono utilizzo come area retroportuale",
+   "link": "https://www.adriaports.com/it/logistica/noghere-il-nodo-dei-60-milioni-stanziati-per-il-porto-di-trieste/",
+   "date": "Thu, 31 Dec 2026 13:39:32 +0000",
+   "kind": "news",
+   "relevant": true,
+   "severity": "bassa",
+   "category": null,
+   "ai": false
+  },
+  {
+   "id": "0679dcbe2428",
+   "source": "AdriaPorts",
+   "title": "Porto Marghera, tre serbatoi per San Marco Petroli",
+   "sub": "Avviato il procedimento ambientale per l’ampliamento del deposito costiero, con capacità di stoccaggio di circa 155mila metri cubi",
+   "link": "https://www.adriaports.com/it/logistica/porto-marghera-tre-serbatoi-per-san-marco-petroli/",
+   "date": "Thu, 31 Dec 2026 13:03:40 +0000",
+   "kind": "news",
+   "relevant": true,
+   "severity": "bassa",
+   "category": null,
+   "ai": false
+  },
   {
    "id": "9ad97025ba68",
    "source": "AdriaPorts",
@@ -136,32 +162,6 @@
    "sub": "Il rogo è divampato nella notte a bordo di un'imbarcazione in costruzione. I sindacati chiedono verifiche sulla sicurezza",
    "link": "https://www.adriaports.com/it/cantieri/incendio-su-una-nave-in-costruzione-a-fincantieri-marghera-due-intossicati/",
    "date": "Mon, 28 Dec 2026 15:43:09 +0000",
-   "kind": "news",
-   "relevant": true,
-   "severity": "bassa",
-   "category": null,
-   "ai": false
-  },
-  {
-   "id": "8d415bcfa92e",
-   "source": "AdriaPorts",
-   "title": "Capodistria, 30 milioni per le infrastrutture del terminal container",
-   "sub": "Nuove officine, parcheggi per i mezzi operativi e stazioni di ricarica per veicoli elettrici. Investimento interamente a carico di Luka Koper",
-   "link": "https://www.adriaports.com/it/shipping/capodistria-30-milioni-per-le-infrastrutture-del-terminal-container/",
-   "date": "Sun, 27 Dec 2026 23:59:19 +0000",
-   "kind": "news",
-   "relevant": true,
-   "severity": "bassa",
-   "category": null,
-   "ai": false
-  },
-  {
-   "id": "1d2a679f4d57",
-   "source": "AdriaPorts",
-   "title": "Container, traffici verso il record di 200 milioni di Teu nel ’26",
-   "sub": "A ottobre 17,89 milioni, nuovo massimo mensile. HMM e COSCO crescono più del mercato, ritorno delle navi a Suez",
-   "link": "https://www.adriaports.com/it/news/container-traffici-verso-il-record-di-200-milioni-di-teu-nel-26/",
-   "date": "Sun, 27 Dec 2026 23:53:11 +0000",
    "kind": "news",
    "relevant": true,
    "severity": "bassa",
@@ -395,15 +395,6 @@
     "to": "Rotterdam"
    },
    {
-    "name": "STORIONE",
-    "type": "TUG",
-    "agent": "ABSIRTOSPED",
-    "terminal": "P.I.-CANALE NAVIGABILE",
-    "berth": "",
-    "from": "Porto Levante",
-    "to": "Venezia"
-   },
-   {
     "name": "JAGUAR",
     "type": "TUG",
     "agent": "TARABOCHIA",
@@ -428,26 +419,26 @@
    "PLT": "green"
   },
   "fernetti": {
-   "total": 179,
-   "red": 134,
-   "green": 45,
+   "total": 167,
+   "red": 125,
+   "green": 42,
    "by_terminal": {
-    "PLT": 144,
-    "SAMER SEAPORTS TERMINALS": 33,
+    "PLT": 141,
+    "SAMER SEAPORTS TERMINALS": 24,
     "T.I.M.T. - MOLO VI": 2
    }
   },
   "preavvisi": {
-   "total": 676,
+   "total": 675,
    "states": {
-    "PREAVVISO DOGANALE DA FARE": 581,
+    "PREAVVISO DOGANALE DA FARE": 580,
     "ACCETTATO DALLA DOGANA": 93,
     "ALTRO": 2
    },
    "by_terminal": {
     "TRIESTE MARINE TERMINAL": 488,
     "AREA DI FREEESTE": 92,
-    "PLT": 73,
+    "PLT": 72,
     "SAMER SEAPORTS TERMINALS": 13,
     "T.I.M.T. - MOLO VI": 6,
     "GOKBORA ADSP ABA 008": 2,
@@ -457,28 +448,9 @@
   }
  },
  "ais": {
-  "ships": [
-   {
-    "name": "10^ MRSC TRIESTE",
-    "mmsi": 992476137,
-    "type": 1,
-    "length": null,
-    "beam": null,
-    "heading": null,
-    "cog": null,
-    "sog": null,
-    "status": null,
-    "destination": "",
-    "eta": "",
-    "source": "station",
-    "lat": 45.6536,
-    "lon": 13.7693,
-    "seen": "2026-12-31T12:43:22Z",
-    "flag": "IT"
-   }
-  ],
-  "skipped_sources": 51,
-  "at": "2026-12-31T12:51+00:00",
+  "ships": [],
+  "skipped_sources": 53,
+  "at": "2026-12-31T13:58+00:00",
   "attribution": "Open Waters AIS (https://openwaters.io/ais/)",
   "note": "Open Waters AIS, fotografia oraria dell'Adriatico"
  },
@@ -487,13 +459,6 @@
   "note": "Chiave TomTom non configurata"
  },
  "history": [
-  {
-   "ts": "2026-12-24T12:53:29.597191+00:00",
-   "fernetti": 287,
-   "fernetti_red": 264,
-   "preavvisi": 1245,
-   "ships": 15
-  },
   {
    "ts": "2026-12-24T13:58:15.280083+00:00",
    "fernetti": 289,
@@ -1613,6 +1578,13 @@
    "fernetti_red": 134,
    "preavvisi": 676,
    "ships": 12
+  },
+  {
+   "ts": "2026-12-31T13:58:07.932504+00:00",
+   "fernetti": 167,
+   "fernetti_red": 125,
+   "preavvisi": 675,
+   "ships": 11
   }
  ],
  "stats": {
