@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T17:44:01.198966+00:00",
+ "generated": "2026-12-31T18:44:34.661255+00:00",
  "dials": {
   "accesso": {
    "level": "good",
@@ -8,8 +8,8 @@
   },
   "fernetti": {
    "level": "good",
-   "value": "149 mezzi fermi",
-   "note": "103 con semaforo rosso; diretti a PLT 134, Samer (Molo VI) 13, TIMT (Molo VI) 2"
+   "value": "145 mezzi fermi",
+   "note": "102 con semaforo rosso; diretti a PLT 131, Samer (Molo VI) 12, TIMT (Molo VI) 2"
   },
   "meteo": {
    "level": "warning",
@@ -33,11 +33,24 @@
   },
   "navi": {
    "level": "info",
-   "value": "9 navi",
-   "note": "In porto o in arrivo (Sinfomar); 1 segnali AIS nel Golfo"
+   "value": "8 navi",
+   "note": "In porto o in arrivo (Sinfomar)"
   }
  },
  "items": [
+  {
+   "id": "2c3db9272712",
+   "source": "AdriaPorts",
+   "title": "Chiusura Tunnel Tauri, le alternative per i treni di Trieste e CapodistriaÖBB prevede capacità limitata sulle altre linee ferroviarie austriache e un significativo allungamento dei percorsi",
+   "sub": "",
+   "link": "https://www.adriaports.com/it/ferrovie/tunnel-tauri-le-alternative-per-i-treni-di-trieste-e-capodistria/",
+   "date": "Thu, 31 Dec 2026 18:01:58 +0000",
+   "kind": "news",
+   "relevant": true,
+   "severity": "bassa",
+   "category": null,
+   "ai": false
+  },
   {
    "id": "a34982cbeb84",
    "source": "AdriaPorts",
@@ -156,19 +169,6 @@
    "ai": false
   },
   {
-   "id": "e21b336b7a04",
-   "source": "AdriaPorts",
-   "title": "Porto Marghera, FHP chiede una concessione di 25 anni",
-   "sub": "Canone demaniale di 2,29 milioni di euro all’anno per l’ex terminal Multi Service. Entro il 12 febbraio eventuali concorrenti",
-   "link": "https://www.adriaports.com/it/shipping/porto-marghera-fhp-chiede-una-concessione-di-25-anni/",
-   "date": "Tue, 29 Dec 2026 19:04:01 +0000",
-   "kind": "news",
-   "relevant": true,
-   "severity": "bassa",
-   "category": null,
-   "ai": false
-  },
-  {
    "id": "8c378ff59a8e",
    "source": "Shipping Italy",
    "title": "Avviato a Trieste il progetto per proteggere il porto da rischi fisici e cyber",
@@ -224,15 +224,6 @@
     "to": "Venezia"
    },
    {
-    "name": "HAFNIA SEA",
-    "type": "RORO",
-    "agent": "SAMER & CO SHIPPING",
-    "terminal": "SST - SAMER SEAPORT",
-    "berth": "32",
-    "from": "Pendik",
-    "to": "Pendik"
-   },
-   {
     "name": "NORDROSE",
     "type": "TANKER",
     "agent": "MEDMAR TRAMP SRL",
@@ -284,24 +275,24 @@
    "PLT": "green"
   },
   "fernetti": {
-   "total": 149,
-   "red": 103,
-   "green": 46,
+   "total": 145,
+   "red": 102,
+   "green": 43,
    "by_terminal": {
-    "PLT": 134,
-    "SAMER SEAPORTS TERMINALS": 13,
+    "PLT": 131,
+    "SAMER SEAPORTS TERMINALS": 12,
     "T.I.M.T. - MOLO VI": 2
    }
   },
   "preavvisi": {
-   "total": 673,
+   "total": 879,
    "states": {
-    "PREAVVISO DOGANALE DA FARE": 578,
+    "PREAVVISO DOGANALE DA FARE": 784,
     "ACCETTATO DALLA DOGANA": 93,
     "ALTRO": 2
    },
    "by_terminal": {
-    "TRIESTE MARINE TERMINAL": 488,
+    "TRIESTE MARINE TERMINAL": 694,
     "AREA DI FREEESTE": 92,
     "PLT": 70,
     "SAMER SEAPORTS TERMINALS": 13,
@@ -313,28 +304,9 @@
   }
  },
  "ais": {
-  "ships": [
-   {
-    "name": "10^ MRSC TRIESTE",
-    "mmsi": 992476137,
-    "type": 1,
-    "length": null,
-    "beam": null,
-    "heading": null,
-    "cog": null,
-    "sog": null,
-    "status": null,
-    "destination": "",
-    "eta": "",
-    "source": "station",
-    "lat": 45.6536,
-    "lon": 13.7693,
-    "seen": "2026-12-31T17:41:28Z",
-    "flag": "IT"
-   }
-  ],
-  "skipped_sources": 51,
-  "at": "2026-12-31T17:44+00:00",
+  "ships": [],
+  "skipped_sources": 53,
+  "at": "2026-12-31T18:44+00:00",
   "attribution": "Open Waters AIS (https://openwaters.io/ais/)",
   "note": "Open Waters AIS, fotografia oraria dell'Adriatico"
  },
@@ -343,13 +315,6 @@
   "note": "Chiave TomTom non configurata"
  },
  "history": [
-  {
-   "ts": "2026-12-24T18:44:22.425242+00:00",
-   "fernetti": 273,
-   "fernetti_red": 253,
-   "preavvisi": 1161,
-   "ships": 13
-  },
   {
    "ts": "2026-12-24T19:43:16.085778+00:00",
    "fernetti": 275,
@@ -1462,6 +1427,13 @@
    "fernetti_red": 103,
    "preavvisi": 673,
    "ships": 9
+  },
+  {
+   "ts": "2026-12-31T18:44:34.661255+00:00",
+   "fernetti": 145,
+   "fernetti_red": 102,
+   "preavvisi": 879,
+   "ships": 8
   }
  ],
  "stats": {
