@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T13:58:07.932504+00:00",
+ "generated": "2026-12-31T14:51:41.915269+00:00",
  "dials": {
   "accesso": {
    "level": "good",
@@ -8,8 +8,8 @@
   },
   "fernetti": {
    "level": "warning",
-   "value": "167 mezzi fermi",
-   "note": "125 con semaforo rosso; diretti a PLT 141, Samer (Molo VI) 24, TIMT (Molo VI) 2"
+   "value": "163 mezzi fermi",
+   "note": "135 con semaforo rosso; diretti a PLT 141, Samer (Molo VI) 20, TIMT (Molo VI) 2"
   },
   "meteo": {
    "level": "warning",
@@ -33,8 +33,8 @@
   },
   "navi": {
    "level": "info",
-   "value": "11 navi",
-   "note": "In porto o in arrivo (Sinfomar)"
+   "value": "10 navi",
+   "note": "In porto o in arrivo (Sinfomar); 1 segnali AIS nel Golfo"
   }
  },
  "items": [
@@ -323,6 +323,15 @@
     "to": "Rotterdam"
    },
    {
+    "name": "BAYRAKTAR UNITY",
+    "type": "BULK CARRIER",
+    "agent": "DE PALO",
+    "terminal": "ADRIATERMINAL",
+    "berth": "13",
+    "from": "Marghera",
+    "to": "Istanbul"
+   },
+   {
     "name": "VIKING YIDUN",
     "type": "PASSENGER SHIP",
     "agent": "SAMER & CO SHIPPING",
@@ -348,24 +357,6 @@
     "berth": "P.L.T.",
     "from": "Mersin",
     "to": "Mersin"
-   },
-   {
-    "name": "MONTE URBASA",
-    "type": "TANKER",
-    "agent": "MEDMAR TRAMP SRL",
-    "terminal": "SIOT",
-    "berth": "SIOT",
-    "from": "Sines",
-    "to": "Malta (Valletta)"
-   },
-   {
-    "name": "FWN SEA",
-    "type": "GENERAL CARGO",
-    "agent": "MEDMAR TRAMP SRL",
-    "terminal": "ADRIATERMINAL",
-    "berth": "12",
-    "from": "Malta (Valletta)",
-    "to": "Split"
    },
    {
     "name": "NORDROSE",
@@ -419,26 +410,26 @@
    "PLT": "green"
   },
   "fernetti": {
-   "total": 167,
-   "red": 125,
-   "green": 42,
+   "total": 163,
+   "red": 135,
+   "green": 28,
    "by_terminal": {
     "PLT": 141,
-    "SAMER SEAPORTS TERMINALS": 24,
+    "SAMER SEAPORTS TERMINALS": 20,
     "T.I.M.T. - MOLO VI": 2
    }
   },
   "preavvisi": {
-   "total": 675,
+   "total": 673,
    "states": {
-    "PREAVVISO DOGANALE DA FARE": 580,
+    "PREAVVISO DOGANALE DA FARE": 578,
     "ACCETTATO DALLA DOGANA": 93,
     "ALTRO": 2
    },
    "by_terminal": {
     "TRIESTE MARINE TERMINAL": 488,
     "AREA DI FREEESTE": 92,
-    "PLT": 72,
+    "PLT": 70,
     "SAMER SEAPORTS TERMINALS": 13,
     "T.I.M.T. - MOLO VI": 6,
     "GOKBORA ADSP ABA 008": 2,
@@ -448,9 +439,28 @@
   }
  },
  "ais": {
-  "ships": [],
-  "skipped_sources": 53,
-  "at": "2026-12-31T13:58+00:00",
+  "ships": [
+   {
+    "name": "10^ MRSC TRIESTE",
+    "mmsi": 992476137,
+    "type": 1,
+    "length": null,
+    "beam": null,
+    "heading": null,
+    "cog": null,
+    "sog": null,
+    "status": null,
+    "destination": "",
+    "eta": "",
+    "source": "station",
+    "lat": 45.6536,
+    "lon": 13.7693,
+    "seen": "2026-12-31T14:42:38Z",
+    "flag": "IT"
+   }
+  ],
+  "skipped_sources": 51,
+  "at": "2026-12-31T14:51+00:00",
   "attribution": "Open Waters AIS (https://openwaters.io/ais/)",
   "note": "Open Waters AIS, fotografia oraria dell'Adriatico"
  },
@@ -459,20 +469,6 @@
   "note": "Chiave TomTom non configurata"
  },
  "history": [
-  {
-   "ts": "2026-12-24T13:58:15.280083+00:00",
-   "fernetti": 289,
-   "fernetti_red": 263,
-   "preavvisi": 1221,
-   "ships": 14
-  },
-  {
-   "ts": "2026-12-24T14:49:02.241721+00:00",
-   "fernetti": 284,
-   "fernetti_red": 257,
-   "preavvisi": 1192,
-   "ships": 13
-  },
   {
    "ts": "2026-12-24T15:47:07.742743+00:00",
    "fernetti": 281,
@@ -1585,6 +1581,13 @@
    "fernetti_red": 125,
    "preavvisi": 675,
    "ships": 11
+  },
+  {
+   "ts": "2026-12-31T14:51:41.915269+00:00",
+   "fernetti": 163,
+   "fernetti_red": 135,
+   "preavvisi": 673,
+   "ships": 10
   }
  ],
  "stats": {
