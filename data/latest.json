@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T09:49:58.970523+00:00",
+ "generated": "2026-12-31T10:48:44.563651+00:00",
  "dials": {
   "accesso": {
    "level": "good",
@@ -8,8 +8,8 @@
   },
   "fernetti": {
    "level": "warning",
-   "value": "164 mezzi fermi",
-   "note": "150 con semaforo rosso; diretti a PLT 127, Samer (Molo VI) 37"
+   "value": "173 mezzi fermi",
+   "note": "158 con semaforo rosso; diretti a PLT 136, Samer (Molo VI) 35, TIMT (Molo VI) 2"
   },
   "meteo": {
    "level": "warning",
@@ -34,7 +34,7 @@
   "navi": {
    "level": "info",
    "value": "12 navi",
-   "note": "In porto o in arrivo (Sinfomar)"
+   "note": "In porto o in arrivo (Sinfomar); 1 segnali AIS nel Golfo"
   }
  },
  "items": [
@@ -428,36 +428,57 @@
    "PLT": "green"
   },
   "fernetti": {
-   "total": 164,
-   "red": 150,
-   "green": 14,
+   "total": 173,
+   "red": 158,
+   "green": 15,
    "by_terminal": {
-    "PLT": 127,
-    "SAMER SEAPORTS TERMINALS": 37
+    "PLT": 136,
+    "SAMER SEAPORTS TERMINALS": 35,
+    "T.I.M.T. - MOLO VI": 2
    }
   },
   "preavvisi": {
-   "total": 694,
+   "total": 681,
    "states": {
-    "PREAVVISO DOGANALE DA FARE": 602,
-    "ACCETTATO DALLA DOGANA": 90,
-    "ALTRO": 2
+    "PREAVVISO DOGANALE DA FARE": 586,
+    "ACCETTATO DALLA DOGANA": 92,
+    "ALTRO": 3
    },
    "by_terminal": {
-    "TRIESTE MARINE TERMINAL": 463,
-    "PLT": 110,
-    "AREA DI FREEESTE": 89,
-    "SAMER SEAPORTS TERMINALS": 22,
+    "TRIESTE MARINE TERMINAL": 459,
+    "PLT": 100,
+    "AREA DI FREEESTE": 91,
+    "SAMER SEAPORTS TERMINALS": 20,
     "T.I.M.T. - MOLO VI": 7,
     "GOKBORA ADSP ABA 008": 2,
+    "DONELLI MAG.57bis": 1,
     "TTP TRAGHETTI ORM.57": 1
    }
   }
  },
  "ais": {
-  "ships": [],
-  "skipped_sources": 54,
-  "at": "2026-12-31T09:49+00:00",
+  "ships": [
+   {
+    "name": "10^ MRSC TRIESTE",
+    "mmsi": 992476137,
+    "type": 1,
+    "length": null,
+    "beam": null,
+    "heading": null,
+    "cog": null,
+    "sog": null,
+    "status": null,
+    "destination": "",
+    "eta": "",
+    "source": "station",
+    "lat": 45.6536,
+    "lon": 13.7693,
+    "seen": "2026-12-31T10:44:09Z",
+    "flag": "IT"
+   }
+  ],
+  "skipped_sources": 51,
+  "at": "2026-12-31T10:48+00:00",
   "attribution": "Open Waters AIS (https://openwaters.io/ais/)",
   "note": "Open Waters AIS, fotografia oraria dell'Adriatico"
  },
@@ -466,13 +487,6 @@
   "note": "Chiave TomTom non configurata"
  },
  "history": [
-  {
-   "ts": "2026-12-24T09:51:32.193064+00:00",
-   "fernetti": 265,
-   "fernetti_red": 236,
-   "preavvisi": 1193,
-   "ships": 13
-  },
   {
    "ts": "2026-12-24T11:45:45.790017+00:00",
    "fernetti": 262,
@@ -1584,6 +1598,13 @@
    "fernetti": 164,
    "fernetti_red": 150,
    "preavvisi": 694,
+   "ships": 12
+  },
+  {
+   "ts": "2026-12-31T10:48:44.563651+00:00",
+   "fernetti": 173,
+   "fernetti_red": 158,
+   "preavvisi": 681,
    "ships": 12
   }
  ],
