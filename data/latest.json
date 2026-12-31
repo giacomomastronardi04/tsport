@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T15:46:12.982123+00:00",
+ "generated": "2026-12-31T16:46:47.371002+00:00",
  "dials": {
   "accesso": {
    "level": "good",
@@ -8,8 +8,8 @@
   },
   "fernetti": {
    "level": "warning",
-   "value": "162 mezzi fermi",
-   "note": "134 con semaforo rosso; diretti a PLT 140, Samer (Molo VI) 20, TIMT (Molo VI) 2"
+   "value": "156 mezzi fermi",
+   "note": "126 con semaforo rosso; diretti a PLT 137, Samer (Molo VI) 17, TIMT (Molo VI) 2"
   },
   "meteo": {
    "level": "warning",
@@ -34,10 +34,23 @@
   "navi": {
    "level": "info",
    "value": "9 navi",
-   "note": "In porto o in arrivo (Sinfomar)"
+   "note": "In porto o in arrivo (Sinfomar); 1 segnali AIS nel Golfo"
   }
  },
  "items": [
+  {
+   "id": "a34982cbeb84",
+   "source": "AdriaPorts",
+   "title": "Monfalcone, operativo il raccordo ferroviario per Casillo",
+   "sub": "Primo treno di cereali dalla Slovenia. Previsto un collegamento a settimana. Il Coseveg chiede un calendario dei transiti",
+   "link": "https://www.adriaports.com/it/logistica/monfalcone-operativo-il-raccordo-ferroviario-per-casillo/",
+   "date": "Thu, 31 Dec 2026 16:26:48 +0000",
+   "kind": "news",
+   "relevant": true,
+   "severity": "bassa",
+   "category": null,
+   "ai": false
+  },
   {
    "id": "4a3f8801ad49",
    "source": "AdriaPorts",
@@ -149,19 +162,6 @@
    "sub": "Canone demaniale di 2,29 milioni di euro all’anno per l’ex terminal Multi Service. Entro il 12 febbraio eventuali concorrenti",
    "link": "https://www.adriaports.com/it/shipping/porto-marghera-fhp-chiede-una-concessione-di-25-anni/",
    "date": "Tue, 29 Dec 2026 19:04:01 +0000",
-   "kind": "news",
-   "relevant": true,
-   "severity": "bassa",
-   "category": null,
-   "ai": false
-  },
-  {
-   "id": "342056768f90",
-   "source": "AdriaPorts",
-   "title": "Incendio su una nave in costruzione a Fincantieri Marghera, due intossicati",
-   "sub": "Il rogo è divampato nella notte a bordo di un'imbarcazione in costruzione. I sindacati chiedono verifiche sulla sicurezza",
-   "link": "https://www.adriaports.com/it/cantieri/incendio-su-una-nave-in-costruzione-a-fincantieri-marghera-due-intossicati/",
-   "date": "Mon, 28 Dec 2026 15:43:09 +0000",
    "kind": "news",
    "relevant": true,
    "severity": "bassa",
@@ -401,27 +401,27 @@
    "PLT": "green"
   },
   "fernetti": {
-   "total": 162,
-   "red": 134,
-   "green": 28,
+   "total": 156,
+   "red": 126,
+   "green": 30,
    "by_terminal": {
-    "PLT": 140,
-    "SAMER SEAPORTS TERMINALS": 20,
+    "PLT": 137,
+    "SAMER SEAPORTS TERMINALS": 17,
     "T.I.M.T. - MOLO VI": 2
    }
   },
   "preavvisi": {
-   "total": 673,
+   "total": 674,
    "states": {
     "PREAVVISO DOGANALE DA FARE": 578,
     "ACCETTATO DALLA DOGANA": 93,
-    "ALTRO": 2
+    "ALTRO": 3
    },
    "by_terminal": {
     "TRIESTE MARINE TERMINAL": 488,
     "AREA DI FREEESTE": 92,
     "PLT": 70,
-    "SAMER SEAPORTS TERMINALS": 13,
+    "SAMER SEAPORTS TERMINALS": 14,
     "T.I.M.T. - MOLO VI": 6,
     "GOKBORA ADSP ABA 008": 2,
     "DONELLI MAG.57bis": 1,
@@ -430,9 +430,28 @@
   }
  },
  "ais": {
-  "ships": [],
-  "skipped_sources": 52,
-  "at": "2026-12-31T15:46+00:00",
+  "ships": [
+   {
+    "name": "10^ MRSC TRIESTE",
+    "mmsi": 992476137,
+    "type": 1,
+    "length": null,
+    "beam": null,
+    "heading": null,
+    "cog": null,
+    "sog": null,
+    "status": null,
+    "destination": "",
+    "eta": "",
+    "source": "station",
+    "lat": 45.6536,
+    "lon": 13.7693,
+    "seen": "2026-12-31T16:41:51Z",
+    "flag": "IT"
+   }
+  ],
+  "skipped_sources": 51,
+  "at": "2026-12-31T16:46+00:00",
   "attribution": "Open Waters AIS (https://openwaters.io/ais/)",
   "note": "Open Waters AIS, fotografia oraria dell'Adriatico"
  },
@@ -441,20 +460,6 @@
   "note": "Chiave TomTom non configurata"
  },
  "history": [
-  {
-   "ts": "2026-12-24T15:47:07.742743+00:00",
-   "fernetti": 281,
-   "fernetti_red": 256,
-   "preavvisi": 1190,
-   "ships": 13
-  },
-  {
-   "ts": "2026-12-24T16:46:29.377462+00:00",
-   "fernetti": 278,
-   "fernetti_red": 256,
-   "preavvisi": 1193,
-   "ships": 13
-  },
   {
    "ts": "2026-12-24T17:40:39.169023+00:00",
    "fernetti": 273,
@@ -1566,6 +1571,13 @@
    "fernetti": 162,
    "fernetti_red": 134,
    "preavvisi": 673,
+   "ships": 9
+  },
+  {
+   "ts": "2026-12-31T16:46:47.371002+00:00",
+   "fernetti": 156,
+   "fernetti_red": 126,
+   "preavvisi": 674,
    "ships": 9
   }
  ],
