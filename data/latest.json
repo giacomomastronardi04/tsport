@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T23:36:00.784131+00:00",
+ "generated": "2026-12-31T00:53:14.194501+00:00",
  "dials": {
   "accesso": {
    "level": "good",
@@ -8,8 +8,8 @@
   },
   "fernetti": {
    "level": "good",
-   "value": "112 mezzi fermi",
-   "note": "97 con semaforo rosso; diretti a PLT 89, Samer (Molo VI) 22, TIMT (Molo VI) 1"
+   "value": "113 mezzi fermi",
+   "note": "98 con semaforo rosso; diretti a PLT 90, Samer (Molo VI) 22, TIMT (Molo VI) 1"
   },
   "meteo": {
    "level": "warning",
@@ -38,6 +38,32 @@
   }
  },
  "items": [
+  {
+   "id": "9ad97025ba68",
+   "source": "AdriaPorts",
+   "title": "Interporto di Padova, FS Logistix assume gestione diretta del terminal",
+   "sub": "Dal 1 gennaio Terminali Italia avvierà i servizi per il trasporto combinato marittimo-ferroviario.",
+   "link": "https://www.adriaports.com/it/logistica/interporto-di-padova-fs-logistix-assume-gestione-diretta-del-terminal/",
+   "date": "Wed, 30 Dec 2026 22:06:52 +0000",
+   "kind": "news",
+   "relevant": true,
+   "severity": "bassa",
+   "category": null,
+   "ai": false
+  },
+  {
+   "id": "c29de1a7c01b",
+   "source": "AdriaPorts",
+   "title": "Porto Viro, Qatar",
+   "sub": "Energy sospende altri 13 carichi di GNL per EdisonForza maggiore prorogata fino a maggio 2027. Crisi cubana: due metaniere hanno già modificato la rotta",
+   "link": "https://www.adriaports.com/it/logistica/porto-viro-qatarenergy-sospende-altri-13-carichi-di-gnl-per-edison/",
+   "date": "Wed, 30 Dec 2026 21:40:18 +0000",
+   "kind": "news",
+   "relevant": true,
+   "severity": "bassa",
+   "category": null,
+   "ai": false
+  },
   {
    "id": "f4860a5c5a22",
    "source": "AdriaPorts",
@@ -136,32 +162,6 @@
    "sub": "A ottobre 17,89 milioni, nuovo massimo mensile. HMM e COSCO crescono più del mercato, ritorno delle navi a Suez",
    "link": "https://www.adriaports.com/it/news/container-traffici-verso-il-record-di-200-milioni-di-teu-nel-26/",
    "date": "Sun, 27 Dec 2026 23:53:11 +0000",
-   "kind": "news",
-   "relevant": true,
-   "severity": "bassa",
-   "category": null,
-   "ai": false
-  },
-  {
-   "id": "753b703bc978",
-   "source": "AdriaPorts",
-   "title": "Hormuz, nuovi attacchi alle navi e traffico ancora ridotto dell’80%L’",
-   "sub": "Iran denuncia altre petroliere in fiamme, a causa delle mine navali. Baghdad stima perdite per oltre 700 milioni di dollari",
-   "link": "https://www.adriaports.com/it/news/hormuz-nuovi-attacchi-alle-navi-e-traffico-ancora-ridotto-dell80/",
-   "date": "Sun, 27 Dec 2026 10:14:52 +0000",
-   "kind": "news",
-   "relevant": true,
-   "severity": "bassa",
-   "category": null,
-   "ai": false
-  },
-  {
-   "id": "e946d4c68115",
-   "source": "AdriaPorts",
-   "title": "Porti, al via il rinnovo del contratto nazionale",
-   "sub": "Salario, sicurezza e qualità dell’occupazione al centro della piattaforma sindacale per oltre 20 mila lavoratori",
-   "link": "https://www.adriaports.com/it/shipping/porti-al-via-il-rinnovo-del-contratto-nazionale/",
-   "date": "Sun, 27 Dec 2026 08:56:51 +0000",
    "kind": "news",
    "relevant": true,
    "severity": "bassa",
@@ -419,11 +419,11 @@
    "PLT": "green"
   },
   "fernetti": {
-   "total": 112,
-   "red": 97,
+   "total": 113,
+   "red": 98,
    "green": 15,
    "by_terminal": {
-    "PLT": 89,
+    "PLT": 90,
     "SAMER SEAPORTS TERMINALS": 22,
     "T.I.M.T. - MOLO VI": 1
    }
@@ -448,8 +448,8 @@
  },
  "ais": {
   "ships": [],
-  "skipped_sources": 49,
-  "at": "2026-12-30T23:36+00:00",
+  "skipped_sources": 51,
+  "at": "2026-12-31T00:53+00:00",
   "attribution": "Open Waters AIS (https://openwaters.io/ais/)",
   "note": "Open Waters AIS, fotografia oraria dell'Adriatico"
  },
@@ -458,13 +458,6 @@
   "note": "Chiave TomTom non configurata"
  },
  "history": [
-  {
-   "ts": "2026-12-23T23:37:06.875805+00:00",
-   "fernetti": 266,
-   "fernetti_red": 226,
-   "preavvisi": 1130,
-   "ships": 10
-  },
   {
    "ts": "2026-12-24T00:55:57.133658+00:00",
    "fernetti": 257,
@@ -1582,6 +1575,13 @@
    "ts": "2026-12-30T23:36:00.784131+00:00",
    "fernetti": 112,
    "fernetti_red": 97,
+   "preavvisi": 634,
+   "ships": 11
+  },
+  {
+   "ts": "2026-12-31T00:53:14.194501+00:00",
+   "fernetti": 113,
+   "fernetti_red": 98,
    "preavvisi": 634,
    "ships": 11
   }
