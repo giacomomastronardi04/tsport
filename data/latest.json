@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T12:50:35.813616+00:00",
+ "generated": "2027-01-01T13:55:13.262214+00:00",
  "dials": {
   "accesso": {
    "level": "good",
@@ -8,8 +8,8 @@
   },
   "fernetti": {
    "level": "good",
-   "value": "140 mezzi fermi",
-   "note": "107 con semaforo rosso; diretti a PLT 126, Samer (Molo VI) 12, TIMT (Molo VI) 2"
+   "value": "138 mezzi fermi",
+   "note": "107 con semaforo rosso; diretti a PLT 124, Samer (Molo VI) 12, TIMT (Molo VI) 2"
   },
   "meteo": {
    "level": "warning",
@@ -34,7 +34,7 @@
   "navi": {
    "level": "info",
    "value": "10 navi",
-   "note": "In porto o in arrivo (Sinfomar); 1 segnali AIS nel Golfo"
+   "note": "In porto o in arrivo (Sinfomar)"
   }
  },
  "items": [
@@ -169,12 +169,25 @@
    "ai": false
   },
   {
-   "id": "8c378ff59a8e",
+   "id": "b649d5066073",
    "source": "Shipping Italy",
-   "title": "Avviato a Trieste il progetto per proteggere il porto da rischi fisici e cyber",
+   "title": "Il gigantismo navale nelle crociere cambia rotta",
    "sub": "",
-   "link": "https://www.shippingitaly.it/2026/12/30/avviato-a-trieste-il-progetto-per-proteggere-il-porto-da-rischi-fisici-e-cyber/",
-   "date": "Wed, 30 Dec 2026 08:30:23 +0000",
+   "link": "https://www.shippingitaly.it/2026/12/31/il-gigantismo-navale-nelle-crociere-cambia-rotta/",
+   "date": "Thu, 31 Dec 2026 14:05:18 +0000",
+   "kind": "news",
+   "relevant": true,
+   "severity": "bassa",
+   "category": null,
+   "ai": false
+  },
+  {
+   "id": "91094e09b3ac",
+   "source": "Shipping Italy",
+   "title": "A dicembre dislocato sul trade Asia-Europa il 10,5% di stiva in più rispetto al 2025",
+   "sub": "",
+   "link": "https://www.shippingitaly.it/2026/12/31/a-dicembre-dislocato-sul-trade-asia-europa-il-105-di-stiva-in-piu-rispetto-al-2025/",
+   "date": "Thu, 31 Dec 2026 11:30:05 +0000",
    "kind": "news",
    "relevant": true,
    "severity": "bassa",
@@ -335,15 +348,6 @@
     "to": "Rotterdam"
    },
    {
-    "name": "MSC AGATA III",
-    "type": "FULL CONTAINER",
-    "agent": "NCS",
-    "terminal": "T.M.T.-MOLO VII",
-    "berth": "",
-    "from": "Venezia",
-    "to": "Koper"
-   },
-   {
     "name": "SEARANGER",
     "type": "TANKER",
     "agent": "GFC SHIPPING",
@@ -351,6 +355,15 @@
     "berth": "SIOT",
     "from": "Ceyhan",
     "to": "Malta (Valletta)"
+   },
+   {
+    "name": "MSC AGATA III",
+    "type": "FULL CONTAINER",
+    "agent": "NCS",
+    "terminal": "T.M.T.-MOLO VII",
+    "berth": "",
+    "from": "Venezia",
+    "to": "Koper"
    },
    {
     "name": "BAYRAKTAR UNITY",
@@ -422,11 +435,11 @@
    "PLT": "green"
   },
   "fernetti": {
-   "total": 140,
+   "total": 138,
    "red": 107,
-   "green": 33,
+   "green": 31,
    "by_terminal": {
-    "PLT": 126,
+    "PLT": 124,
     "SAMER SEAPORTS TERMINALS": 12,
     "T.I.M.T. - MOLO VI": 2
    }
@@ -451,28 +464,9 @@
   }
  },
  "ais": {
-  "ships": [
-   {
-    "name": "10^ MRSC TRIESTE",
-    "mmsi": 992476137,
-    "type": 1,
-    "length": null,
-    "beam": null,
-    "heading": null,
-    "cog": null,
-    "sog": null,
-    "status": null,
-    "destination": "",
-    "eta": "",
-    "source": "station",
-    "lat": 45.6536,
-    "lon": 13.7693,
-    "seen": "2027-01-01T12:50:16Z",
-    "flag": "IT"
-   }
-  ],
-  "skipped_sources": 47,
-  "at": "2027-01-01T12:50+00:00",
+  "ships": [],
+  "skipped_sources": 48,
+  "at": "2027-01-01T13:55+00:00",
   "attribution": "Open Waters AIS (https://openwaters.io/ais/)",
   "note": "Open Waters AIS, fotografia oraria dell'Adriatico"
  },
@@ -481,13 +475,6 @@
   "note": "Chiave TomTom non configurata"
  },
  "history": [
-  {
-   "ts": "2026-12-25T13:52:50.470783+00:00",
-   "fernetti": 249,
-   "fernetti_red": 238,
-   "preavvisi": 1144,
-   "ships": 10
-  },
   {
    "ts": "2026-12-25T14:44:59.655476+00:00",
    "fernetti": 247,
@@ -1607,11 +1594,18 @@
    "fernetti_red": 107,
    "preavvisi": 880,
    "ships": 10
+  },
+  {
+   "ts": "2027-01-01T13:55:13.262214+00:00",
+   "fernetti": 138,
+   "fernetti_red": 107,
+   "preavvisi": 880,
+   "ships": 10
   }
  ],
  "stats": {
   "checked": 34,
-  "kept": 22,
+  "kept": 23,
   "sources": 9
  },
  "errors": [

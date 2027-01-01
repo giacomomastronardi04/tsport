@@ -1513,5 +1513,32 @@
 "severity": "bassa",
 "category": null,
 "ai": false
+},
+"d8305c839d4f": {
+"relevant": false
+},
+"21150be6a4ad": {
+"relevant": false
+},
+"ed2a7a61c39c": {
+"relevant": false
+},
+"3f72d3fc30fa": {
+"relevant": false
+},
+"e6f7d84f9779": {
+"relevant": false
+},
+"b649d5066073": {
+"relevant": true,
+"severity": "bassa",
+"category": null,
+"ai": false
+},
+"91094e09b3ac": {
+"relevant": true,
+"severity": "bassa",
+"category": null,
+"ai": false
 }
 }
