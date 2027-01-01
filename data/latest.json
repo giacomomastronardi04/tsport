@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T21:34:28.993214+00:00",
+ "generated": "2027-01-01T22:36:09.907217+00:00",
  "dials": {
   "accesso": {
    "level": "good",
@@ -34,7 +34,7 @@
   "navi": {
    "level": "info",
    "value": "12 navi",
-   "note": "In porto o in arrivo (Sinfomar)"
+   "note": "In porto o in arrivo (Sinfomar); 1 segnali AIS nel Golfo"
   }
  },
  "items": [
@@ -482,9 +482,28 @@
   }
  },
  "ais": {
-  "ships": [],
+  "ships": [
+   {
+    "name": "ULUSOY-16",
+    "mmsi": 271050376,
+    "type": 71,
+    "length": 209,
+    "beam": 26,
+    "heading": 319,
+    "cog": 320.9,
+    "sog": 16.6,
+    "status": 0,
+    "destination": "ITTRS",
+    "eta": "01-02 12:00",
+    "source": "station",
+    "lat": 42.96846666666667,
+    "lon": 15.444833333333333,
+    "seen": "2027-01-01T22:36:02Z",
+    "flag": "TR"
+   }
+  ],
   "skipped_sources": 48,
-  "at": "2027-01-01T21:34+00:00",
+  "at": "2027-01-01T22:36+00:00",
   "attribution": "Open Waters AIS (https://openwaters.io/ais/)",
   "note": "Open Waters AIS, fotografia oraria dell'Adriatico"
  },
@@ -493,13 +512,6 @@
   "note": "Chiave TomTom non configurata"
  },
  "history": [
-  {
-   "ts": "2026-12-25T21:35:52.443879+00:00",
-   "fernetti": 229,
-   "fernetti_red": 193,
-   "preavvisi": 1144,
-   "ships": 10
-  },
   {
    "ts": "2026-12-25T22:39:13.725179+00:00",
    "fernetti": 227,
@@ -1622,6 +1634,13 @@
   },
   {
    "ts": "2027-01-01T21:34:28.993214+00:00",
+   "fernetti": 127,
+   "fernetti_red": 91,
+   "preavvisi": 880,
+   "ships": 12
+  },
+  {
+   "ts": "2027-01-01T22:36:09.907217+00:00",
    "fernetti": 127,
    "fernetti_red": 91,
    "preavvisi": 880,
