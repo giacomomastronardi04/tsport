@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T23:34:23.509269+00:00",
+ "generated": "2027-01-01T00:57:43.429661+00:00",
  "dials": {
   "accesso": {
    "level": "good",
@@ -8,8 +8,8 @@
   },
   "fernetti": {
    "level": "good",
-   "value": "141 mezzi fermi",
-   "note": "103 con semaforo rosso; diretti a PLT 127, Samer (Molo VI) 12, TIMT (Molo VI) 2"
+   "value": "142 mezzi fermi",
+   "note": "104 con semaforo rosso; diretti a PLT 128, Samer (Molo VI) 12, TIMT (Molo VI) 2"
   },
   "meteo": {
    "level": "warning",
@@ -34,7 +34,7 @@
   "navi": {
    "level": "info",
    "value": "8 navi",
-   "note": "In porto o in arrivo (Sinfomar); 2 segnali AIS nel Golfo"
+   "note": "In porto o in arrivo (Sinfomar)"
   }
  },
  "items": [
@@ -404,11 +404,11 @@
    "PLT": "green"
   },
   "fernetti": {
-   "total": 141,
-   "red": 103,
+   "total": 142,
+   "red": 104,
    "green": 38,
    "by_terminal": {
-    "PLT": 127,
+    "PLT": 128,
     "SAMER SEAPORTS TERMINALS": 12,
     "T.I.M.T. - MOLO VI": 2
    }
@@ -433,46 +433,9 @@
   }
  },
  "ais": {
-  "ships": [
-   {
-    "name": "ETNA",
-    "mmsi": 538012403,
-    "type": 70,
-    "length": 190,
-    "beam": 32,
-    "heading": 319,
-    "cog": 319.7,
-    "sog": 12.2,
-    "status": 0,
-    "destination": "ITTRS",
-    "eta": "01-01 19:00",
-    "source": "station",
-    "lat": 42.583998333333334,
-    "lon": 15.865995,
-    "seen": "2026-12-31T23:24:16Z",
-    "flag": "MH"
-   },
-   {
-    "name": "10^ MRSC TRIESTE",
-    "mmsi": 992476137,
-    "type": 1,
-    "length": null,
-    "beam": null,
-    "heading": null,
-    "cog": null,
-    "sog": null,
-    "status": null,
-    "destination": "",
-    "eta": "",
-    "source": "station",
-    "lat": 45.6536,
-    "lon": 13.7693,
-    "seen": "2026-12-31T23:33:36Z",
-    "flag": "IT"
-   }
-  ],
-  "skipped_sources": 49,
-  "at": "2026-12-31T23:34+00:00",
+  "ships": [],
+  "skipped_sources": 48,
+  "at": "2027-01-01T00:57+00:00",
   "attribution": "Open Waters AIS (https://openwaters.io/ais/)",
   "note": "Open Waters AIS, fotografia oraria dell'Adriatico"
  },
@@ -481,20 +444,6 @@
   "note": "Chiave TomTom non configurata"
  },
  "history": [
-  {
-   "ts": "2026-12-24T23:39:02.070485+00:00",
-   "fernetti": 271,
-   "fernetti_red": 250,
-   "preavvisi": 1145,
-   "ships": 12
-  },
-  {
-   "ts": "2026-12-25T00:56:54.606802+00:00",
-   "fernetti": 271,
-   "fernetti_red": 250,
-   "preavvisi": 1145,
-   "ships": 12
-  },
   {
    "ts": "2026-12-25T02:49:36.515310+00:00",
    "fernetti": 271,
@@ -1605,6 +1554,13 @@
    "ts": "2026-12-31T23:34:23.509269+00:00",
    "fernetti": 141,
    "fernetti_red": 103,
+   "preavvisi": 878,
+   "ships": 8
+  },
+  {
+   "ts": "2027-01-01T00:57:43.429661+00:00",
+   "fernetti": 142,
+   "fernetti_red": 104,
    "preavvisi": 878,
    "ships": 8
   }
