@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T15:46:51.144916+00:00",
+ "generated": "2027-01-01T16:44:44.220349+00:00",
  "dials": {
   "accesso": {
    "level": "good",
@@ -8,8 +8,8 @@
   },
   "fernetti": {
    "level": "good",
-   "value": "130 mezzi fermi",
-   "note": "107 con semaforo rosso; diretti a PLT 116, Samer (Molo VI) 12, TIMT (Molo VI) 2"
+   "value": "128 mezzi fermi",
+   "note": "107 con semaforo rosso; diretti a PLT 114, Samer (Molo VI) 12, TIMT (Molo VI) 2"
   },
   "meteo": {
    "level": "warning",
@@ -34,7 +34,7 @@
   "navi": {
    "level": "info",
    "value": "10 navi",
-   "note": "In porto o in arrivo (Sinfomar); 1 segnali AIS nel Golfo"
+   "note": "In porto o in arrivo (Sinfomar)"
   }
  },
  "items": [
@@ -390,7 +390,7 @@
     "terminal": "SIOT",
     "berth": "",
     "from": "Georgetown",
-    "to": "Malta (Valletta)"
+    "to": "Port Said"
    },
    {
     "name": "ASLIHAN",
@@ -435,11 +435,11 @@
    "PLT": "green"
   },
   "fernetti": {
-   "total": 130,
+   "total": 128,
    "red": 107,
-   "green": 23,
+   "green": 21,
    "by_terminal": {
-    "PLT": 116,
+    "PLT": 114,
     "SAMER SEAPORTS TERMINALS": 12,
     "T.I.M.T. - MOLO VI": 2
    }
@@ -464,28 +464,9 @@
   }
  },
  "ais": {
-  "ships": [
-   {
-    "name": "10^ MRSC TRIESTE",
-    "mmsi": 992476137,
-    "type": 1,
-    "length": null,
-    "beam": null,
-    "heading": null,
-    "cog": null,
-    "sog": null,
-    "status": null,
-    "destination": "",
-    "eta": "",
-    "source": "station",
-    "lat": 45.6536,
-    "lon": 13.7693,
-    "seen": "2027-01-01T15:38:08Z",
-    "flag": "IT"
-   }
-  ],
-  "skipped_sources": 47,
-  "at": "2027-01-01T15:46+00:00",
+  "ships": [],
+  "skipped_sources": 48,
+  "at": "2027-01-01T16:44+00:00",
   "attribution": "Open Waters AIS (https://openwaters.io/ais/)",
   "note": "Open Waters AIS, fotografia oraria dell'Adriatico"
  },
@@ -494,13 +475,6 @@
   "note": "Chiave TomTom non configurata"
  },
  "history": [
-  {
-   "ts": "2026-12-25T16:41:50.744452+00:00",
-   "fernetti": 245,
-   "fernetti_red": 237,
-   "preavvisi": 1144,
-   "ships": 10
-  },
   {
    "ts": "2026-12-25T17:37:25.824353+00:00",
    "fernetti": 243,
@@ -1617,6 +1591,13 @@
   {
    "ts": "2027-01-01T15:46:51.144916+00:00",
    "fernetti": 130,
+   "fernetti_red": 107,
+   "preavvisi": 880,
+   "ships": 10
+  },
+  {
+   "ts": "2027-01-01T16:44:44.220349+00:00",
+   "fernetti": 128,
    "fernetti_red": 107,
    "preavvisi": 880,
    "ships": 10
