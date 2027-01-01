@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T22:36:09.907217+00:00",
+ "generated": "2027-01-01T23:33:15.294330+00:00",
  "dials": {
   "accesso": {
    "level": "good",
@@ -13,7 +13,7 @@
   },
   "meteo": {
    "level": "warning",
-   "value": "2 avvisi",
+   "value": "3 avvisi",
    "note": "MeteoAlarm, area Friuli Venezia Giulia"
   },
   "scioperi": {
@@ -34,7 +34,7 @@
   "navi": {
    "level": "info",
    "value": "12 navi",
-   "note": "In porto o in arrivo (Sinfomar); 1 segnali AIS nel Golfo"
+   "note": "In porto o in arrivo (Sinfomar); 2 segnali AIS nel Golfo"
   }
  },
  "items": [
@@ -312,6 +312,18 @@
    "ai": false
   },
   {
+   "id": "255df2a6d00b",
+   "source": "MeteoAlarm",
+   "title": "Orange Wind Warning issued for Italy - Friuli Venezia Giulia",
+   "link": "https://meteoalarm.org?geocode=EMMA_ID:IT020",
+   "date": "2027-01-03T00:00:00+00:00",
+   "severity": "bassa",
+   "kind": "meteo",
+   "relevant": true,
+   "category": null,
+   "ai": false
+  },
+  {
    "id": "c70e66197551",
    "source": "MeteoAlarm",
    "title": "Yellow Rain Warning issued for Italy - Friuli Venezia Giulia",
@@ -463,17 +475,17 @@
    }
   },
   "preavvisi": {
-   "total": 880,
+   "total": 878,
    "states": {
-    "PREAVVISO DOGANALE DA FARE": 786,
-    "ACCETTATO DALLA DOGANA": 93,
+    "PREAVVISO DOGANALE DA FARE": 785,
+    "ACCETTATO DALLA DOGANA": 92,
     "ALTRO": 1
    },
    "by_terminal": {
     "TRIESTE MARINE TERMINAL": 694,
     "AREA DI FREEESTE": 92,
     "PLT": 69,
-    "SAMER SEAPORTS TERMINALS": 15,
+    "SAMER SEAPORTS TERMINALS": 13,
     "T.I.M.T. - MOLO VI": 6,
     "GOKBORA ADSP ABA 008": 2,
     "DONELLI MAG.57bis": 1,
@@ -489,21 +501,39 @@
     "type": 71,
     "length": 209,
     "beam": 26,
-    "heading": 319,
-    "cog": 320.9,
-    "sog": 16.6,
+    "heading": 320,
+    "cog": 321.1,
+    "sog": 15.9,
     "status": 0,
     "destination": "ITTRS",
-    "eta": "01-02 12:00",
+    "eta": "01-02 11:15",
     "source": "station",
-    "lat": 42.96846666666667,
-    "lon": 15.444833333333333,
-    "seen": "2027-01-01T22:36:02Z",
+    "lat": 43.16636666666667,
+    "lon": 15.224233333333332,
+    "seen": "2027-01-01T23:33:08Z",
     "flag": "TR"
+   },
+   {
+    "name": "10^ MRSC TRIESTE",
+    "mmsi": 992476137,
+    "type": 1,
+    "length": null,
+    "beam": null,
+    "heading": null,
+    "cog": null,
+    "sog": null,
+    "status": null,
+    "destination": "",
+    "eta": "",
+    "source": "station",
+    "lat": 45.6536,
+    "lon": 13.7693,
+    "seen": "2027-01-01T23:32:57Z",
+    "flag": "IT"
    }
   ],
-  "skipped_sources": 48,
-  "at": "2027-01-01T22:36+00:00",
+  "skipped_sources": 47,
+  "at": "2027-01-01T23:33+00:00",
   "attribution": "Open Waters AIS (https://openwaters.io/ais/)",
   "note": "Open Waters AIS, fotografia oraria dell'Adriatico"
  },
@@ -512,13 +542,6 @@
   "note": "Chiave TomTom non configurata"
  },
  "history": [
-  {
-   "ts": "2026-12-25T22:39:13.725179+00:00",
-   "fernetti": 227,
-   "fernetti_red": 193,
-   "preavvisi": 1144,
-   "ships": 10
-  },
   {
    "ts": "2026-12-25T23:33:21.899543+00:00",
    "fernetti": 227,
@@ -1645,11 +1668,18 @@
    "fernetti_red": 91,
    "preavvisi": 880,
    "ships": 12
+  },
+  {
+   "ts": "2027-01-01T23:33:15.294330+00:00",
+   "fernetti": 127,
+   "fernetti_red": 91,
+   "preavvisi": 878,
+   "ships": 12
   }
  ],
  "stats": {
-  "checked": 34,
-  "kept": 23,
+  "checked": 35,
+  "kept": 24,
   "sources": 9
  },
  "errors": [
