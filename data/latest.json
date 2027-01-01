@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T10:46:48.210908+00:00",
+ "generated": "2027-01-01T11:42:11.741341+00:00",
  "dials": {
   "accesso": {
    "level": "good",
@@ -34,7 +34,7 @@
   "navi": {
    "level": "info",
    "value": "9 navi",
-   "note": "In porto o in arrivo (Sinfomar); 1 segnali AIS nel Golfo"
+   "note": "In porto o in arrivo (Sinfomar)"
   }
  },
  "items": [
@@ -299,7 +299,7 @@
    "ai": false
   },
   {
-   "id": "fe87c1ebccda",
+   "id": "c70e66197551",
    "source": "MeteoAlarm",
    "title": "Yellow Rain Warning issued for Italy - Friuli Venezia Giulia",
    "link": "https://meteoalarm.org?geocode=EMMA_ID:IT020",
@@ -311,11 +311,11 @@
    "ai": false
   },
   {
-   "id": "a5a62308e51c",
+   "id": "5c32a12a93ad",
    "source": "MeteoAlarm",
    "title": "Yellow Wind Warning issued for Italy - Friuli Venezia Giulia",
    "link": "https://meteoalarm.org?geocode=EMMA_ID:IT020",
-   "date": "2027-01-01T15:00:00+00:00",
+   "date": "2027-01-01T12:00:00+00:00",
    "severity": "bassa",
    "kind": "meteo",
    "relevant": true,
@@ -442,28 +442,9 @@
   }
  },
  "ais": {
-  "ships": [
-   {
-    "name": "10^ MRSC TRIESTE",
-    "mmsi": 992476137,
-    "type": 1,
-    "length": null,
-    "beam": null,
-    "heading": null,
-    "cog": null,
-    "sog": null,
-    "status": null,
-    "destination": "",
-    "eta": "",
-    "source": "station",
-    "lat": 45.6536,
-    "lon": 13.7693,
-    "seen": "2027-01-01T10:41:21Z",
-    "flag": "IT"
-   }
-  ],
-  "skipped_sources": 47,
-  "at": "2027-01-01T10:46+00:00",
+  "ships": [],
+  "skipped_sources": 48,
+  "at": "2027-01-01T11:42+00:00",
   "attribution": "Open Waters AIS (https://openwaters.io/ais/)",
   "note": "Open Waters AIS, fotografia oraria dell'Adriatico"
  },
@@ -472,13 +453,6 @@
   "note": "Chiave TomTom non configurata"
  },
  "history": [
-  {
-   "ts": "2026-12-25T11:39:16.705135+00:00",
-   "fernetti": 266,
-   "fernetti_red": 256,
-   "preavvisi": 1144,
-   "ships": 10
-  },
   {
    "ts": "2026-12-25T12:49:42.056076+00:00",
    "fernetti": 264,
@@ -1594,6 +1568,13 @@
   },
   {
    "ts": "2027-01-01T10:46:48.210908+00:00",
+   "fernetti": 143,
+   "fernetti_red": 110,
+   "preavvisi": 878,
+   "ships": 9
+  },
+  {
+   "ts": "2027-01-01T11:42:11.741341+00:00",
    "fernetti": 143,
    "fernetti_red": 110,
    "preavvisi": 878,
