@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T00:57:43.429661+00:00",
+ "generated": "2027-01-01T02:02:39.769684+00:00",
  "dials": {
   "accesso": {
    "level": "good",
@@ -33,8 +33,8 @@
   },
   "navi": {
    "level": "info",
-   "value": "8 navi",
-   "note": "In porto o in arrivo (Sinfomar)"
+   "value": "9 navi",
+   "note": "In porto o in arrivo (Sinfomar); 1 segnali AIS nel Golfo"
   }
  },
  "items": [
@@ -344,6 +344,15 @@
     "to": "Istanbul"
    },
    {
+    "name": "MSC AGATA III",
+    "type": "FULL CONTAINER",
+    "agent": "NCS",
+    "terminal": "T.M.T.-MOLO VII",
+    "berth": "",
+    "from": "Venezia",
+    "to": "Koper"
+   },
+   {
     "name": "FRONT SPARTA",
     "type": "TANKER",
     "agent": "ISS TOSITTI",
@@ -433,9 +442,28 @@
   }
  },
  "ais": {
-  "ships": [],
-  "skipped_sources": 48,
-  "at": "2027-01-01T00:57+00:00",
+  "ships": [
+   {
+    "name": "10^ MRSC TRIESTE",
+    "mmsi": 992476137,
+    "type": 1,
+    "length": null,
+    "beam": null,
+    "heading": null,
+    "cog": null,
+    "sog": null,
+    "status": null,
+    "destination": "",
+    "eta": "",
+    "source": "station",
+    "lat": 45.6536,
+    "lon": 13.7693,
+    "seen": "2027-01-01T02:02:00Z",
+    "flag": "IT"
+   }
+  ],
+  "skipped_sources": 47,
+  "at": "2027-01-01T02:02+00:00",
   "attribution": "Open Waters AIS (https://openwaters.io/ais/)",
   "note": "Open Waters AIS, fotografia oraria dell'Adriatico"
  },
@@ -1563,6 +1591,13 @@
    "fernetti_red": 104,
    "preavvisi": 878,
    "ships": 8
+  },
+  {
+   "ts": "2027-01-01T02:02:39.769684+00:00",
+   "fernetti": 142,
+   "fernetti_red": 104,
+   "preavvisi": 878,
+   "ships": 9
   }
  ],
  "stats": {
