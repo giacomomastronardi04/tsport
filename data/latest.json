@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T09:48:33.049497+00:00",
+ "generated": "2027-01-01T10:46:48.210908+00:00",
  "dials": {
   "accesso": {
    "level": "good",
@@ -353,15 +353,6 @@
     "to": "Istanbul"
    },
    {
-    "name": "FRONT SPARTA",
-    "type": "TANKER",
-    "agent": "ISS TOSITTI",
-    "terminal": "SIOT",
-    "berth": "",
-    "from": "Georgetown",
-    "to": "Malta (Valletta)"
-   },
-   {
     "name": "VIKING YIDUN",
     "type": "PASSENGER SHIP",
     "agent": "SAMER & CO SHIPPING",
@@ -369,6 +360,15 @@
     "berth": "",
     "from": "Civitavecchia",
     "to": "Venezia"
+   },
+   {
+    "name": "FRONT SPARTA",
+    "type": "TANKER",
+    "agent": "ISS TOSITTI",
+    "terminal": "SIOT",
+    "berth": "",
+    "from": "Georgetown",
+    "to": "Malta (Valletta)"
    },
    {
     "name": "ASLIHAN",
@@ -458,12 +458,12 @@
     "source": "station",
     "lat": 45.6536,
     "lon": 13.7693,
-    "seen": "2027-01-01T09:41:59Z",
+    "seen": "2027-01-01T10:41:21Z",
     "flag": "IT"
    }
   ],
   "skipped_sources": 47,
-  "at": "2027-01-01T09:48+00:00",
+  "at": "2027-01-01T10:46+00:00",
   "attribution": "Open Waters AIS (https://openwaters.io/ais/)",
   "note": "Open Waters AIS, fotografia oraria dell'Adriatico"
  },
@@ -472,13 +472,6 @@
   "note": "Chiave TomTom non configurata"
  },
  "history": [
-  {
-   "ts": "2026-12-25T10:44:32.400052+00:00",
-   "fernetti": 266,
-   "fernetti_red": 255,
-   "preavvisi": 1145,
-   "ships": 10
-  },
   {
    "ts": "2026-12-25T11:39:16.705135+00:00",
    "fernetti": 266,
@@ -1594,6 +1587,13 @@
   },
   {
    "ts": "2027-01-01T09:48:33.049497+00:00",
+   "fernetti": 143,
+   "fernetti_red": 110,
+   "preavvisi": 878,
+   "ships": 9
+  },
+  {
+   "ts": "2027-01-01T10:46:48.210908+00:00",
    "fernetti": 143,
    "fernetti_red": 110,
    "preavvisi": 878,
