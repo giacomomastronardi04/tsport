@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T23:33:15.294330+00:00",
+ "generated": "2027-01-02T00:54:03.390951+00:00",
  "dials": {
   "accesso": {
    "level": "good",
@@ -8,8 +8,8 @@
   },
   "fernetti": {
    "level": "good",
-   "value": "127 mezzi fermi",
-   "note": "91 con semaforo rosso; diretti a PLT 113, Samer (Molo VI) 12, TIMT (Molo VI) 2"
+   "value": "128 mezzi fermi",
+   "note": "92 con semaforo rosso; diretti a PLT 114, Samer (Molo VI) 12, TIMT (Molo VI) 2"
   },
   "meteo": {
    "level": "warning",
@@ -34,7 +34,7 @@
   "navi": {
    "level": "info",
    "value": "12 navi",
-   "note": "In porto o in arrivo (Sinfomar); 2 segnali AIS nel Golfo"
+   "note": "In porto o in arrivo (Sinfomar); 1 segnali AIS nel Golfo"
   }
  },
  "items": [
@@ -195,123 +195,6 @@
    "ai": false
   },
   {
-   "id": "e081482d0a3f",
-   "source": "Autostrade Alto Adriatico",
-   "title": "Quarto d’Altino, l’ex casello diventerà area per eventi",
-   "sub": "",
-   "link": "https://www.autostradealtoadriatico.it/quarto-daltino-lex-casello-diventera-area-per-eventi/",
-   "date": "Mon, 21 Dec 2026 17:41:25 +0000",
-   "kind": "news",
-   "relevant": true,
-   "severity": "bassa",
-   "category": null,
-   "ai": false
-  },
-  {
-   "id": "b01cbed0babd",
-   "source": "Autostrade Alto Adriatico",
-   "title": "A4 (Venezia – Trieste), al via i lavori della terza corsia tra San Donà e Portogruaro",
-   "sub": "",
-   "link": "https://www.autostradealtoadriatico.it/a4-venezia-trieste-al-via-i-lavori-della-terza-corsia-tra-san-dona-e-portogruaro/",
-   "date": "Thu, 19 Nov 2026 13:00:32 +0000",
-   "kind": "news",
-   "relevant": true,
-   "severity": "bassa",
-   "category": null,
-   "ai": false
-  },
-  {
-   "id": "2195904ad95f",
-   "source": "Autostrade Alto Adriatico",
-   "title": "Autostrade Alto Adriatico e Trieste Campus per la sicurezza stradale",
-   "sub": "",
-   "link": "https://www.autostradealtoadriatico.it/autostrade-alto-adriatico-e-trieste-campus-per-la-sicurezza-stradale/",
-   "date": "Wed, 18 Nov 2026 13:00:07 +0000",
-   "kind": "news",
-   "relevant": true,
-   "severity": "bassa",
-   "category": null,
-   "ai": false
-  },
-  {
-   "id": "6446bb4b4918",
-   "source": "Autostrade Alto Adriatico",
-   "title": "Più traffico e incidenti dimezzati: i benefici della terza corsia della A4",
-   "sub": "",
-   "link": "https://www.autostradealtoadriatico.it/piu-traffico-e-incidenti-dimezzati-i-benefici-della-terza-corsia-della-a4/",
-   "date": "Mon, 09 Nov 2026 11:05:04 +0000",
-   "kind": "news",
-   "relevant": true,
-   "severity": "bassa",
-   "category": null,
-   "ai": false
-  },
-  {
-   "id": "4fbb2d711379",
-   "source": "Autostrade Alto Adriatico",
-   "title": "A28, chiusure svincolo Pordenone Centro Commerciale 5/6 novembre",
-   "sub": "",
-   "link": "https://www.autostradealtoadriatico.it/a28-chiusure-svincolo-pordenone-centro-commerciale-5-6-novembre/",
-   "date": "Thu, 05 Nov 2026 12:16:46 +0000",
-   "kind": "news",
-   "relevant": true,
-   "severity": "bassa",
-   "category": null,
-   "ai": false
-  },
-  {
-   "id": "a919dae4eabb",
-   "source": "Autostrade Alto Adriatico",
-   "title": "Al via i lavori di allargamento del casello di Redipuglia",
-   "sub": "",
-   "link": "https://www.autostradealtoadriatico.it/al-via-i-lavori-di-allargamento-del-casello-di-redipuglia/",
-   "date": "Fri, 30 Oct 2026 14:00:35 +0000",
-   "kind": "news",
-   "relevant": true,
-   "severity": "bassa",
-   "category": null,
-   "ai": false
-  },
-  {
-   "id": "6ea6cbe68cc4",
-   "source": "Autostrade Alto Adriatico",
-   "title": "A4 (Venezia – Trieste), lavori scarpata uscita Monfalcone Est e modifiche alla circolazione",
-   "sub": "",
-   "link": "https://www.autostradealtoadriatico.it/a4-venezia-trieste-lavori-scarpata-uscita-monfalcone-est-e-modifiche-alla-circolazione/",
-   "date": "Mon, 26 Oct 2026 11:42:18 +0000",
-   "kind": "news",
-   "relevant": true,
-   "severity": "bassa",
-   "category": null,
-   "ai": false
-  },
-  {
-   "id": "7e445e62924b",
-   "source": "Autostrade Alto Adriatico",
-   "title": "A28 (Portogruaro-Conegliano) lavori viadotto Livenza e modifiche alla circolazione",
-   "sub": "",
-   "link": "https://www.autostradealtoadriatico.it/a28-portogruaro-conegliano-lavori-viadotto-livenza-e-modifiche-alla-circolazione/",
-   "date": "Mon, 26 Oct 2026 11:39:57 +0000",
-   "kind": "news",
-   "relevant": true,
-   "severity": "bassa",
-   "category": null,
-   "ai": false
-  },
-  {
-   "id": "774ec9b26885",
-   "source": "Autostrade Alto Adriatico",
-   "title": "chiusura A4/A57 (direzione Tangenziale di Mestre) dal 13 al 31 ottobre",
-   "sub": "",
-   "link": "https://www.autostradealtoadriatico.it/chiusura-a4-a57-direzione-tangenziale-di-mestre-dal-13-al-31-ottobre/",
-   "date": "Fri, 09 Oct 2026 10:33:40 +0000",
-   "kind": "news",
-   "relevant": true,
-   "severity": "bassa",
-   "category": null,
-   "ai": false
-  },
-  {
    "id": "255df2a6d00b",
    "source": "MeteoAlarm",
    "title": "Orange Wind Warning issued for Italy - Friuli Venezia Giulia",
@@ -465,11 +348,11 @@
    "PLT": "green"
   },
   "fernetti": {
-   "total": 127,
-   "red": 91,
+   "total": 128,
+   "red": 92,
    "green": 36,
    "by_terminal": {
-    "PLT": 113,
+    "PLT": 114,
     "SAMER SEAPORTS TERMINALS": 12,
     "T.I.M.T. - MOLO VI": 2
    }
@@ -496,24 +379,6 @@
  "ais": {
   "ships": [
    {
-    "name": "ULUSOY-16",
-    "mmsi": 271050376,
-    "type": 71,
-    "length": 209,
-    "beam": 26,
-    "heading": 320,
-    "cog": 321.1,
-    "sog": 15.9,
-    "status": 0,
-    "destination": "ITTRS",
-    "eta": "01-02 11:15",
-    "source": "station",
-    "lat": 43.16636666666667,
-    "lon": 15.224233333333332,
-    "seen": "2027-01-01T23:33:08Z",
-    "flag": "TR"
-   },
-   {
     "name": "10^ MRSC TRIESTE",
     "mmsi": 992476137,
     "type": 1,
@@ -528,12 +393,12 @@
     "source": "station",
     "lat": 45.6536,
     "lon": 13.7693,
-    "seen": "2027-01-01T23:32:57Z",
+    "seen": "2027-01-02T00:47:09Z",
     "flag": "IT"
    }
   ],
   "skipped_sources": 47,
-  "at": "2027-01-01T23:33+00:00",
+  "at": "2027-01-02T00:54+00:00",
   "attribution": "Open Waters AIS (https://openwaters.io/ais/)",
   "note": "Open Waters AIS, fotografia oraria dell'Adriatico"
  },
@@ -542,13 +407,6 @@
   "note": "Chiave TomTom non configurata"
  },
  "history": [
-  {
-   "ts": "2026-12-25T23:33:21.899543+00:00",
-   "fernetti": 227,
-   "fernetti_red": 193,
-   "preavvisi": 1144,
-   "ships": 9
-  },
   {
    "ts": "2026-12-26T00:55:06.637866+00:00",
    "fernetti": 226,
@@ -1675,11 +1533,18 @@
    "fernetti_red": 91,
    "preavvisi": 878,
    "ships": 12
+  },
+  {
+   "ts": "2027-01-02T00:54:03.390951+00:00",
+   "fernetti": 128,
+   "fernetti_red": 92,
+   "preavvisi": 878,
+   "ships": 12
   }
  ],
  "stats": {
-  "checked": 35,
-  "kept": 24,
+  "checked": 23,
+  "kept": 15,
   "sources": 9
  },
  "errors": [
