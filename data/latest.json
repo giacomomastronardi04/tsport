@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T09:37:19.764084+00:00",
+ "generated": "2027-01-02T10:33:44.776413+00:00",
  "dials": {
   "accesso": {
    "level": "good",
@@ -8,12 +8,12 @@
   },
   "fernetti": {
    "level": "good",
-   "value": "137 mezzi fermi",
-   "note": "100 con semaforo rosso; diretti a PLT 121, Samer (Molo VI) 14, TIMT (Molo VI) 2"
+   "value": "136 mezzi fermi",
+   "note": "100 con semaforo rosso; diretti a PLT 118, Samer (Molo VI) 16, TIMT (Molo VI) 2"
   },
   "meteo": {
    "level": "warning",
-   "value": "3 avvisi",
+   "value": "4 avvisi",
    "note": "MeteoAlarm, area Friuli Venezia Giulia"
   },
   "scioperi": {
@@ -33,11 +33,37 @@
   },
   "navi": {
    "level": "info",
-   "value": "13 navi",
+   "value": "14 navi",
    "note": "In porto o in arrivo (Sinfomar)"
   }
  },
  "items": [
+  {
+   "id": "0657116769ea",
+   "source": "AdriaPorts",
+   "title": "Brennero, aumentano i pedaggi dei camion. Ad aprile stop ferroviario",
+   "sub": "Prevista la chiusura della linea ferroviaria a Bressanone in concomitanza con quella dei Tauri. Limitati gli itinerari alternativi per i traffici merci di Trieste e Capodistria",
+   "link": "https://www.adriaports.com/it/logistica/brennero-aumentano-i-pedaggi-dei-camion-ad-aprile-stop-ferroviario/",
+   "date": "Fri, 01 Jan 2027 20:32:02 +0000",
+   "kind": "news",
+   "relevant": true,
+   "severity": "bassa",
+   "category": null,
+   "ai": false
+  },
+  {
+   "id": "4f77315c7b80",
+   "source": "AdriaPorts",
+   "title": "Porto di Fiume, oltre 800.000 Teu nel 2026: obiettivo un milione nel 2027",
+   "sub": "Il potenziamento della rete ferroviaria resta la priorità dello scalo croato, che punta a trasferire su rotaia il 50% del traffico container",
+   "link": "https://www.adriaports.com/it/logistica/porto-di-fiume-oltre-800-000-teu-nel-2026-obiettivo-un-milione-nel-2027/",
+   "date": "Fri, 01 Jan 2027 19:31:22 +0000",
+   "kind": "news",
+   "relevant": true,
+   "severity": "bassa",
+   "category": null,
+   "ai": false
+  },
   {
    "id": "2c3db9272712",
    "source": "AdriaPorts",
@@ -136,32 +162,6 @@
    "sub": "Oltre 400 lavoratori coinvolti nel servizio di fornitura di manodopera temporanea alle imprese terminaliste",
    "link": "https://www.adriaports.com/it/shipping/ravenna-autorizzazione-decennale-per-la-cooperativa-portuale/",
    "date": "Wed, 30 Dec 2026 13:17:06 +0000",
-   "kind": "news",
-   "relevant": true,
-   "severity": "bassa",
-   "category": null,
-   "ai": false
-  },
-  {
-   "id": "0db9409fb244",
-   "source": "AdriaPorts",
-   "title": "MSC supera Maersk e Hapag-Lloyd messe insieme",
-   "sub": "La compagnia ginevrina dispone di una capacità di oltre 7,5 milioni di Teu e ha in ordine nuove portacontainer per altri 3,4 milioni",
-   "link": "https://www.adriaports.com/it/news/msc-supera-maersk-e-hapag-lloyd-messe-insieme/",
-   "date": "Tue, 29 Dec 2026 22:44:53 +0000",
-   "kind": "news",
-   "relevant": true,
-   "severity": "bassa",
-   "category": null,
-   "ai": false
-  },
-  {
-   "id": "cffd7c9fd623",
-   "source": "AdriaPorts",
-   "title": "Trieste, FAI chiede apertura parcheggio per Tir alle Noghere",
-   "sub": "Vista la saturazione di Fernetti, la Federazione autotrasportatori chiede di rendere operativo il nuovo piazzale di Muggia",
-   "link": "https://www.adriaports.com/it/logistica/trieste-fai-chiede-apertura-parcheggio-per-tir-alle-noghere/",
-   "date": "Tue, 29 Dec 2026 19:08:02 +0000",
    "kind": "news",
    "relevant": true,
    "severity": "bassa",
@@ -312,7 +312,19 @@
    "ai": false
   },
   {
-   "id": "255df2a6d00b",
+   "id": "1d84dffe4a0e",
+   "source": "MeteoAlarm",
+   "title": "Yellow Rain Warning issued for Italy - Friuli Venezia Giulia",
+   "link": "https://meteoalarm.org?geocode=EMMA_ID:IT020",
+   "date": "2027-01-03T00:00:00+00:00",
+   "severity": "bassa",
+   "kind": "meteo",
+   "relevant": true,
+   "category": null,
+   "ai": false
+  },
+  {
+   "id": "15f27a0035fa",
    "source": "MeteoAlarm",
    "title": "Orange Wind Warning issued for Italy - Friuli Venezia Giulia",
    "link": "https://meteoalarm.org?geocode=EMMA_ID:IT020",
@@ -324,9 +336,9 @@
    "ai": false
   },
   {
-   "id": "c70e66197551",
+   "id": "f4933af846cb",
    "source": "MeteoAlarm",
-   "title": "Yellow Rain Warning issued for Italy - Friuli Venezia Giulia",
+   "title": "Yellow Wind Warning issued for Italy - Friuli Venezia Giulia",
    "link": "https://meteoalarm.org?geocode=EMMA_ID:IT020",
    "date": "2027-01-02T18:00:00+00:00",
    "severity": "bassa",
@@ -336,11 +348,11 @@
    "ai": false
   },
   {
-   "id": "5c32a12a93ad",
+   "id": "16d86d262f0b",
    "source": "MeteoAlarm",
-   "title": "Yellow Wind Warning issued for Italy - Friuli Venezia Giulia",
+   "title": "Yellow Rain Warning issued for Italy - Friuli Venezia Giulia",
    "link": "https://meteoalarm.org?geocode=EMMA_ID:IT020",
-   "date": "2027-01-01T12:00:00+00:00",
+   "date": "2027-01-02T09:00:00+00:00",
    "severity": "bassa",
    "kind": "meteo",
    "relevant": true,
@@ -376,6 +388,15 @@
     "berth": "32",
     "from": "Patras",
     "to": "Pendik"
+   },
+   {
+    "name": "ULUSOY-16",
+    "type": "RORO",
+    "agent": "SAMER & CO SHIPPING",
+    "terminal": "SCALO LEGNAMI - PLT",
+    "berth": "43",
+    "from": "Cesme",
+    "to": "Cesme"
    },
    {
     "name": "MSC RHIANNON II",
@@ -474,27 +495,27 @@
    "PLT": "green"
   },
   "fernetti": {
-   "total": 137,
+   "total": 136,
    "red": 100,
-   "green": 37,
+   "green": 36,
    "by_terminal": {
-    "PLT": 121,
-    "SAMER SEAPORTS TERMINALS": 14,
+    "PLT": 118,
+    "SAMER SEAPORTS TERMINALS": 16,
     "T.I.M.T. - MOLO VI": 2
    }
   },
   "preavvisi": {
-   "total": 895,
+   "total": 886,
    "states": {
-    "PREAVVISO DOGANALE DA FARE": 802,
+    "PREAVVISO DOGANALE DA FARE": 793,
     "ACCETTATO DALLA DOGANA": 92,
     "ALTRO": 1
    },
    "by_terminal": {
     "TRIESTE MARINE TERMINAL": 694,
     "AREA DI FREEESTE": 92,
-    "PLT": 86,
-    "SAMER SEAPORTS TERMINALS": 13,
+    "PLT": 78,
+    "SAMER SEAPORTS TERMINALS": 12,
     "T.I.M.T. - MOLO VI": 6,
     "GOKBORA ADSP ABA 008": 2,
     "DONELLI MAG.57bis": 1,
@@ -505,7 +526,7 @@
  "ais": {
   "ships": [],
   "skipped_sources": 48,
-  "at": "2027-01-02T09:37+00:00",
+  "at": "2027-01-02T10:33+00:00",
   "attribution": "Open Waters AIS (https://openwaters.io/ais/)",
   "note": "Open Waters AIS, fotografia oraria dell'Adriatico"
  },
@@ -1633,11 +1654,18 @@
    "fernetti_red": 100,
    "preavvisi": 895,
    "ships": 13
+  },
+  {
+   "ts": "2027-01-02T10:33:44.776413+00:00",
+   "fernetti": 136,
+   "fernetti_red": 100,
+   "preavvisi": 886,
+   "ships": 14
   }
  ],
  "stats": {
-  "checked": 35,
-  "kept": 24,
+  "checked": 36,
+  "kept": 25,
   "sources": 9
  },
  "errors": [
