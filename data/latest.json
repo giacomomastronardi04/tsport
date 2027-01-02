@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T07:52:37.636810+00:00",
+ "generated": "2027-01-02T08:43:06.352076+00:00",
  "dials": {
   "accesso": {
    "level": "good",
@@ -8,8 +8,8 @@
   },
   "fernetti": {
    "level": "good",
-   "value": "131 mezzi fermi",
-   "note": "96 con semaforo rosso; diretti a PLT 115, Samer (Molo VI) 14, TIMT (Molo VI) 2"
+   "value": "136 mezzi fermi",
+   "note": "102 con semaforo rosso; diretti a PLT 121, Samer (Molo VI) 14, TIMT (Molo VI) 1"
   },
   "meteo": {
    "level": "warning",
@@ -33,7 +33,7 @@
   },
   "navi": {
    "level": "info",
-   "value": "14 navi",
+   "value": "13 navi",
    "note": "In porto o in arrivo (Sinfomar)"
   }
  },
@@ -267,7 +267,7 @@
     "terminal": "T.M.T.-MOLO VII",
     "berth": "",
     "from": "Koper",
-    "to": "Koper"
+    "to": "Ravenna"
    },
    {
     "name": "SEARANGER",
@@ -277,15 +277,6 @@
     "berth": "SIOT",
     "from": "Ceyhan",
     "to": "Malta (Valletta)"
-   },
-   {
-    "name": "MSC AGATA III",
-    "type": "FULL CONTAINER",
-    "agent": "NCS",
-    "terminal": "T.M.T.-MOLO VII",
-    "berth": "",
-    "from": "Venezia",
-    "to": "Koper"
    },
    {
     "name": "BAYRAKTAR UNITY",
@@ -366,27 +357,27 @@
    "PLT": "green"
   },
   "fernetti": {
-   "total": 131,
-   "red": 96,
-   "green": 35,
+   "total": 136,
+   "red": 102,
+   "green": 34,
    "by_terminal": {
-    "PLT": 115,
+    "PLT": 121,
     "SAMER SEAPORTS TERMINALS": 14,
-    "T.I.M.T. - MOLO VI": 2
+    "T.I.M.T. - MOLO VI": 1
    }
   },
   "preavvisi": {
-   "total": 881,
+   "total": 895,
    "states": {
-    "PREAVVISO DOGANALE DA FARE": 788,
+    "PREAVVISO DOGANALE DA FARE": 802,
     "ACCETTATO DALLA DOGANA": 92,
     "ALTRO": 1
    },
    "by_terminal": {
     "TRIESTE MARINE TERMINAL": 694,
     "AREA DI FREEESTE": 92,
-    "PLT": 73,
-    "SAMER SEAPORTS TERMINALS": 12,
+    "PLT": 84,
+    "SAMER SEAPORTS TERMINALS": 15,
     "T.I.M.T. - MOLO VI": 6,
     "GOKBORA ADSP ABA 008": 2,
     "DONELLI MAG.57bis": 1,
@@ -397,7 +388,7 @@
  "ais": {
   "ships": [],
   "skipped_sources": 48,
-  "at": "2027-01-02T07:52+00:00",
+  "at": "2027-01-02T08:43+00:00",
   "attribution": "Open Waters AIS (https://openwaters.io/ais/)",
   "note": "Open Waters AIS, fotografia oraria dell'Adriatico"
  },
@@ -406,20 +397,6 @@
   "note": "Chiave TomTom non configurata"
  },
  "history": [
-  {
-   "ts": "2026-12-26T07:53:40.944482+00:00",
-   "fernetti": 244,
-   "fernetti_red": 195,
-   "preavvisi": 1144,
-   "ships": 11
-  },
-  {
-   "ts": "2026-12-26T08:42:11.453437+00:00",
-   "fernetti": 237,
-   "fernetti_red": 204,
-   "preavvisi": 1146,
-   "ships": 11
-  },
   {
    "ts": "2026-12-26T09:36:15.804872+00:00",
    "fernetti": 227,
@@ -1532,6 +1509,13 @@
    "fernetti_red": 96,
    "preavvisi": 881,
    "ships": 14
+  },
+  {
+   "ts": "2027-01-02T08:43:06.352076+00:00",
+   "fernetti": 136,
+   "fernetti_red": 102,
+   "preavvisi": 895,
+   "ships": 13
   }
  ],
  "stats": {
