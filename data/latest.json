@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T00:54:03.390951+00:00",
+ "generated": "2027-01-02T01:55:01.560797+00:00",
  "dials": {
   "accesso": {
    "level": "good",
@@ -34,7 +34,7 @@
   "navi": {
    "level": "info",
    "value": "12 navi",
-   "note": "In porto o in arrivo (Sinfomar); 1 segnali AIS nel Golfo"
+   "note": "In porto o in arrivo (Sinfomar)"
   }
  },
  "items": [
@@ -377,28 +377,9 @@
   }
  },
  "ais": {
-  "ships": [
-   {
-    "name": "10^ MRSC TRIESTE",
-    "mmsi": 992476137,
-    "type": 1,
-    "length": null,
-    "beam": null,
-    "heading": null,
-    "cog": null,
-    "sog": null,
-    "status": null,
-    "destination": "",
-    "eta": "",
-    "source": "station",
-    "lat": 45.6536,
-    "lon": 13.7693,
-    "seen": "2027-01-02T00:47:09Z",
-    "flag": "IT"
-   }
-  ],
-  "skipped_sources": 47,
-  "at": "2027-01-02T00:54+00:00",
+  "ships": [],
+  "skipped_sources": 48,
+  "at": "2027-01-02T01:55+00:00",
   "attribution": "Open Waters AIS (https://openwaters.io/ais/)",
   "note": "Open Waters AIS, fotografia oraria dell'Adriatico"
  },
@@ -407,13 +388,6 @@
   "note": "Chiave TomTom non configurata"
  },
  "history": [
-  {
-   "ts": "2026-12-26T00:55:06.637866+00:00",
-   "fernetti": 226,
-   "fernetti_red": 193,
-   "preavvisi": 1144,
-   "ships": 9
-  },
   {
    "ts": "2026-12-26T01:55:08.913174+00:00",
    "fernetti": 226,
@@ -1536,6 +1510,13 @@
   },
   {
    "ts": "2027-01-02T00:54:03.390951+00:00",
+   "fernetti": 128,
+   "fernetti_red": 92,
+   "preavvisi": 878,
+   "ships": 12
+  },
+  {
+   "ts": "2027-01-02T01:55:01.560797+00:00",
    "fernetti": 128,
    "fernetti_red": 92,
    "preavvisi": 878,
