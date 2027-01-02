@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T10:33:44.776413+00:00",
+ "generated": "2027-01-02T11:30:39.005253+00:00",
  "dials": {
   "accesso": {
    "level": "good",
@@ -9,7 +9,7 @@
   "fernetti": {
    "level": "good",
    "value": "136 mezzi fermi",
-   "note": "100 con semaforo rosso; diretti a PLT 118, Samer (Molo VI) 16, TIMT (Molo VI) 2"
+   "note": "110 con semaforo rosso; diretti a PLT 120, Samer (Molo VI) 16"
   },
   "meteo": {
    "level": "warning",
@@ -33,11 +33,24 @@
   },
   "navi": {
    "level": "info",
-   "value": "14 navi",
+   "value": "13 navi",
    "note": "In porto o in arrivo (Sinfomar)"
   }
  },
  "items": [
+  {
+   "id": "04fffde0a6b0",
+   "source": "AdriaPorts",
+   "title": "Porto di Trieste, la concorrenza di Fiume pesa sui traffici container",
+   "sub": "Nel bilancio di previsione 2027 l'Authority analizza riorganizzazione dei servizi Maersk. Nei primi 6 mesi del 2026 traffico ferroviario a -8,3%",
+   "link": "https://www.adriaports.com/it/shipping/porto-di-trieste-la-concorrenza-di-fiume-pesa-sui-traffici-container/",
+   "date": "Sat, 02 Jan 2027 11:03:33 +0000",
+   "kind": "news",
+   "relevant": true,
+   "severity": "bassa",
+   "category": null,
+   "ai": false
+  },
   {
    "id": "0657116769ea",
    "source": "AdriaPorts",
@@ -149,19 +162,6 @@
    "sub": "Da dividere col porto di Monfalcone quasi 1,1 milioni per energie rinnovabili, digitalizzazione e sicurezza delle infrastrutture",
    "link": "https://www.adriaports.com/it/shipping/trieste-capofila-di-tre-progetti-europei-da-67-milioni-di-euro/",
    "date": "Wed, 30 Dec 2026 13:31:39 +0000",
-   "kind": "news",
-   "relevant": true,
-   "severity": "bassa",
-   "category": null,
-   "ai": false
-  },
-  {
-   "id": "6eb029ddc9d1",
-   "source": "AdriaPorts",
-   "title": "Ravenna, autorizzazione decennale per la Cooperativa Portuale",
-   "sub": "Oltre 400 lavoratori coinvolti nel servizio di fornitura di manodopera temporanea alle imprese terminaliste",
-   "link": "https://www.adriaports.com/it/shipping/ravenna-autorizzazione-decennale-per-la-cooperativa-portuale/",
-   "date": "Wed, 30 Dec 2026 13:17:06 +0000",
    "kind": "news",
    "relevant": true,
    "severity": "bassa",
@@ -381,15 +381,6 @@
     "to": "Malta (Valletta)"
    },
    {
-    "name": "PAQIZE",
-    "type": "RORO",
-    "agent": "SAMER & CO SHIPPING",
-    "terminal": "SST - SAMER SEAPORT",
-    "berth": "32",
-    "from": "Patras",
-    "to": "Pendik"
-   },
-   {
     "name": "ULUSOY-16",
     "type": "RORO",
     "agent": "SAMER & CO SHIPPING",
@@ -397,6 +388,15 @@
     "berth": "43",
     "from": "Cesme",
     "to": "Cesme"
+   },
+   {
+    "name": "PAQIZE",
+    "type": "RORO",
+    "agent": "SAMER & CO SHIPPING",
+    "terminal": "SST - SAMER SEAPORT",
+    "berth": "32",
+    "from": "Patras",
+    "to": "Pendik"
    },
    {
     "name": "MSC RHIANNON II",
@@ -444,15 +444,6 @@
     "to": "Piraeus"
    },
    {
-    "name": "FRONT SPARTA",
-    "type": "TANKER",
-    "agent": "ISS TOSITTI",
-    "terminal": "SIOT",
-    "berth": "",
-    "from": "Georgetown",
-    "to": "Port Said"
-   },
-   {
     "name": "ASLIHAN",
     "type": "GENERAL CARGO",
     "agent": "A.M.R.",
@@ -496,26 +487,25 @@
   },
   "fernetti": {
    "total": 136,
-   "red": 100,
-   "green": 36,
+   "red": 110,
+   "green": 26,
    "by_terminal": {
-    "PLT": 118,
-    "SAMER SEAPORTS TERMINALS": 16,
-    "T.I.M.T. - MOLO VI": 2
+    "PLT": 120,
+    "SAMER SEAPORTS TERMINALS": 16
    }
   },
   "preavvisi": {
-   "total": 886,
+   "total": 881,
    "states": {
-    "PREAVVISO DOGANALE DA FARE": 793,
+    "PREAVVISO DOGANALE DA FARE": 788,
     "ACCETTATO DALLA DOGANA": 92,
     "ALTRO": 1
    },
    "by_terminal": {
     "TRIESTE MARINE TERMINAL": 694,
     "AREA DI FREEESTE": 92,
-    "PLT": 78,
-    "SAMER SEAPORTS TERMINALS": 12,
+    "PLT": 74,
+    "SAMER SEAPORTS TERMINALS": 11,
     "T.I.M.T. - MOLO VI": 6,
     "GOKBORA ADSP ABA 008": 2,
     "DONELLI MAG.57bis": 1,
@@ -526,7 +516,7 @@
  "ais": {
   "ships": [],
   "skipped_sources": 48,
-  "at": "2027-01-02T10:33+00:00",
+  "at": "2027-01-02T11:30+00:00",
   "attribution": "Open Waters AIS (https://openwaters.io/ais/)",
   "note": "Open Waters AIS, fotografia oraria dell'Adriatico"
  },
@@ -535,13 +525,6 @@
   "note": "Chiave TomTom non configurata"
  },
  "history": [
-  {
-   "ts": "2026-12-26T10:34:06.223562+00:00",
-   "fernetti": 222,
-   "fernetti_red": 211,
-   "preavvisi": 1147,
-   "ships": 12
-  },
   {
    "ts": "2026-12-26T11:31:10.009869+00:00",
    "fernetti": 228,
@@ -1661,6 +1644,13 @@
    "fernetti_red": 100,
    "preavvisi": 886,
    "ships": 14
+  },
+  {
+   "ts": "2027-01-02T11:30:39.005253+00:00",
+   "fernetti": 136,
+   "fernetti_red": 110,
+   "preavvisi": 881,
+   "ships": 13
   }
  ],
  "stats": {
