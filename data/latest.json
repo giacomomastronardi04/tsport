@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T03:44:50.527179+00:00",
+ "generated": "2027-01-02T04:45:38.424712+00:00",
  "dials": {
   "accesso": {
    "level": "good",
@@ -8,8 +8,8 @@
   },
   "fernetti": {
    "level": "good",
-   "value": "128 mezzi fermi",
-   "note": "92 con semaforo rosso; diretti a PLT 114, Samer (Molo VI) 12, TIMT (Molo VI) 2"
+   "value": "129 mezzi fermi",
+   "note": "93 con semaforo rosso; diretti a PLT 115, Samer (Molo VI) 12, TIMT (Molo VI) 2"
   },
   "meteo": {
    "level": "warning",
@@ -33,8 +33,8 @@
   },
   "navi": {
    "level": "info",
-   "value": "12 navi",
-   "note": "In porto o in arrivo (Sinfomar); 1 segnali AIS nel Golfo"
+   "value": "13 navi",
+   "note": "In porto o in arrivo (Sinfomar)"
   }
  },
  "items": [
@@ -369,6 +369,15 @@
     "to": "Malta (Valletta)"
    },
    {
+    "name": "MSC RHIANNON II",
+    "type": "FULL CONTAINER",
+    "agent": "NCS",
+    "terminal": "T.M.T.-MOLO VII",
+    "berth": "",
+    "from": "Koper",
+    "to": "Koper"
+   },
+   {
     "name": "SEARANGER",
     "type": "TANKER",
     "agent": "GFC SHIPPING",
@@ -465,11 +474,11 @@
    "PLT": "green"
   },
   "fernetti": {
-   "total": 128,
-   "red": 92,
+   "total": 129,
+   "red": 93,
    "green": 36,
    "by_terminal": {
-    "PLT": 114,
+    "PLT": 115,
     "SAMER SEAPORTS TERMINALS": 12,
     "T.I.M.T. - MOLO VI": 2
    }
@@ -494,28 +503,9 @@
   }
  },
  "ais": {
-  "ships": [
-   {
-    "name": "10^ MRSC TRIESTE",
-    "mmsi": 992476137,
-    "type": 1,
-    "length": null,
-    "beam": null,
-    "heading": null,
-    "cog": null,
-    "sog": null,
-    "status": null,
-    "destination": "",
-    "eta": "",
-    "source": "station",
-    "lat": 45.6536,
-    "lon": 13.7693,
-    "seen": "2027-01-02T03:43:50Z",
-    "flag": "IT"
-   }
-  ],
-  "skipped_sources": 47,
-  "at": "2027-01-02T03:44+00:00",
+  "ships": [],
+  "skipped_sources": 48,
+  "at": "2027-01-02T04:45+00:00",
   "attribution": "Open Waters AIS (https://openwaters.io/ais/)",
   "note": "Open Waters AIS, fotografia oraria dell'Adriatico"
  },
@@ -1643,6 +1633,13 @@
    "fernetti_red": 92,
    "preavvisi": 878,
    "ships": 12
+  },
+  {
+   "ts": "2027-01-02T04:45:38.424712+00:00",
+   "fernetti": 129,
+   "fernetti_red": 93,
+   "preavvisi": 878,
+   "ships": 13
   }
  ],
  "stats": {
